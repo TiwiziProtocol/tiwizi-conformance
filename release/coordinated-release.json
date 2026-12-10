@@ -1,0 +1,109 @@
+{
+  "schema": "tiwizi-coordinated-release/v1",
+  "status": "v0.1.0-alpha.1 Public Developer Preview candidate (experimental). Not a release until approved: no package is published to npm.",
+  "validatedBy": "TiwiziProtocol/tiwizi-conformance at the commit that contains this file (npm run test:integration)",
+  "independent": [
+    "TiwiziProtocol/docs",
+    "TiwiziProtocol/governance",
+    "TiwiziProtocol/website",
+    "TiwiziProtocol/.github"
+  ],
+  "repositories": [
+    {
+      "name": "tiwizi-spec",
+      "repository": "TiwiziProtocol/tiwizi-spec",
+      "commit": "c3280c2e39cc82fb5baab5f159a76b8fbd5ce1a7",
+      "tree": "0604f6125bb2796afe06930fb758f893b9f2fad8",
+      "consumes": [],
+      "provides": "frozen v0.1 specification, JSON-LD context, JSON Schema",
+      "snapshot": {
+        "file": "vendor/tiwizi-spec-source/tiwizi-spec-c3280c2e39cc.tar",
+        "sha256": "593e7d30a76bdaeebd6c4740949c29aa9a4dc680c0bf82caff4260853f53edda"
+      }
+    },
+    {
+      "name": "tiwizi-sdk-js",
+      "repository": "TiwiziProtocol/tiwizi-sdk-js",
+      "commit": "1a6c2b1220af9f15d7661599fcbd036008816c86",
+      "tree": "c1675186e8c8dc71bbcb91ffd42471bdcc6dddfc",
+      "consumes": [
+        "tiwizi-spec"
+      ],
+      "provides": "@volunteer-protocol/{core,issuer,verifier,sdk} package tarballs (vendor/tiwizi-sdk-js)",
+      "snapshot": {
+        "file": "vendor/tiwizi-sdk-js-source/tiwizi-sdk-js-1a6c2b1220af.tar",
+        "sha256": "f40f5df135155989102585c3e44b5e65537e1f94b8823152543a4c84a5784334"
+      },
+      "artifacts": [
+        {
+          "file": "vendor/tiwizi-sdk-js/volunteer-protocol-core-0.1.0.tgz",
+          "sha256": "1fe26dd63152e69cf4c75c61be00a6d7ac0f3fada4dad6eea2e2fcad73540a90",
+          "integrity": "sha512-YZ1tX6a6SclGWiu2t/ENazRtsfKSt40UdJ/BryhEbZSm7yvuEIhdP7XOs0cnwD1/Zg7cLh5oAdd0il+ureHdZQ==",
+          "contentDigest": "2d1b475b6927965cc3ef70fe11715a9916b88d5cc32ae7cec06548bc691feecf"
+        },
+        {
+          "file": "vendor/tiwizi-sdk-js/volunteer-protocol-issuer-0.1.0.tgz",
+          "sha256": "ce33e23e134709de0f7ddcadabc2a0c6c8459671810f36fada44456d3da05f90",
+          "integrity": "sha512-f24d6Bc0jbkFTv4KN6p6jIxBZYivTDPtyvVqS4jI1fGMbw7BBbyYYSsJkzyiUjvldODNU3/MB9cADMJCHqrxNQ==",
+          "contentDigest": "860e62baa30de0f9dc95d6a3d4b3b964d43f6166af9ebb938d981ff80d3e3154"
+        },
+        {
+          "file": "vendor/tiwizi-sdk-js/volunteer-protocol-sdk-0.1.0.tgz",
+          "sha256": "f6ec8e60ae26274b7d25086478b01bf3af43e7989e04faa43e39897735aec3c2",
+          "integrity": "sha512-OLFAZeF1H4sPHkC/B2mWxlUJ+zxH3n6J4Us6g2888cumbZgVvcRbiDjW6dBre1SpXIuNp2SgvBwEoITYbrDmLA==",
+          "contentDigest": "2c5bee0f39cc417793ec9ff64e688daa3fc35001835c8507b3e71743aba3df0a"
+        },
+        {
+          "file": "vendor/tiwizi-sdk-js/volunteer-protocol-verifier-0.1.0.tgz",
+          "sha256": "d63d7e73e7ea22a8100a67078107cbbf71aa48c0e27d7e4d25f31c97ae12356f",
+          "integrity": "sha512-Gu6zjwcjVbItl94X//MOlI/2CJo8r6Lzw6IyxAOfGSoMiR/Eb+fs+DDRi6ViamzVi48pVoxSBjI1NHYL8/lLMw==",
+          "contentDigest": "fb58822b24839fc295329cf14ba2554dedcb89b4afe1bb45c37eeb468d0e1e3d"
+        }
+      ]
+    },
+    {
+      "name": "tiwizi-cli",
+      "repository": "TiwiziProtocol/tiwizi-cli",
+      "commit": "3fd3c4b39f7da3990460b731836c7c27a67eecf9",
+      "tree": "b8276cd756986e4a613121285d7d70c317cdeeba",
+      "consumes": [
+        "tiwizi-spec",
+        "tiwizi-sdk-js"
+      ],
+      "provides": "@volunteer-protocol/cli (the tiwizi command)",
+      "snapshot": {
+        "file": "vendor/tiwizi-cli-source/tiwizi-cli-3fd3c4b39f7d.tar",
+        "sha256": "229764cafa93ec76396e2e8fc306a78042c9da0c4c81c89a11afb419a65ba082"
+      }
+    },
+    {
+      "name": "tiwizi-server",
+      "repository": "TiwiziProtocol/tiwizi-server",
+      "commit": "2af19a76b24e0d5b1e17c0b90374b81cc9a36b3a",
+      "tree": "b41be33a8d9b53fbc188f60bfedfa91933a28d01",
+      "consumes": [
+        "tiwizi-spec",
+        "tiwizi-sdk-js"
+      ],
+      "provides": "@volunteer-protocol/api, reference server image, Compose deployment",
+      "snapshot": {
+        "file": "vendor/tiwizi-server-source/tiwizi-server-2af19a76b24e.tar",
+        "sha256": "02937d97a4746b1d2433464f4899c2b897be3e05674fd03b5d9c8dc6360f3713"
+      }
+    },
+    {
+      "name": "tiwizi-verifier",
+      "repository": "TiwiziProtocol/tiwizi-verifier",
+      "commit": "faa7e7a65949644161692b3e0868499f204121e6",
+      "tree": "0514c855c5d281c36f31c4e254269321b152994c",
+      "consumes": [
+        "tiwizi-server"
+      ],
+      "provides": "web verifier (uses the server's HTTP API; server source snapshot for tests only)",
+      "snapshot": {
+        "file": "vendor/tiwizi-verifier-source/tiwizi-verifier-faa7e7a65949.tar",
+        "sha256": "72ad03d10e348d70223a8e8f5d014a63a67a7c8dafaf738cc8da317fed1cab76"
+      }
+    }
+  ]
+}

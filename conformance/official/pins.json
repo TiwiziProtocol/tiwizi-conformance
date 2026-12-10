@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "retrieved": "2026-12-09",
+  "note": "Commit SHAs were resolved against the default branch (main) of each repository on the retrieval date through the GitHub API. Tarball digests were computed twice from codeload.github.com and matched.",
+  "suites": {
+    "vcdm20-test-suite": {
+      "title": "W3C VC Data Model 2.0 Test Suite",
+      "repository": "https://github.com/w3c/vc-data-model-2.0-test-suite",
+      "repo": "w3c/vc-data-model-2.0-test-suite",
+      "commit": "62836458636bd1b8309214626ec8fc85de43f8bd",
+      "commitDate": "2026-09-02T15:32:52Z",
+      "specification": "W3C VC Data Model v2.0 (https://www.w3.org/TR/vc-data-model-2.0/)",
+      "license": "LicenseRef-w3c-3-clause-bsd-license-2008 OR LicenseRef-w3c-test-suite-license-2023 (LICENSE.md, LICENSES/)",
+      "tarball": {
+        "url": "https://codeload.github.com/w3c/vc-data-model-2.0-test-suite/tar.gz/62836458636bd1b8309214626ec8fc85de43f8bd",
+        "sha256": "da3b0a126d7d5dd1f6cb45e92037bd385eaccb938ab4e1a02939269018412fbf",
+        "bytes": 71278,
+        "downloadedTwiceStable": true
+      }
+    },
+    "vc-di-eddsa-test-suite": {
+      "title": "Data Integrity EdDSA Cryptosuites v1.0 Test Suite",
+      "repository": "https://github.com/w3c/vc-di-eddsa-test-suite",
+      "repo": "w3c/vc-di-eddsa-test-suite",
+      "commit": "1e86cc4ca16d77eb76cd15e3905a624bc16c0879",
+      "commitDate": "2026-08-27T15:57:52Z",
+      "specification": "Data Integrity EdDSA Cryptosuites v1.0 (https://www.w3.org/TR/vc-di-eddsa/)",
+      "license": "BSD-3-Clause (LICENSE.md, package.json)",
+      "tarball": {
+        "url": "https://codeload.github.com/w3c/vc-di-eddsa-test-suite/tar.gz/1e86cc4ca16d77eb76cd15e3905a624bc16c0879",
+        "sha256": "2c89794ffe0e1c2458c8423f4794230f5433f0057359c630a0717d5110ff44fd",
+        "bytes": 54816,
+        "downloadedTwiceStable": true
+      }
+    },
+    "vc-bitstring-status-list-test-suite": {
+      "title": "VC Bitstring Status List Interoperability Test Suite",
+      "repository": "https://github.com/w3c/vc-bitstring-status-list-test-suite",
+      "repo": "w3c/vc-bitstring-status-list-test-suite",
+      "commit": "960ab9a3ad275bb5e56dd3f300939f83cba759b7",
+      "commitDate": "2026-09-02T15:40:07Z",
+      "specification": "Bitstring Status List v1.0 (https://www.w3.org/TR/vc-bitstring-status-list/)",
+      "license": "No LICENSE file and no license field in package.json in the pinned tree (GitHub API reports none); treat as unlicensed until clarified",
+      "tarball": {
+        "url": "https://codeload.github.com/w3c/vc-bitstring-status-list-test-suite/tar.gz/960ab9a3ad275bb5e56dd3f300939f83cba759b7",
+        "sha256": "f31a375fcc959a751bb74c9950d699a16d501643c40ce1cb83ed11cd8601be22",
+        "bytes": 47952,
+        "downloadedTwiceStable": true
+      }
+    },
+    "rdf-canon": {
+      "title": "RDF Dataset Canonicalization (RDFC-1.0) test suite (tests/ directory of the rdf-canon repository)",
+      "repository": "https://github.com/w3c/rdf-canon",
+      "repo": "w3c/rdf-canon",
+      "commit": "5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633",
+      "commitDate": "2026-11-14T11:44:34Z",
+      "specification": "RDF Dataset Canonicalization (https://www.w3.org/TR/rdf-canon/)",
+      "license": "Repository documents: W3C Software and Document License (LICENSE.md); tests/LICENCE.md: W3C Test Suite License OR W3C 3-clause BSD License",
+      "tarball": {
+        "url": "https://codeload.github.com/w3c/rdf-canon/tar.gz/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633",
+        "sha256": "feb83fc5d1327badbbd8e79582bfa44565d0fb4e41c33f460868de090657b595",
+        "bytes": 585941,
+        "downloadedTwiceStable": true
+      }
+    },
+    "json-ld-api": {
+      "title": "JSON-LD 1.1 Processing Algorithms and API test suite (tests/ directory of the json-ld-api repository)",
+      "repository": "https://github.com/w3c/json-ld-api",
+      "repo": "w3c/json-ld-api",
+      "commit": "fd4f7eb41f679fb73a54923143c473c3a1d06093",
+      "commitDate": "2026-11-18T18:27:21Z",
+      "specification": "JSON-LD 1.1 Processing Algorithms and API (https://www.w3.org/TR/json-ld11-api/)",
+      "license": "Repository documents: W3C Software and Document License (LICENSE.md); tests/LICENSE.md: W3C dual test-suite licensing",
+      "tarball": {
+        "url": "https://codeload.github.com/w3c/json-ld-api/tar.gz/fd4f7eb41f679fb73a54923143c473c3a1d06093",
+        "sha256": "899cef0444cc994b633c85422ebeba8eab4829024198a4cadeaef28adcf717e4",
+        "bytes": 1671793,
+        "downloadedTwiceStable": true
+      }
+    },
+    "json-schema-test-suite": {
+      "title": "JSON Schema Test Suite (validation/tests)",
+      "repository": "https://github.com/json-schema-org/JSON-Schema-Test-Suite",
+      "repo": "json-schema-org/JSON-Schema-Test-Suite",
+      "commit": "e2a68a15cd490750fd6b95e604e4054d7d978d1f",
+      "commitDate": "2026-11-16T19:00:35Z",
+      "specification": "JSON Schema 2020-12 (https://json-schema.org/draft/2020-12)",
+      "license": "MIT (LICENSE)",
+      "tarball": {
+        "url": "https://codeload.github.com/json-schema-org/JSON-Schema-Test-Suite/tar.gz/e2a68a15cd490750fd6b95e604e4054d7d978d1f",
+        "sha256": "c0356fc485d39ce8b128ad0814250a1897f0bef0cd06b4946840af56d895ef92",
+        "bytes": 97638,
+        "downloadedTwiceStable": true
+      }
+    },
+    "vc-test-suite-implementations": {
+      "title": "W3C VC Test Suite Implementations (endpoint registry used by the interface suites)",
+      "repository": "https://github.com/w3c/vc-test-suite-implementations",
+      "repo": "w3c/vc-test-suite-implementations",
+      "commit": "e39022e808515d3095180032bb3fcf2e1bd754e2",
+      "commitDate": "2026-09-01T19:28:15Z",
+      "specification": "Not a test suite: the registry the interface suites import to find issuer and verifier endpoints. The suites' own pretest step installs it from the unpinned tip of main; the adapter run installs this pinned revision instead.",
+      "license": "BSD-3-Clause (LICENSE, LICENSES/BSD-3-Clause.txt)",
+      "tarball": {
+        "url": "https://codeload.github.com/w3c/vc-test-suite-implementations/tar.gz/e39022e808515d3095180032bb3fcf2e1bd754e2",
+        "sha256": "e1101d7a7fac264be6a53cc2e9cc178cd77e147044585a1fbe904ca2a4d2e2c2",
+        "bytes": 55257,
+        "downloadedTwiceStable": true
+      }
+    }
+  },
+  "externalResources": {
+    "vc-di-eddsa-recommendation": {
+      "title": "Data Integrity EdDSA Cryptosuites v1.0 \u2014 W3C Recommendation 15 May 2025 (Appendix A example vectors)",
+      "url": "https://www.w3.org/TR/2025/REC-vc-di-eddsa-20250515/",
+      "alsoServedAt": "https://www.w3.org/TR/vc-di-eddsa/",
+      "retrieved": "2026-12-09",
+      "sha256": "d404f372131a0e237d85aa3a6887aa54acadb862714d73e7b001ba789b5716eb",
+      "license": "W3C Software and Document License (W3C document)"
+    },
+    "credentials-examples-v2-context": {
+      "title": "VC examples context",
+      "url": "https://www.w3.org/ns/credentials/examples/v2",
+      "retrieved": "2026-12-09",
+      "sha256": "57393fbc69d6efb9b9b5dc9cb6b9880b0944360abfe2eaf459c9e58cf2279d7c"
+    },
+    "citizenship-v4rc1-context": {
+      "title": "Citizenship vocabulary v4rc1 JSON-LD context (needed by the Appendix B.2 example credential)",
+      "url": "https://w3id.org/citizenship/v4rc1",
+      "redirectsTo": "https://w3c-ccg.github.io/citizenship-vocab/contexts/citizenship-v4rc1.jsonld",
+      "retrieved": "2026-12-09",
+      "sha256": "5038c7383afd7ab2158f1b997913a8f60978a0abcf96e0b0d08e29f146d2db1e",
+      "license": "not independently verified; third-party W3C CCG artefact used only to reproduce the specification example"
+    }
+  }
+}

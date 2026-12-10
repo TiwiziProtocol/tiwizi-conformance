@@ -1,0 +1,50 @@
+{
+  "name": "tiwizi-conformance",
+  "private": true,
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "prepare:sources": "bash scripts/prepare-sources.sh",
+    "test": "bash scripts/prepare-sources.sh && node --test conformance/*.test.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint conformance examples integration scripts eslint.config.js",
+    "license:check": "license-report --only=prod --output=table",
+    "check:links": "node scripts/check-markdown-links.mjs",
+    "check:vendor": "node scripts/verify-vendor.mjs",
+    "check:spec": "node scripts/spec-pin.mjs",
+    "test:examples": "bash scripts/prepare-sources.sh --build && node --test examples/developer-preview/tests/examples.test.mjs",
+    "test:official": "node conformance/official/fetch.mjs && node conformance/official/run-all.mjs && node conformance/official/classify-impact.mjs --check",
+    "test:interface": "TIWIZI_INTERFACE_ADAPTER=1 node conformance/official/interface-adapter/run.mjs",
+    "test:vectors": "node scripts/generate-portable-vectors.mjs --check && node conformance/vectors/portable/verify-vectors.mjs",
+    "test:interop": "node conformance/interop/independent/run.mjs",
+    "test:integration": "node integration/run.mjs"
+  },
+  "dependencies": {
+    "@volunteer-protocol/core": "file:vendor/tiwizi-sdk-js/volunteer-protocol-core-0.1.0.tgz",
+    "@volunteer-protocol/issuer": "file:vendor/tiwizi-sdk-js/volunteer-protocol-issuer-0.1.0.tgz",
+    "@volunteer-protocol/verifier": "file:vendor/tiwizi-sdk-js/volunteer-protocol-verifier-0.1.0.tgz",
+    "@volunteer-protocol/sdk": "file:vendor/tiwizi-sdk-js/volunteer-protocol-sdk-0.1.0.tgz",
+    "@digitalbazaar/credentials-context": "3.2.0",
+    "@digitalbazaar/data-integrity": "2.5.0",
+    "@digitalbazaar/ed25519-multikey": "1.3.1",
+    "@digitalbazaar/eddsa-rdfc-2022-cryptosuite": "1.3.0",
+    "@digitalbazaar/multikey-context": "2.0.1",
+    "@digitalbazaar/vc": "7.3.0",
+    "@digitalbazaar/vc-bitstring-status-list": "2.0.1",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "jsonld-signatures": "11.6.0"
+  },
+  "devDependencies": {
+    "eslint": "10.15.0",
+    "license-report": "^6.8.6",
+    "prettier": "3.8.1",
+    "typescript-eslint": "^8.74.0",
+    "typescript": "5.9.3"
+  }
+}

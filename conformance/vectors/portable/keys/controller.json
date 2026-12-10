@@ -1,0 +1,16 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1"
+  ],
+  "id": "https://issuer.example.org/issuer",
+  "assertionMethod": [
+    {
+      "@context": "https://w3id.org/security/multikey/v1",
+      "id": "https://issuer.example.org/issuer#z6MkhbTj2gkfPkW61dYVfnuMEjo9bkWjCWyA2ChqVwyJHWZs",
+      "type": "Multikey",
+      "controller": "https://issuer.example.org/issuer",
+      "publicKeyMultibase": "z6MkhbTj2gkfPkW61dYVfnuMEjo9bkWjCWyA2ChqVwyJHWZs"
+    }
+  ]
+}

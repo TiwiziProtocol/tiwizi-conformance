@@ -1,0 +1,508 @@
+{
+  "title": "Tiwizi Protocol v0.1 portable interoperability vectors",
+  "warning": "Synthetic data only. TEST ONLY keys. Not a conformance suite.",
+  "generator": "scripts/generate-portable-vectors.mjs",
+  "now": "2026-01-15T12:00:00.000Z",
+  "statusPolicy": {
+    "maxAgeMs": 3600000
+  },
+  "issuer": "https://issuer.example.org/issuer",
+  "statusListCredential": "https://issuer.example.org/status/1",
+  "tenantId": "portable-tenant",
+  "verificationMethods": {
+    "authorized": "https://issuer.example.org/issuer#z6MkhbTj2gkfPkW61dYVfnuMEjo9bkWjCWyA2ChqVwyJHWZs",
+    "unauthorized": "https://issuer.example.org/issuer#z6MkfYrvTe3sVMuqqKYRSs6npoko9YKRCgz25aaoz9RpCq2h"
+  },
+  "profiles": {
+    "current": "Reference profile. Offline pinned documents; issuer authorization requires the key to be listed in keys/controller.json AND active in keys/key-history.json.",
+    "controllerOnly": "Weaker profile: no key history, only keys/controller.json. Used to show what the controller document alone does and does not establish."
+  },
+  "outcomeVocabulary": {
+    "proof": [
+      "valid",
+      "unknown",
+      "not_checked"
+    ],
+    "issuerAuthorization": [
+      "valid",
+      "invalid",
+      "unknown",
+      "not_checked"
+    ],
+    "status": [
+      "active",
+      "revoked",
+      "unknown"
+    ],
+    "issuerTrust": "always not_checked: trust in the issuing organization is never inferred from cryptography",
+    "issues": "informational reason codes from the reference verifier; implementations may differ in codes but MUST agree on the three outcome dimensions"
+  },
+  "contexts": {
+    "https://www.w3.org/ns/credentials/v2": {
+      "file": "contexts/www_w3_org_ns_credentials_v2.jsonld",
+      "sha256": "8a9f494a89ecc51db093e90e84713e07e84d6d9204364a9b3c7868b21751236f"
+    },
+    "urn:volunteer-protocol:v0.1:context": {
+      "file": "contexts/urn_volunteer_protocol_v0_1_context.jsonld",
+      "sha256": "43bb2a0d785bb471f8504cf1f0468c8c67a95bba327f73dc4139bb8f1a876d4e"
+    }
+  },
+  "publicMaterial": {
+    "controller": "keys/controller.json",
+    "keyHistory": "keys/key-history.json",
+    "publicKeys": [
+      "keys/authorized-issuer-key.public.json",
+      "keys/unauthorized-key.public.json"
+    ],
+    "testOnlySeeds": "keys/test-seeds.json"
+  },
+  "vectors": [
+    {
+      "id": "authentic-active",
+      "description": "Authentic credential, active in a fresh signed list.",
+      "credential": "credentials/authentic.json",
+      "statusList": "status-lists/list-a-all-active.json",
+      "expected": {
+        "proof": "valid",
+        "issuerAuthorization": "valid",
+        "issuerTrust": "not_checked",
+        "status": "active",
+        "issues": []
+      }
+    },
+    {
+      "id": "revoked",
+      "description": "Authentic credential whose bit is set in the current signed list.",
+      "credential": "credentials/revoked.json",
+      "statusList": "status-lists/list-b-revokes-2-3.json",
+      "expected": {
+        "proof": "valid",
+        "issuerAuthorization": "valid",
+        "issuerTrust": "not_checked",
+        "status": "revoked",
+        "issues": []
+      }
+    },
+    {
+      "id": "correction-original-revoked",
+      "description": "Correction: the superseded original is revoked once the replacement is published.",
+      "credential": "credentials/correction-original.json",
+      "statusList": "status-lists/list-b-revokes-2-3.json",
+      "expected": {
+        "proof": "valid",
+        "issuerAuthorization": "valid",
+        "issuerTrust": "not_checked",
+        "status": "revoked",
+        "issues": []
+      }
+    },
+    {
+      "id": "correction-replacement-active",
+      "description": "Correction: the replacement credential is active in the same list.",
+      "credential": "credentials/correction-replacement.json",
+      "statusList": "status-lists/list-b-revokes-2-3.json",
+      "expected": {
+        "proof": "valid",
+        "issuerAuthorization": "valid",
+        "issuerTrust": "not_checked",
+        "status": "active",
+        "issues": []
+      }
+    },
+    {
+      "id": "tampered-minutes",
+      "description": "approvedMinutes edited after signing (150 -> 120).",
+      "credential": "credentials/tampered-minutes.json",
+      "statusList": "status-lists/list-a-all-active.json",
+      "expected": {
+        "proof": "unknown",
+        "issuerAuthorization": "unknown",
+        "issuerTrust": "not_checked",
+        "status": "unknown",
+        "issues": [
+          "PROOF_INVALID"
+        ]
+      },
+      "tamper": "signed property value changed"
+    },
+    {
+      "id": "tampered-subject",
+      "description": "credentialSubject.id replaced after signing.",
+      "credential": "credentials/tampered-subject.json",
+      "statusList": "status-lists/list-a-all-active.json",
+      "expected": {
+        "proof": "unknown",
+        "issuerAuthorization": "unknown",
+        "issuerTrust": "not_checked",
+        "status": "unknown",
+        "issues": [
+          "PROOF_INVALID"
+        ]
+      },
+      "tamper": "subject identifier changed"
+    },
+    {
+      "id": "tampered-status-index",
+      "description": "credentialStatus index moved after signing (to dodge a revoked bit).",
+      "credential": "credentials/tampered-status-index.json",
+      "statusList": "status-lists/list-a-all-active.json",
+      "expected": {
+        "proof": "unknown",
+        "issuerAuthorization": "unknown",
+        "issuerTrust": "not_checked",
+        "status": "unknown",
+        "issues": [
+          "PROOF_INVALID"
+        ]
+      },
+      "tamper": "status pointer changed"
+    },
+    {
+      "id": "tampered-valid-from",
+      "description": "validFrom back-dated after signing.",
+      "credential": "credentials/tampered-valid-from.json",
+      "statusList": "status-lists/list-a-all-active.json",
+      "expected": {
+        "proof": "unknown",
+        "issuerAuthorization": "unknown",
+        "issuerTrust": "not_checked",
+        "status": "unknown",
+        "issues": [
+          "PROOF_INVALID"
+        ]
+      },
+      "tamper": "validity window changed"
+    },
+    {
+      "id": "tampered-proof-value",
+      "description": "One character of proofValue altered.",
+      "credential": "credentials/tampered-proof-value.json",
+      "statusList": "status-lists/list-a-all-active.json",
+      "expected": {
+        "proof": "unknown",
+        "issuerAuthorization": "unknown",
+        "issuerTrust": "not_checked",
+        "status": "unknown",
+        "issues": [
+          "PROOF_INVALID"
+        ]
+      },
+      "tamper": "signature bytes changed"
+    },
+    {
+      "id": "tampered-proof-removed",
+      "description": "proof property deleted entirely.",
+      "credential": "credentials/tampered-proof-removed.json",
+      "statusList": "status-lists/list-a-all-active.json",
+      "expected": {
+        "proof": "not_checked",
+        "issuerAuthorization": "not_checked",
+        "issuerTrust": "not_checked",
+        "status": "unknown",
+        "issues": [
+          "CREDENTIAL_INVALID"
+        ]
+      },
+      "tamper": "proof removed"
+    },
+    {
+      "id": "tampered-undefined-property",
+      "description": "A property that no pinned context defines is added after signing. A JSON-LD processor NOT running in safe mode silently drops it, so the signature still verifies; the reference verifier rejects the document (schema validation and JSON-LD safe mode).",
+      "credential": "credentials/tampered-undefined-property.json",
+      "statusList": "status-lists/list-a-all-active.json",
+      "expected": {
+        "proof": "not_checked",
+        "issuerAuthorization": "not_checked",
+        "issuerTrust": "not_checked",
+        "status": "unknown",
+        "issues": [
+          "CREDENTIAL_INVALID"
+        ]
+      },
+      "tamper": "undefined term injected",
+      "requiresJsonLdSafeMode": true
+    },
+    {
+      "id": "tampered-undefined-top-level",
+      "description": "An undefined property is added at the top level of the credential after signing.",
+      "credential": "credentials/tampered-undefined-top-level.json",
+      "statusList": "status-lists/list-a-all-active.json",
+      "expected": {
+        "proof": "not_checked",
+        "issuerAuthorization": "not_checked",
+        "issuerTrust": "not_checked",
+        "status": "unknown",
+        "issues": [
+          "CREDENTIAL_INVALID"
+        ]
+      },
+      "tamper": "undefined top-level term",
+      "requiresJsonLdSafeMode": true
+    },
+    {
+      "id": "tampered-undefined-in-subject",
+      "description": "An undefined property is added to credentialSubject after signing.",
+      "credential": "credentials/tampered-undefined-in-subject.json",
+      "statusList": "status-lists/list-a-all-active.json",
+      "expected": {
+        "proof": "not_checked",
+        "issuerAuthorization": "not_checked",
+        "issuerTrust": "not_checked",
+        "status": "unknown",
+        "issues": [
+          "CREDENTIAL_INVALID"
+        ]
+      },
+      "tamper": "undefined term in credentialSubject",
+      "requiresJsonLdSafeMode": true
+    },
+    {
+      "id": "tampered-undefined-in-status",
+      "description": "An undefined property is added to the credentialStatus entry after signing.",
+      "credential": "credentials/tampered-undefined-in-status.json",
+      "statusList": "status-lists/list-a-all-active.json",
+      "expected": {
+        "proof": "not_checked",
+        "issuerAuthorization": "not_checked",
+        "issuerTrust": "not_checked",
+        "status": "unknown",
+        "issues": [
+          "CREDENTIAL_INVALID"
+        ]
+      },
+      "tamper": "undefined term in credentialStatus",
+      "requiresJsonLdSafeMode": true
+    },
+    {
+      "id": "tampered-undefined-in-proof",
+      "description": "An unsigned, undefined property is added to the proof object. The proof configuration is canonicalized separately, so a processor outside safe mode drops it and the signature still verifies.",
+      "credential": "credentials/tampered-undefined-in-proof.json",
+      "statusList": "status-lists/list-a-all-active.json",
+      "expected": {
+        "proof": "not_checked",
+        "issuerAuthorization": "not_checked",
+        "issuerTrust": "not_checked",
+        "status": "unknown",
+        "issues": [
+          "CREDENTIAL_INVALID"
+        ]
+      },
+      "tamper": "undefined term in proof",
+      "requiresJsonLdSafeMode": true
+    },
+    {
+      "id": "tampered-defined-unsigned-property",
+      "description": "A term that the VC 2.0 context DOES define (`name`) is added after signing. It changes the canonical form, so the signature fails with or without safe mode.",
+      "credential": "credentials/tampered-defined-unsigned-property.json",
+      "statusList": "status-lists/list-a-all-active.json",
+      "expected": {
+        "proof": "not_checked",
+        "issuerAuthorization": "not_checked",
+        "issuerTrust": "not_checked",
+        "status": "unknown",
+        "issues": [
+          "CREDENTIAL_INVALID"
+        ]
+      },
+      "tamper": "defined but unsigned term"
+    },
+    {
+      "id": "unauthorized-signing-key",
+      "description": "Valid signature by a key that is NOT listed in the controller document and NOT in the key history.",
+      "credential": "credentials/unauthorized-key.json",
+      "statusList": "status-lists/list-a-all-active.json",
+      "expected": {
+        "proof": "valid",
+        "issuerAuthorization": "invalid",
+        "issuerTrust": "not_checked",
+        "status": "active",
+        "issues": [
+          "KEY_NOT_AUTHORIZED"
+        ]
+      },
+      "expectedControllerOnly": {
+        "proof": "valid",
+        "issuerAuthorization": "invalid",
+        "issuerTrust": "not_checked",
+        "status": "active",
+        "issues": [
+          "KEY_NOT_AUTHORIZED"
+        ]
+      }
+    },
+    {
+      "id": "status-list-unauthorized-signer",
+      "description": "Authentic credential; the status list is validly signed by the unauthorized key.",
+      "credential": "credentials/authentic.json",
+      "statusList": "status-lists/list-unauthorized-signer.json",
+      "expected": {
+        "proof": "valid",
+        "issuerAuthorization": "valid",
+        "issuerTrust": "not_checked",
+        "status": "unknown",
+        "issues": [
+          "STATUS_KEY_NOT_ACTIVE"
+        ]
+      },
+      "expectedControllerOnly": {
+        "proof": "valid",
+        "issuerAuthorization": "valid",
+        "issuerTrust": "not_checked",
+        "status": "unknown",
+        "issues": [
+          "STATUS_PROOF_INVALID"
+        ]
+      }
+    },
+    {
+      "id": "status-list-tampered-bits",
+      "description": "Authentic credential; encodedList edited after signing to claim revocation.",
+      "credential": "credentials/authentic.json",
+      "statusList": "status-lists/list-tampered-bits.json",
+      "expected": {
+        "proof": "valid",
+        "issuerAuthorization": "valid",
+        "issuerTrust": "not_checked",
+        "status": "unknown",
+        "issues": [
+          "STATUS_PROOF_INVALID"
+        ]
+      }
+    },
+    {
+      "id": "status-list-stale",
+      "description": "Authentic credential; the signed list is older than the 1 h freshness policy.",
+      "credential": "credentials/authentic.json",
+      "statusList": "status-lists/list-stale.json",
+      "expected": {
+        "proof": "valid",
+        "issuerAuthorization": "valid",
+        "issuerTrust": "not_checked",
+        "status": "unknown",
+        "issues": [
+          "STATUS_STALE"
+        ]
+      }
+    }
+  ],
+  "sequences": [
+    {
+      "id": "rollback-hides-revocation",
+      "description": "A verifier with rollback memory first observes the newer list (credential 2 revoked), later is shown the OLDER but still-fresh list in which it looks active. It must not answer 'active'.",
+      "steps": [
+        {
+          "credential": "credentials/revoked.json",
+          "statusList": "status-lists/list-b-revokes-2-3.json",
+          "expected": {
+            "proof": "valid",
+            "issuerAuthorization": "valid",
+            "issuerTrust": "not_checked",
+            "status": "revoked",
+            "issues": []
+          }
+        },
+        {
+          "credential": "credentials/revoked.json",
+          "statusList": "status-lists/list-a-all-active.json",
+          "expected": {
+            "proof": "valid",
+            "issuerAuthorization": "valid",
+            "issuerTrust": "not_checked",
+            "status": "unknown",
+            "issues": [
+              "STATUS_ROLLBACK"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "rollback-older-list-for-unrevoked",
+      "description": "Same observation order for an unrevoked credential: the older list is refused even though it would not change the answer. Rollback detection is per list, not per credential.",
+      "steps": [
+        {
+          "credential": "credentials/authentic.json",
+          "statusList": "status-lists/list-b-revokes-2-3.json",
+          "expected": {
+            "proof": "valid",
+            "issuerAuthorization": "valid",
+            "issuerTrust": "not_checked",
+            "status": "active",
+            "issues": []
+          }
+        },
+        {
+          "credential": "credentials/authentic.json",
+          "statusList": "status-lists/list-a-all-active.json",
+          "expected": {
+            "proof": "valid",
+            "issuerAuthorization": "valid",
+            "issuerTrust": "not_checked",
+            "status": "unknown",
+            "issues": [
+              "STATUS_ROLLBACK"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "equivocation-same-time-different-content",
+      "description": "Two different signed lists carry the same validFrom. After observing the first, the second (which would also revoke index 5) is refused as equivocation.",
+      "steps": [
+        {
+          "credential": "credentials/equivocation-target.json",
+          "statusList": "status-lists/list-b-revokes-2-3.json",
+          "expected": {
+            "proof": "valid",
+            "issuerAuthorization": "valid",
+            "issuerTrust": "not_checked",
+            "status": "active",
+            "issues": []
+          }
+        },
+        {
+          "credential": "credentials/equivocation-target.json",
+          "statusList": "status-lists/list-b-equivocal.json",
+          "expected": {
+            "proof": "valid",
+            "issuerAuthorization": "valid",
+            "issuerTrust": "not_checked",
+            "status": "unknown",
+            "issues": [
+              "STATUS_ROLLBACK"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "forward-progress-accepted",
+      "description": "Control: the older list is observed first and the newer one later; the verifier must accept forward progress.",
+      "steps": [
+        {
+          "credential": "credentials/revoked.json",
+          "statusList": "status-lists/list-a-all-active.json",
+          "expected": {
+            "proof": "valid",
+            "issuerAuthorization": "valid",
+            "issuerTrust": "not_checked",
+            "status": "active",
+            "issues": []
+          }
+        },
+        {
+          "credential": "credentials/revoked.json",
+          "statusList": "status-lists/list-b-revokes-2-3.json",
+          "expected": {
+            "proof": "valid",
+            "issuerAuthorization": "valid",
+            "issuerTrust": "not_checked",
+            "status": "revoked",
+            "issues": []
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+name: Conformance checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      suites:
+        description: "Cross-repository suites (consistency always runs)"
+        default: "artifacts,unit,online,browser,docker"
+        required: false
+permissions:
+  contents: read
+jobs:
+  validate:
+    # Vendored artifacts and snapshots verified before install; spec pin, manifest, format, lint,
+    # conformance tests (25), portable vectors, links, licences and audit.
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out (git only; the organisation allows no third-party actions)
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)" fetch -q --no-tags origin "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD
+      - name: Node.js 24 (pinned, checksum-verified)
+        run: bash .github/ci/tools.sh node
+      - name: Vendored artifacts and snapshots match PROVENANCE.json
+        run: node scripts/verify-vendor.mjs
+      - run: npm ci --ignore-scripts
+      - name: Frozen specification copies match the pinned tiwizi-spec digests
+        run: npm run check:spec
+      - name: Coordinated release manifest is derived from the vendored provenance
+        run: node integration/manifest.mjs
+      - run: npm run format:check
+      - run: npm run lint
+      - name: Conformance tests (25)
+        run: npm test
+      - name: Portable vectors (byte-reproducible; Tiwizi against vectors)
+        run: npm run test:vectors
+      - run: npm run check:links
+      - run: npm run license:check
+      - run: npm audit --audit-level=high
+  standards-conformance:
+    # Official standards suites (pinned upstream revisions, digest-checked, downloaded at test time and not
+    # redistributed), the test-only W3C interface adapter, and the Node <-> Python interoperability check.
+    # Library-level results and specification vectors only: NOT a W3C conformance claim. Any failure not
+    # recorded in conformance/official/expected-failures.json fails the job; committed results must match.
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out (git only; the organisation allows no third-party actions)
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)" fetch -q --no-tags origin "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD
+      - name: Node.js 24 (pinned, checksum-verified)
+        run: bash .github/ci/tools.sh node
+      - run: node scripts/verify-vendor.mjs
+      - run: npm ci --ignore-scripts
+      - name: Official suites (pinned tarballs, digest-checked)
+        run: npm run test:official
+      - name: Specification vectors still match the pinned W3C Recommendation
+        run: node conformance/official/extract-eddsa-vectors.mjs --check
+      - name: W3C interface suites through the test-only adapter (pinned, BSD-3/W3C-licensed suites only)
+        run: npm run test:interface
+      - name: Committed official results are current
+        run: git diff --exit-code -- conformance/official/results
+      - name: Independent implementation (Node <-> Python, hash-pinned; 42 checks)
+        run: npm run test:interop
+  cross-suite:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out (git only; the organisation allows no third-party actions)
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)" fetch -q --no-tags origin "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD
+      - name: Node.js 24 (pinned, checksum-verified)
+        run: bash .github/ci/tools.sh node
+      - run: node scripts/verify-vendor.mjs
+      - run: npm ci --ignore-scripts
+      - name: Deno 2.9.6 (pinned, checksum-verified)
+        run: bash .github/ci/tools.sh deno
+      - run: deno run --frozen --lock=conformance/interop/deno.lock --node-modules-dir=none --allow-env=NODE_V8_COVERAGE,JEST_WORKER_ID --allow-read=conformance/fixtures,node_modules/@digitalbazaar/credentials-context/contexts,spec/v0.1/contexts conformance/interop/herculas.ts
+  developer-examples:
+    # Every example runs against the real implementation: SDK from the vendored tarballs, CLI and reference
+    # server from the verified tiwizi-cli / tiwizi-server snapshots, and the Docker example against the real
+    # Compose deployment brought up by the unchanged quickstart (24 checks). 5 tests.
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Check out (git only; the organisation allows no third-party actions)
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)" fetch -q --no-tags origin "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD
+      - name: Node.js 24 (pinned, checksum-verified)
+        run: bash .github/ci/tools.sh node
+      - run: node scripts/verify-vendor.mjs
+      - run: npm ci --ignore-scripts
+      - name: Verified CLI and server snapshots, installed and built
+        run: bash scripts/prepare-sources.sh --build
+      - run: KEEP=1 bash .sources/tiwizi-server/deploy/quickstart.sh
+      - run: TIWIZI_EXAMPLES_DOCKER=1 node --test examples/developer-preview/tests/examples.test.mjs
+      - name: Tear down
+        if: always()
+        run: docker compose -f .sources/tiwizi-server/deploy/compose.yaml -p tiwizi-quickstart --profile setup --profile tools --profile dr --profile web down -v --remove-orphans
+  integration:
+    # Cross-repository validation of release/coordinated-release.json from the vendored snapshots (digest and
+    # git tree verified): consistency, SDK artifact reproduction from source, and each repository's own unit
+    # suites. Manual runs add the real-HTTPS, browser and Docker suites. With TIWIZI_CROSS_REPO_TOKEN (read
+    # access to all Tiwizi repositories) the same run also clones every repository at its manifest commit.
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      TIWIZI_CROSS_REPO_TOKEN: ${{ secrets.TIWIZI_CROSS_REPO_TOKEN }}
+    steps:
+      - name: Check out (git only; the organisation allows no third-party actions)
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)" fetch -q --no-tags origin "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD
+      - name: Node.js 24 (pinned, checksum-verified)
+        run: bash .github/ci/tools.sh node
+      - run: node scripts/verify-vendor.mjs
+      - run: npm ci --ignore-scripts
+      - name: Cross-repository validation (vendored snapshots)
+        run: node integration/run.mjs --mode vendored --suites "${{ github.event.inputs.suites || 'artifacts,unit' }}"
+      - name: Cross-repository validation (git clones at the manifest commits)
+        if: env.TIWIZI_CROSS_REPO_TOKEN != ''
+        run: node integration/run.mjs --mode git --suites artifacts --work integration/results/work-git --report integration/results/git.json
+      - name: Integration report in the job summary
+        if: always()
+        run: |
+          for f in integration/results/*.json; do [ -f "$f" ] && { echo "### $f"; echo '```json'; node -e 'const r=require("./"+process.argv[1]);console.log(JSON.stringify({manifest:r.manifest,mode:r.mode,suites:r.suites,testsPassed:r.testsPassed,failed:r.failed,results:r.results.map(x=>[x.status,x.suite,x.name,x.counts?.passed??null])},null,1))' "$f"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"; done
+  secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out (git only; the organisation allows no third-party actions)
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)" fetch -q --no-tags origin "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD
+      - name: gitleaks 8.24.3 (pinned, checksum-verified)
+        run: bash .github/ci/tools.sh gitleaks
+      - name: Secret scan of the full history
+        run: gitleaks git --redact --exit-code 1

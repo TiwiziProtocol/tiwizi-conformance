@@ -1,0 +1,395 @@
+{
+ "id": "jsonld-flatten",
+ "layer": "library",
+ "title": "JSON-LD 1.1 API: flatten tests",
+ "upstream": {
+  "repository": "https://github.com/w3c/json-ld-api",
+  "commit": "fd4f7eb41f679fb73a54923143c473c3a1d06093",
+  "tarballSha256": "899cef0444cc994b633c85422ebeba8eab4829024198a4cadeaef28adcf717e4"
+ },
+ "subject": {
+  "library": "jsonld",
+  "version": "9.0.0",
+  "resolvedFrom": "jsonld-signatures 11.6.0"
+ },
+ "counts": {
+  "total": 58,
+  "passed": 55,
+  "failed": 3,
+  "notApplicable": 0,
+  "notExecuted": 0
+ },
+ "expectedFailures": 3,
+ "unexpectedFailures": 0,
+ "staleExpectedFailureEntries": [],
+ "notes": [
+  "Offline document loader maps https://w3c.github.io/json-ld-api/tests/ onto the pinned local tree; any other URL is refused.",
+  "Comparison follows tests/README.md (JSON-LD object comparison; blank node remapping where it applies; RDF dataset isomorphism via RDFC-1.0 for toRdf).",
+  "Negative tests compare the processor error code (jsonld error details.code) with the manifest expectErrorCode."
+ ],
+ "tests": [
+  {
+   "id": "flatten#t0001",
+   "name": "drop free-floating nodes",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0002",
+   "name": "basic",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0003",
+   "name": "drop null and unmapped properties",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0004",
+   "name": "optimize @set, keep empty arrays",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0005",
+   "name": "do not expand aliased @id/@type",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0006",
+   "name": "alias keywords",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0007",
+   "name": "date type-coercion",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0008",
+   "name": "@value with @language",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0009",
+   "name": "@graph with terms",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0010",
+   "name": "native types",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0011",
+   "name": "coerced @id",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0012",
+   "name": "@graph with embed",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0013",
+   "name": "flatten already expanded",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0014",
+   "name": "@set of @value objects with keyword aliases",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "failed",
+   "detail": "result differs from expected document",
+   "expectedFailure": {
+    "reason": "@set of @value objects with keyword aliases: flattened output differs from expected.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/flatten-manifest.jsonld (t0014); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "flatten#t0015",
+   "name": "collapse set of sets, keep empty lists",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0016",
+   "name": "context reset",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0017",
+   "name": "@graph and @id aliased",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0018",
+   "name": "override default @language",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0019",
+   "name": "remove @value = null",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0020",
+   "name": "do not remove @graph if not at top-level",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0021",
+   "name": "do not remove @graph at top-level if not only property",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0022",
+   "name": "flatten value with default language",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0023",
+   "name": "Flattening list/set with coercion",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0024",
+   "name": "Multiple contexts",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0025",
+   "name": "Problematic IRI flattening tests",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0026",
+   "name": "Term definition with @id: @type",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "failed",
+   "detail": "unexpected error: invalid IRI mapping: Invalid JSON-LD syntax; term in form of IRI must expand to definition.",
+   "expectedFailure": {
+    "reason": "Same cause as expand#t0026 (term definition with \"@id\": \"@type\" rejected).",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/flatten-manifest.jsonld (t0026); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "flatten#t0027",
+   "name": "Duplicate values in @list and @set",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0028",
+   "name": "Use @vocab in properties and @type but not in @id",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0030",
+   "name": "Language maps",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0031",
+   "name": "type-coercion of native types",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0032",
+   "name": "Null term and @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0033",
+   "name": "Using @vocab with with type-coercion",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0034",
+   "name": "Multiple properties expanding to the same IRI",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0035",
+   "name": "Language maps with @vocab, default language, and colliding property",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0036",
+   "name": "Flattening @index",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0037",
+   "name": "Flattening reverse properties",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0038",
+   "name": "Flattening blank node labels",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "failed",
+   "detail": "result differs from expected document",
+   "expectedFailure": {
+    "reason": "Same family as expand#t0038 (blank node label expansion differs).",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/flatten-manifest.jsonld (t0038); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "flatten#t0039",
+   "name": "Using terms in a reverse-maps",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0040",
+   "name": "language and index expansion on non-objects",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0041",
+   "name": "Free-floating sets and lists",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0042",
+   "name": "List objects not equivalent",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0043",
+   "name": "Sample test manifest extract",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0044",
+   "name": "compactArrays option",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0045",
+   "name": "Blank nodes with reverse properties",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0046",
+   "name": "Empty string as identifier",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0047",
+   "name": "Flatten using relative fragment identifier properly joins to base",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0048",
+   "name": "@list with embedded object",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#t0049",
+   "name": "context with JavaScript Object property names",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#te001",
+   "name": "Conflicting indexes",
+   "type": "jld:NegativeEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#tin01",
+   "name": "Basic Included array",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#tin02",
+   "name": "Basic Included object",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#tin03",
+   "name": "Multiple properties mapping to @included are folded together",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#tin04",
+   "name": "Included containing @included",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#tin05",
+   "name": "Property value with @included",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#tin06",
+   "name": "json.api example",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#tli01",
+   "name": "@list containing an deep list",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#tli02",
+   "name": "@list containing empty @list",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "flatten#tli03",
+   "name": "@list containing mixed list values",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest",
+   "outcome": "passed"
+  }
+ ]
+}

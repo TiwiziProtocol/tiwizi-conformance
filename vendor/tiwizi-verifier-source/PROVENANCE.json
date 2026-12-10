@@ -1,0 +1,17 @@
+{
+  "source": {
+    "repository": "TiwiziProtocol/tiwizi-verifier",
+    "commit": "faa7e7a65949644161692b3e0868499f204121e6",
+    "tree": "0514c855c5d281c36f31c4e254269321b152994c",
+    "modified": false
+  },
+  "kind": "source-snapshot",
+  "build": "git archive --format=tar faa7e7a65949644161692b3e0868499f204121e6",
+  "artifacts": [
+    {
+      "file": "tiwizi-verifier-faa7e7a65949.tar",
+      "sha256": "72ad03d10e348d70223a8e8f5d014a63a67a7c8dafaf738cc8da317fed1cab76",
+      "integrity": "sha512-7StQFI5g1Pyb5gRPRW6MQmw+IbQaNHezw6HH0w2Kj8btuKQQ09TW6aaI6C6da3HjiI9E0jd8xLFXCIqB/OiqJQ=="
+    }
+  ]
+}

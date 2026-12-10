@@ -1,0 +1,7 @@
+{
+  "@context": "https://w3id.org/security/multikey/v1",
+  "id": "https://issuer.example.org/issuer#z6MkfYrvTe3sVMuqqKYRSs6npoko9YKRCgz25aaoz9RpCq2h",
+  "type": "Multikey",
+  "controller": "https://issuer.example.org/issuer",
+  "publicKeyMultibase": "z6MkfYrvTe3sVMuqqKYRSs6npoko9YKRCgz25aaoz9RpCq2h"
+}

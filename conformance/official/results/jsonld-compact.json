@@ -1,0 +1,1534 @@
+{
+ "id": "jsonld-compact",
+ "layer": "library",
+ "title": "JSON-LD 1.1 API: compact tests",
+ "upstream": {
+  "repository": "https://github.com/w3c/json-ld-api",
+  "commit": "fd4f7eb41f679fb73a54923143c473c3a1d06093",
+  "tarballSha256": "899cef0444cc994b633c85422ebeba8eab4829024198a4cadeaef28adcf717e4"
+ },
+ "subject": {
+  "library": "jsonld",
+  "version": "9.0.0",
+  "resolvedFrom": "jsonld-signatures 11.6.0"
+ },
+ "counts": {
+  "total": 247,
+  "passed": 243,
+  "failed": 4,
+  "notApplicable": 0,
+  "notExecuted": 0
+ },
+ "expectedFailures": 4,
+ "unexpectedFailures": 0,
+ "staleExpectedFailureEntries": [],
+ "notes": [
+  "Offline document loader maps https://w3c.github.io/json-ld-api/tests/ onto the pinned local tree; any other URL is refused.",
+  "Comparison follows tests/README.md (JSON-LD object comparison; blank node remapping where it applies; RDF dataset isomorphism via RDFC-1.0 for toRdf).",
+  "Negative tests compare the processor error code (jsonld error details.code) with the manifest expectErrorCode."
+ ],
+ "tests": [
+  {
+   "id": "compact#t0001",
+   "name": "drop free-floating nodes",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0002",
+   "name": "basic",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0003",
+   "name": "drop null and unmapped properties",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0004",
+   "name": "optimize @set, keep empty arrays",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0005",
+   "name": "@type and prefix compaction",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0006",
+   "name": "keep expanded object format if @type doesn't match",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0007",
+   "name": "add context",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0008",
+   "name": "alias keywords",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0009",
+   "name": "compact @id",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0010",
+   "name": "array to @graph",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0011",
+   "name": "compact date",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0012",
+   "name": "native types",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0013",
+   "name": "@value with @language",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0014",
+   "name": "array to aliased @graph",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0015",
+   "name": "best match compaction",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0016",
+   "name": "recursive named graphs",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0017",
+   "name": "A term mapping to null removes the mapping",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0018",
+   "name": "best matching term for lists",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0019",
+   "name": "Keep duplicate values in @list and @set",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0020",
+   "name": "Compact @id that is a property IRI when @container is @list",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0021",
+   "name": "Compact properties and types using @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0022",
+   "name": "@list compaction of nested properties",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0023",
+   "name": "prefer @vocab over compacted IRIs",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0024",
+   "name": "most specific term matching in @list.",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0025",
+   "name": "Language maps",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0026",
+   "name": "Language map term selection with complications",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0027",
+   "name": "@container: @set with multiple values",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0028",
+   "name": "Alias keywords and use @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0029",
+   "name": "Simple @index map",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0030",
+   "name": "non-matching @container: @index",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0031",
+   "name": "Compact @reverse",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0032",
+   "name": "Compact keys in reverse-maps",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0033",
+   "name": "Compact reverse-map to reverse property",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0034",
+   "name": "Skip property with @reverse if no match",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0035",
+   "name": "Compact @reverse node references using strings",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0036",
+   "name": "Compact reverse properties using index containers",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0037",
+   "name": "Compact keys in @reverse using @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0038",
+   "name": "Index map round-tripping",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "failed",
+   "detail": "result differs from expected document",
+   "expectedFailure": {
+    "reason": "Index map round-tripping: compacted output differs from the expected document.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/compact-manifest.jsonld (t0038); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "compact#ta038",
+   "name": "Index map round-tripping",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0039",
+   "name": "@graph is array",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0040",
+   "name": "@list is array",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0041",
+   "name": "index rejects term having @list",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0042",
+   "name": "@list keyword aliasing",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0043",
+   "name": "select term over @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0044",
+   "name": "@type: @vocab in reverse-map",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0045",
+   "name": "@id value uses relative IRI, not term",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0046",
+   "name": "multiple objects without @context use @graph",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0047",
+   "name": "Round-trip relative URLs",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0048",
+   "name": "term with @language: null",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0049",
+   "name": "Round tripping of lists that contain just IRIs",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0050",
+   "name": "Reverse properties require @type: @id to use string values",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0051",
+   "name": "Round tripping @list with scalar",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0052",
+   "name": "Round tripping @list with scalar and @graph alias",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0053",
+   "name": "Use @type: @vocab if no @type: @id",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0054",
+   "name": "Compact to @type: @vocab and compact @id to term",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0055",
+   "name": "Round tripping @type: @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0056",
+   "name": "Prefer @type: @vocab over @type: @id for terms",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0057",
+   "name": "Complex round tripping @type: @vocab and @type: @id",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0058",
+   "name": "Prefer @type: @id over @type: @vocab for non-terms",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0059",
+   "name": "Term with @type: @vocab if no @type: @id",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0060",
+   "name": "Term with @type: @id if no @type: @vocab and term value",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0061",
+   "name": "@type: @vocab/@id with values matching either",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0062",
+   "name": "@type: @vocab and relative IRIs",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0063",
+   "name": "Compact IRI round-tripping with @type: @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0064",
+   "name": "Compact language-tagged and indexed strings to index-map",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0065",
+   "name": "Language-tagged and indexed strings with language-map",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0066",
+   "name": "Relative IRIs",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0067",
+   "name": "Reverse properties with blank nodes",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0068",
+   "name": "Single value reverse properties",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0069",
+   "name": "Single value reverse properties with @set",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0070",
+   "name": "compactArrays option",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0071",
+   "name": "Input has multiple @contexts, output has one",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0072",
+   "name": "Default language and unmapped properties",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0073",
+   "name": "Mapped @id and @type",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0074",
+   "name": "Container as a list with type of @id",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0075",
+   "name": "Compact using relative fragment identifier",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0076",
+   "name": "Compacting IRI equivalent to base",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0077",
+   "name": "Compact a @graph container",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0078",
+   "name": "Compact a [@graph, @set] container",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0079",
+   "name": "Compact a @graph container having @index",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0080",
+   "name": "Do not compact a graph having @id with a term having an @graph container",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0081",
+   "name": "Compact a [@graph, @index] container",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0082",
+   "name": "Compact a [@graph, @index, @set] container",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0083",
+   "name": "[@graph, @index] does not compact graph with @id",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0084",
+   "name": "Compact a simple graph with a [@graph, @id] container",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0085",
+   "name": "Compact a named graph with a [@graph, @id] container",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0086",
+   "name": "Compact a simple graph with a [@graph, @id, @set] container",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0087",
+   "name": "Compact a named graph with a [@graph, @id, @set] container",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0088",
+   "name": "Compact a graph with @index using a [@graph, @id] container",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0089",
+   "name": "Language map term selection with complications",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0090",
+   "name": "Compact input with @graph container to output without @graph container",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0091",
+   "name": "Compact input with @graph container to output without @graph container with compactArrays unset",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0092",
+   "name": "Compact input with [@graph, @set] container to output without [@graph, @set] container",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0093",
+   "name": "Compact input with [@graph, @set] container to output without [@graph, @set] container with compactArrays unset",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0094",
+   "name": "Compact input with [@graph, @set] container to output without [@graph, @set] container",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0095",
+   "name": "Relative propererty IRIs with @vocab: ''",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0096",
+   "name": "Compact @graph container (multiple graphs)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0097",
+   "name": "Compact [@graph, @set] container (multiple graphs)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0098",
+   "name": "Compact [@graph, @index] container (multiple indexed objects)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0099",
+   "name": "Compact [@graph, @index, @set] container (multiple indexed objects)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0100",
+   "name": "Compact [@graph, @id] container (multiple indexed objects)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0101",
+   "name": "Compact [@graph, @id, @set] container (multiple indexed objects)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0102",
+   "name": "Compact [@graph, @index] container (multiple indexes and objects)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0103",
+   "name": "Compact [@graph, @id] container (multiple ids and objects)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0104",
+   "name": "Compact @type with @container: @set",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0105",
+   "name": "Compact @type with @container: @set using an alias of @type",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0106",
+   "name": "Do not compact @type with @container: @set to an array using an alias of @type",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0107",
+   "name": "Relative propererty IRIs with @vocab: ''",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0108",
+   "name": "context with JavaScript Object property names",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0109",
+   "name": "Compact @graph container (multiple objects)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0110",
+   "name": "Compact [@graph, @set] container (multiple objects)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0111",
+   "name": "Keyword-like relative IRIs",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0112",
+   "name": "Compact property index using Compact IRI index",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "failed",
+   "detail": "unexpected error: IRI confused with prefix: Absolute IRI \"ex:name\" confused with prefix \"ex\".",
+   "expectedFailure": {
+    "reason": "Compact property index using a compact IRI index: jsonld raises \"IRI confused with prefix\" where the suite expects a result.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/compact-manifest.jsonld (t0112); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "compact#t0113",
+   "name": "Compact property index using Absolute IRI index",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "failed",
+   "detail": "result differs from expected document",
+   "expectedFailure": {
+    "reason": "Compact property index using an absolute IRI index: result differs from expected.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/compact-manifest.jsonld (t0113); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "compact#t0114",
+   "name": "Reverse term with property based indexed container",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#t0115",
+   "name": "Empty array is significant for candidate selection",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc001",
+   "name": "adding new term",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc002",
+   "name": "overriding a term",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc003",
+   "name": "property and value with different terms mapping to the same expanded property",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc004",
+   "name": "deep @context affects nested nodes",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc005",
+   "name": "scoped context layers on intemediate contexts",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc006",
+   "name": "adding new term",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc007",
+   "name": "overriding a term",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc008",
+   "name": "alias of @type",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc009",
+   "name": "deep @type-scoped @context does NOT affect nested nodes",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc010",
+   "name": "scoped context layers on intemediate contexts",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc011",
+   "name": "applies context for all values",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc012",
+   "name": "orders @type terms when applying scoped contexts",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc013",
+   "name": "deep property-term scoped @context in @type-scoped @context affects nested nodes",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc014",
+   "name": "type-scoped context nullification",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc015",
+   "name": "type-scoped base",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc016",
+   "name": "type-scoped vocab",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc017",
+   "name": "multiple type-scoped contexts are properly reverted",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc018",
+   "name": "multiple type-scoped types resolved against previous context",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc019",
+   "name": "type-scoped context with multiple property scoped terms",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc020",
+   "name": "type-scoped value",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc021",
+   "name": "type-scoped value mix",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc022",
+   "name": "type-scoped property-scoped contexts including @type:@vocab",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc023",
+   "name": "composed type-scoped property-scoped contexts including @type:@vocab",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc024",
+   "name": "type-scoped + property-scoped + values evaluates against previous context",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc025",
+   "name": "type-scoped + graph container",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc026",
+   "name": "@propagate: true on type-scoped context",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc027",
+   "name": "@propagate: false on property-scoped context",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tc028",
+   "name": "Empty-property scoped context does not affect term selection.",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tdi01",
+   "name": "term direction null",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tdi02",
+   "name": "use alias of @direction",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tdi03",
+   "name": "term selection with lists and direction",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tdi04",
+   "name": "simple language map with term direction",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tdi05",
+   "name": "simple language map with overriding term direction",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tdi06",
+   "name": "simple language map with overriding null direction",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tdi07",
+   "name": "simple language map with mismatching term direction",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#te001",
+   "name": "Compaction to list of lists",
+   "type": "jld:NegativeEvaluationTest,jld:CompactTest",
+   "outcome": "failed",
+   "detail": "expected error \"compaction to list of lists\", got \"invalid term definition\"",
+   "expectedFailure": {
+    "reason": "Compaction to list of lists: jsonld reports error code \"invalid term definition\" instead of the expected \"compaction to list of lists\" (error-code mismatch).",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/compact-manifest.jsonld (te001); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "compact#te002",
+   "name": "Absolute IRI confused with Compact IRI",
+   "type": "jld:NegativeEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#ten01",
+   "name": "Nest term not defined",
+   "type": "jld:NegativeEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tep05",
+   "name": "processingMode json-ld-1.0 conflicts with @version: 1.1",
+   "type": "jld:NegativeEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tep06",
+   "name": "@version must be 1.1",
+   "type": "jld:NegativeEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tep07",
+   "name": "@prefix is not allowed in 1.0",
+   "type": "jld:NegativeEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tep08",
+   "name": "@prefix must be a boolean",
+   "type": "jld:NegativeEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tep09",
+   "name": "@prefix not allowed on compact IRI term",
+   "type": "jld:NegativeEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tep10",
+   "name": "@nest is not allowed in 1.0",
+   "type": "jld:NegativeEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tep11",
+   "name": "@context is not allowed in 1.0",
+   "type": "jld:NegativeEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tep12",
+   "name": "@container may not be an array in 1.0",
+   "type": "jld:NegativeEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tep13",
+   "name": "@container may not be @id in 1.0",
+   "type": "jld:NegativeEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tep14",
+   "name": "@container may not be @type in 1.0",
+   "type": "jld:NegativeEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tep15",
+   "name": "@container may not be @graph in 1.0",
+   "type": "jld:NegativeEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tin01",
+   "name": "Basic Included array",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tin02",
+   "name": "Basic Included object",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tin03",
+   "name": "Multiple properties mapping to @included are folded together",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tin04",
+   "name": "Included containing @included",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tin05",
+   "name": "Property value with @included",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tjs01",
+   "name": "Compact JSON literal (boolean true)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tjs02",
+   "name": "Compact JSON literal (boolean false)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tjs03",
+   "name": "Compact JSON literal (double)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tjs04",
+   "name": "Compact JSON literal (double-zero)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tjs05",
+   "name": "Compact JSON literal (integer)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tjs06",
+   "name": "Compact JSON literal (object)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tjs07",
+   "name": "Compact JSON literal (array)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tjs08",
+   "name": "Compact already expanded JSON literal",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tjs09",
+   "name": "Compact already expanded JSON literal with aliased keys",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tjs10",
+   "name": "Compact JSON literal (string)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tjs11",
+   "name": "Compact JSON literal (null)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tla01",
+   "name": "most specific term matching in @list.",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tli01",
+   "name": "coerced @list containing an empty list",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tli02",
+   "name": "coerced @list containing a list",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tli03",
+   "name": "coerced @list containing an deep list",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tli04",
+   "name": "coerced @list containing multiple lists",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tli05",
+   "name": "coerced @list containing mixed list values",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm001",
+   "name": "Indexes to object not having an @id",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm002",
+   "name": "Indexes to object already having an @id",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm003",
+   "name": "Indexes to object not having an @type",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm004",
+   "name": "Indexes to object already having an @type",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm005",
+   "name": "Indexes to object using compact IRI @id",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm006",
+   "name": "Indexes using compacted @type",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm007",
+   "name": "When type is in a type map",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm008",
+   "name": "@index map with @none node definition",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm009",
+   "name": "@index map with @none value",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm010",
+   "name": "@index map with @none value using alias of @none",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm011",
+   "name": "@language map with no @language",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm012",
+   "name": "language map with no @language using alias of @none",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm013",
+   "name": "id map using @none",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm014",
+   "name": "id map using @none with alias",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm015",
+   "name": "type map using @none with alias",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm016",
+   "name": "type map using @none with alias",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm017",
+   "name": "graph index map using @none",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm018",
+   "name": "graph id map using @none",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm019",
+   "name": "graph id map using alias of @none",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm020",
+   "name": "node reference compacts to string value of type map",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm021",
+   "name": "node reference compacts to string value of type map with @type: @id",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm022",
+   "name": "node reference compacts to string value of type map with @type: @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tm023",
+   "name": "compact IRI with container: @type",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tn001",
+   "name": "Indexes to @nest for property with @nest",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tn002",
+   "name": "Indexes to @nest for all properties with @nest",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tn003",
+   "name": "Nests using alias of @nest",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tn004",
+   "name": "Arrays of nested values",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tn005",
+   "name": "Nested @container: @list",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tn006",
+   "name": "Nested @container: @index",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tn007",
+   "name": "Nested @container: @language",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tn008",
+   "name": "Nested @container: @type",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tn009",
+   "name": "Nested @container: @id",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tn010",
+   "name": "Multiple nest aliases",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tn011",
+   "name": "Nests using alias of @nest (defined with @id)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tp001",
+   "name": "Compact IRI will not use an expanded term definition in 1.0",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tp002",
+   "name": "Compact IRI does not use expanded term definition in 1.1",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tp003",
+   "name": "Compact IRI does not use simple term that does not end with a gen-delim",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tp004",
+   "name": "Compact IRIs using simple terms ending with gen-delim",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tp005",
+   "name": "Compact IRI uses term with definition including @prefix: true",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tp006",
+   "name": "Compact IRI uses term with definition including @prefix: true",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tp007",
+   "name": "Compact IRI not used as prefix",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tp008",
+   "name": "Compact IRI does not use term with definition including @prefix: false",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tpi01",
+   "name": "property-valued index indexes property value, instead of property (value)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tpi02",
+   "name": "property-valued index indexes property value, instead of property (multiple values)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tpi03",
+   "name": "property-valued index indexes property value, instead of property (node)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tpi04",
+   "name": "property-valued index indexes property value, instead of property (multiple nodes)",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tpi05",
+   "name": "property-valued index indexes using @none if no property value exists",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tpi06",
+   "name": "property-valued index indexes using @none if no property value does not compact to string",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tpr01",
+   "name": "Check illegal clearing of context with protected terms",
+   "type": "jld:NegativeEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tpr02",
+   "name": "Check illegal overriding of protected term",
+   "type": "jld:NegativeEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tpr03",
+   "name": "Check illegal overriding of protected term from type-scoped context",
+   "type": "jld:NegativeEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tpr04",
+   "name": "Check legal overriding of protected term from property-scoped context",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tpr05",
+   "name": "Check legal overriding of type-scoped protected term from nested node",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tr001",
+   "name": "Expands and compacts to document base by default",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#tr002",
+   "name": "Expands and does not compact to document base with compactToRelative false",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#ts001",
+   "name": "@context with single array values",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#ts002",
+   "name": "@context with array including @set uses array values",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#ttn01",
+   "name": "@type: @none does not compact values",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#ttn02",
+   "name": "@type: @none does not use arrays by default",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "compact#ttn03",
+   "name": "@type: @none uses arrays with @container: @set",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest",
+   "outcome": "passed"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "id": "eddsa-rdfc-2022-spec-vectors",
+ "layer": "library",
+ "title": "Data Integrity EdDSA Cryptosuites v1.0 (W3C Recommendation 2025-05-15): Appendix B eddsa-rdfc-2022 example vectors",
+ "upstream": {
+  "document": "https://www.w3.org/TR/2025/REC-vc-di-eddsa-20250515/",
+  "retrieved": "2026-12-09",
+  "documentSha256": "d404f372131a0e237d85aa3a6887aa54acadb862714d73e7b001ba789b5716eb"
+ },
+ "subject": {
+  "libraries": {
+   "jsonld": "9.0.0",
+   "rdf-canonize": "5.0.0",
+   "jsonld-signatures": "11.6.0",
+   "@digitalbazaar/vc": "7.3.0",
+   "@digitalbazaar/data-integrity": "2.5.0",
+   "@digitalbazaar/eddsa-rdfc-2022-cryptosuite": "1.3.0",
+   "@digitalbazaar/ed25519-multikey": "1.3.1"
+  }
+ },
+ "counts": {
+  "total": 22,
+  "passed": 18,
+  "failed": 2,
+  "notApplicable": 2,
+  "notExecuted": 0
+ },
+ "expectedFailures": 2,
+ "unexpectedFailures": 0,
+ "staleExpectedFailureEntries": [],
+ "notes": [
+  "Vectors are the specification's own example data (conformance/official/vectors/…), extracted with citation by extract-eddsa-vectors.mjs; they are specification examples, not an official W3C test suite.",
+  "Key, created timestamp and contexts are fixed, so the signature is deterministic and compared byte-for-byte with the published proofValue."
+ ],
+ "tests": [
+  {
+   "id": "B.1/canonical-credential",
+   "name": "B.1 canonical form of the unsecured credential",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.1/credential-hash",
+   "name": "B.1 SHA-256 of the canonical credential",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.1/canonical-proof-options",
+   "name": "B.1 canonical form of the proof options document",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.1/proof-options-hash",
+   "name": "B.1 SHA-256 of the canonical proof options",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.1/combined-hash",
+   "name": "B.1 proof-options hash followed by credential hash",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.1/signature",
+   "name": "B.1 Ed25519 signature over the combined hash (hex)",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.1/signed-credential",
+   "name": "B.1 issuing through vc/data-integrity reproduces the specification's signed credential",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.1/verify-proof",
+   "name": "B.1 Verify Proof (specification §3.2.2) accepts the specification's signed credential",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.1/verify-proof-tampered",
+   "name": "B.1 Verify Proof rejects the signed credential after altering one claim (negative control added by Tiwizi, not upstream)",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.1/verify-vc-layer",
+   "name": "B.1 @digitalbazaar/vc verifyCredential accepts the specification's signed credential",
+   "outcome": "failed",
+   "detail": "verified=false [\"Credential issuer must match the verification method controller.\"]",
+   "expectedFailure": {
+    "reason": "@digitalbazaar/vc verifyCredential enforces 'Credential issuer must match the verification method controller'. The specification example credentials use an issuer unrelated to the did:key controller of the signing key, so the VC-layer check rejects them. The data-integrity proof itself verifies (see verify-proof) and signing reproduces the published proofValue byte for byte. Not a proof failure; a stricter application-layer policy in the library.",
+    "note": "https://www.w3.org/TR/2025/REC-vc-di-eddsa-20250515/#b.1"
+   }
+  },
+  {
+   "id": "B.2/canonical-credential",
+   "name": "B.2 canonical form of the unsecured credential",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.2/credential-hash",
+   "name": "B.2 SHA-256 of the canonical credential",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.2/canonical-proof-options",
+   "name": "B.2 canonical form of the proof options document",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.2/proof-options-hash",
+   "name": "B.2 SHA-256 of the canonical proof options",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.2/combined-hash",
+   "name": "B.2 proof-options hash followed by credential hash",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.2/signature",
+   "name": "B.2 Ed25519 signature over the combined hash (hex)",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.2/signed-credential",
+   "name": "B.2 issuing through vc/data-integrity reproduces the specification's signed credential",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.2/verify-proof",
+   "name": "B.2 Verify Proof (specification §3.2.2) accepts the specification's signed credential",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.2/verify-proof-tampered",
+   "name": "B.2 Verify Proof rejects the signed credential after altering one claim (negative control added by Tiwizi, not upstream)",
+   "outcome": "passed"
+  },
+  {
+   "id": "B.2/verify-vc-layer",
+   "name": "B.2 @digitalbazaar/vc verifyCredential accepts the specification's signed credential",
+   "outcome": "failed",
+   "detail": "verified=false [\"Credential issuer must match the verification method controller.\"]",
+   "expectedFailure": {
+    "reason": "@digitalbazaar/vc verifyCredential enforces 'Credential issuer must match the verification method controller'. The specification example credentials use an issuer unrelated to the did:key controller of the signing key, so the VC-layer check rejects them. The data-integrity proof itself verifies (see verify-proof) and signing reproduces the published proofValue byte for byte. Not a proof failure; a stricter application-layer policy in the library.",
+    "note": "https://www.w3.org/TR/2025/REC-vc-di-eddsa-20250515/#b.2"
+   }
+  },
+  {
+   "id": "B.3",
+   "name": "Appendix B.3 Representation: eddsa-jcs-2022",
+   "outcome": "not-applicable",
+   "detail": "eddsa-jcs-2022 is a different cryptosuite; the Tiwizi profile uses only eddsa-rdfc-2022"
+  },
+  {
+   "id": "B.4",
+   "name": "Appendix B.4 Representation: Ed25519Signature2020",
+   "outcome": "not-applicable",
+   "detail": "Ed25519Signature2020 is a legacy suite outside the Tiwizi profile"
+  }
+ ]
+}

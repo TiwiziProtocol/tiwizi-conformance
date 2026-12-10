@@ -1,0 +1,61 @@
+{
+  "credential": {
+    "@context": [
+      "https://www.w3.org/ns/credentials/v2",
+      "urn:volunteer-protocol:v0.1:context"
+    ],
+    "id": "urn:uuid:9c03a810-249e-4de7-bf5d-ec9eb2b9f001",
+    "type": ["VerifiableCredential", "VolunteerContributionCredential"],
+    "issuer": "https://issuer.example.org/organization",
+    "validFrom": "2025-01-01T00:00:00Z",
+    "credentialSubject": {
+      "id": "urn:uuid:4fc72905-707a-4ce3-943f-91e141d18888",
+      "contribution": {
+        "activityId": "urn:uuid:2642061a-7319-450d-bf2c-061455c50001",
+        "start": "2024-12-30T09:00:00Z",
+        "end": "2024-12-30T12:00:00Z",
+        "approvedMinutes": 150,
+        "role": "Community support",
+        "approvalMethod": "manual_review"
+      }
+    },
+    "credentialStatus": {
+      "id": "https://issuer.example.org/status/1#42",
+      "type": "BitstringStatusListEntry",
+      "statusPurpose": "revocation",
+      "statusListIndex": "42",
+      "statusListCredential": "https://issuer.example.org/status/1"
+    },
+    "proof": {
+      "type": "DataIntegrityProof",
+      "created": "2026-12-05T23:59:43Z",
+      "verificationMethod": "https://issuer.example.org/organization#z6MknvoBYWx6PDqHj8x2Vu3CPKcN76aTXLfGy1gP6vGdDtDK",
+      "cryptosuite": "eddsa-rdfc-2022",
+      "proofPurpose": "assertionMethod",
+      "proofValue": "zjG3t1dEUDQ6bYH7moh8zK7wzCxnF8X2vLhYqTCu46GhQku15e4GCqZfuyCKBm4YVYj2M3ZheSRAxgmTsmnRbSxQ"
+    }
+  },
+  "publicKey": {
+    "@context": "https://w3id.org/security/multikey/v1",
+    "id": "https://issuer.example.org/organization#z6MknvoBYWx6PDqHj8x2Vu3CPKcN76aTXLfGy1gP6vGdDtDK",
+    "type": "Multikey",
+    "controller": "https://issuer.example.org/organization",
+    "publicKeyMultibase": "z6MknvoBYWx6PDqHj8x2Vu3CPKcN76aTXLfGy1gP6vGdDtDK"
+  },
+  "controller": {
+    "@context": [
+      "https://www.w3.org/ns/did/v1",
+      "https://w3id.org/security/multikey/v1"
+    ],
+    "id": "https://issuer.example.org/organization",
+    "assertionMethod": [
+      {
+        "@context": "https://w3id.org/security/multikey/v1",
+        "id": "https://issuer.example.org/organization#z6MknvoBYWx6PDqHj8x2Vu3CPKcN76aTXLfGy1gP6vGdDtDK",
+        "type": "Multikey",
+        "controller": "https://issuer.example.org/organization",
+        "publicKeyMultibase": "z6MknvoBYWx6PDqHj8x2Vu3CPKcN76aTXLfGy1gP6vGdDtDK"
+      }
+    ]
+  }
+}

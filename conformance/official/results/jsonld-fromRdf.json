@@ -1,0 +1,399 @@
+{
+ "id": "jsonld-fromRdf",
+ "layer": "library",
+ "title": "JSON-LD 1.1 API: fromRdf tests",
+ "upstream": {
+  "repository": "https://github.com/w3c/json-ld-api",
+  "commit": "fd4f7eb41f679fb73a54923143c473c3a1d06093",
+  "tarballSha256": "899cef0444cc994b633c85422ebeba8eab4829024198a4cadeaef28adcf717e4"
+ },
+ "subject": {
+  "library": "jsonld",
+  "version": "9.0.0",
+  "resolvedFrom": "jsonld-signatures 11.6.0"
+ },
+ "counts": {
+  "total": 54,
+  "passed": 47,
+  "failed": 7,
+  "notApplicable": 0,
+  "notExecuted": 0
+ },
+ "expectedFailures": 7,
+ "unexpectedFailures": 0,
+ "staleExpectedFailureEntries": [],
+ "notes": [
+  "Offline document loader maps https://w3c.github.io/json-ld-api/tests/ onto the pinned local tree; any other URL is refused.",
+  "Comparison follows tests/README.md (JSON-LD object comparison; blank node remapping where it applies; RDF dataset isomorphism via RDFC-1.0 for toRdf).",
+  "Negative tests compare the processor error code (jsonld error details.code) with the manifest expectErrorCode."
+ ],
+ "tests": [
+  {
+   "id": "fromRdf#t0001",
+   "name": "Object Lists",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0002",
+   "name": "Native Types",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0003",
+   "name": "BNodes and references",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0004",
+   "name": "Lists",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0005",
+   "name": "Document with list",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0006",
+   "name": "Two graphs having same subject but different values",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0007",
+   "name": "Graph with multiple named graphs",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0008",
+   "name": "List conversion",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "failed",
+   "detail": "result differs from expected document",
+   "expectedFailure": {
+    "reason": "List conversion: output differs from expected for the ill-formed/edge list structure.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/fromRdf-manifest.jsonld (t0008); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "fromRdf#t0009",
+   "name": "List conversion with IRI nodes",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0010",
+   "name": "List pattern without rdf:nil",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0011",
+   "name": "List pattern with extra properties",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0012",
+   "name": "List pattern with cycles",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0013",
+   "name": "List pattern with multiple values of rdf:first",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0014",
+   "name": "List pattern with multiple values of rdf:rest",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0015",
+   "name": "List pattern with IRI rdf:rest",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0016",
+   "name": "List pattern with type rdf:List",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0017",
+   "name": "Remove duplicate triples",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0018",
+   "name": "use native types flag set to true",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0019",
+   "name": "use rdf:type flag set to false",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0020",
+   "name": "list with node shared across graphs",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0021",
+   "name": "list with node shared across graphs (same triple in different graphs)",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0022",
+   "name": "list from duplicate triples",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0023",
+   "name": "triple with RDF nil subject",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0024",
+   "name": "multiple languages for same subject+property+value",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0025",
+   "name": "multiple types for same subject+property+value",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0026",
+   "name": "triple with rdf:first property and rdf:nil value",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#t0027",
+   "name": "use native types flag with values that cannot be serialized to JSON",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "failed",
+   "detail": "unexpected error: Error: N-Quads parse error on line 9.",
+   "expectedFailure": {
+    "reason": "The jsonld N-Quads parser rejects the input file (it contains a comment line and blank lines); the processor cannot ingest the official N-Quads input.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/fromRdf-manifest.jsonld (t0027); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "fromRdf#t0028",
+   "name": "use native types flag with non-native values",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "failed",
+   "detail": "result differs from expected document",
+   "expectedFailure": {
+    "reason": "useNativeTypes with non-native values: converted output differs from expected.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/fromRdf-manifest.jsonld (t0028); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "fromRdf#tdi01",
+   "name": "rdfDirection: null with i18n literal with direction and no language",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#tdi02",
+   "name": "rdfDirection: null with i18n literal with direction and language",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#tdi03",
+   "name": "rdfDirection: null with compound literal with direction and no language",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#tdi04",
+   "name": "rdfDirection: null with compound literal with direction and language",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#tdi05",
+   "name": "rdfDirection: i18n-datatype with i18n literal with direction and no language",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed",
+   "informative": true
+  },
+  {
+   "id": "fromRdf#tdi06",
+   "name": "rdfDirection: i18n-datatype with i18n literal with direction and language",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed",
+   "informative": true
+  },
+  {
+   "id": "fromRdf#tdi07",
+   "name": "rdfDirection: i18n-datatype with compound literal with direction and no language",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed",
+   "informative": true
+  },
+  {
+   "id": "fromRdf#tdi08",
+   "name": "rdfDirection: i18n-datatype with compound literal with direction and language",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed",
+   "informative": true
+  },
+  {
+   "id": "fromRdf#tdi09",
+   "name": "rdfDirection: compound-literal with i18n literal with direction and no language",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "failed",
+   "detail": "unexpected error: jsonld.InvalidRdfDirection: Unsupported rdfDirection value.",
+   "informative": true,
+   "expectedFailure": {
+    "reason": "rdfDirection \"compound-literal\" is not supported by jsonld (\"Unsupported rdfDirection value\"). Not marked optional by a requires entry in the manifest, so recorded as a failure.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/fromRdf-manifest.jsonld (tdi09); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "fromRdf#tdi10",
+   "name": "rdfDirection: compound-literal with i18n literal with direction and language",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "failed",
+   "detail": "unexpected error: jsonld.InvalidRdfDirection: Unsupported rdfDirection value.",
+   "informative": true,
+   "expectedFailure": {
+    "reason": "Same cause as fromRdf#tdi09.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/fromRdf-manifest.jsonld (tdi10); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "fromRdf#tdi11",
+   "name": "rdfDirection: compound-literal with compound literal with direction and no language",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "failed",
+   "detail": "unexpected error: jsonld.InvalidRdfDirection: Unsupported rdfDirection value.",
+   "informative": true,
+   "expectedFailure": {
+    "reason": "Same cause as fromRdf#tdi09.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/fromRdf-manifest.jsonld (tdi11); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "fromRdf#tdi12",
+   "name": "rdfDirection: compound-literal with compound literal with direction and language",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "failed",
+   "detail": "unexpected error: jsonld.InvalidRdfDirection: Unsupported rdfDirection value.",
+   "informative": true,
+   "expectedFailure": {
+    "reason": "Same cause as fromRdf#tdi09.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/fromRdf-manifest.jsonld (tdi12); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "fromRdf#tjs01",
+   "name": "JSON literal (boolean true)",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#tjs02",
+   "name": "JSON literal (boolean false)",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#tjs03",
+   "name": "JSON literal (double)",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#tjs04",
+   "name": "JSON literal (double-zero)",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#tjs05",
+   "name": "JSON literal (integer)",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#tjs06",
+   "name": "JSON literal (object)",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#tjs07",
+   "name": "JSON literal (array)",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#tjs08",
+   "name": "Invalid JSON literal (bare-word)",
+   "type": "jld:NegativeEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#tjs09",
+   "name": "Invalid JSON literal (invalid structure)",
+   "type": "jld:NegativeEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#tjs10",
+   "name": "JSON literal (string)",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#tjs11",
+   "name": "JSON literal (null)",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#tli01",
+   "name": "@list containing empty @list",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#tli02",
+   "name": "@list containing multiple lists",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "fromRdf#tli03",
+   "name": "t0008 as interpreted for 1.1. ",
+   "type": "jld:PositiveEvaluationTest,jld:FromRDFTest",
+   "outcome": "passed"
+  }
+ ]
+}

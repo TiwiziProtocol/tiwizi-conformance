@@ -1,0 +1,2417 @@
+{
+ "id": "jsonld-expand",
+ "layer": "library",
+ "title": "JSON-LD 1.1 API: expand tests",
+ "upstream": {
+  "repository": "https://github.com/w3c/json-ld-api",
+  "commit": "fd4f7eb41f679fb73a54923143c473c3a1d06093",
+  "tarballSha256": "899cef0444cc994b633c85422ebeba8eab4829024198a4cadeaef28adcf717e4"
+ },
+ "subject": {
+  "library": "jsonld",
+  "version": "9.0.0",
+  "resolvedFrom": "jsonld-signatures 11.6.0"
+ },
+ "counts": {
+  "total": 389,
+  "passed": 379,
+  "failed": 10,
+  "notApplicable": 0,
+  "notExecuted": 0
+ },
+ "expectedFailures": 10,
+ "unexpectedFailures": 0,
+ "staleExpectedFailureEntries": [],
+ "notes": [
+  "Offline document loader maps https://w3c.github.io/json-ld-api/tests/ onto the pinned local tree; any other URL is refused.",
+  "Comparison follows tests/README.md (JSON-LD object comparison; blank node remapping where it applies; RDF dataset isomorphism via RDFC-1.0 for toRdf).",
+  "Negative tests compare the processor error code (jsonld error details.code) with the manifest expectErrorCode."
+ ],
+ "tests": [
+  {
+   "id": "expand#t0001",
+   "name": "drop free-floating nodes",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0002",
+   "name": "basic",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0003",
+   "name": "drop null and unmapped properties",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0004",
+   "name": "optimize @set, keep empty arrays",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0005",
+   "name": "do not expand aliased @id/@type",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0006",
+   "name": "alias keywords",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0007",
+   "name": "date type-coercion",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0008",
+   "name": "@value with @language",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0009",
+   "name": "@graph with terms",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0010",
+   "name": "native types",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0011",
+   "name": "coerced @id",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0012",
+   "name": "@graph with embed",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0013",
+   "name": "expand already expanded",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0014",
+   "name": "@set of @value objects with keyword aliases",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0015",
+   "name": "collapse set of sets, keep empty lists",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0016",
+   "name": "context reset",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0017",
+   "name": "@graph and @id aliased",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0018",
+   "name": "override default @language",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0019",
+   "name": "remove @value = null",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0020",
+   "name": "do not remove @graph if not at top-level",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0021",
+   "name": "do not remove @graph at top-level if not only property",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0022",
+   "name": "expand value with default language",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0023",
+   "name": "Expanding list/set with coercion",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0024",
+   "name": "Multiple contexts",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0025",
+   "name": "Problematic IRI expansion tests",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0026",
+   "name": "Term definition with @id: @type",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "failed",
+   "detail": "unexpected error: invalid IRI mapping: Invalid JSON-LD syntax; term in form of IRI must expand to definition.",
+   "expectedFailure": {
+    "reason": "jsonld rejects a term definition with \"@id\": \"@type\" (\"invalid IRI mapping\"); JSON-LD 1.1 expects it to be accepted.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (t0026); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "expand#t0027",
+   "name": "Duplicate values in @list and @set",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0028",
+   "name": "Use @vocab in properties and @type but not in @id",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0029",
+   "name": "Relative IRIs",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0030",
+   "name": "Language maps",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0031",
+   "name": "type-coercion of native types",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0032",
+   "name": "Null term and @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0033",
+   "name": "Using @vocab with with type-coercion",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0034",
+   "name": "Multiple properties expanding to the same IRI",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0035",
+   "name": "Language maps with @vocab, default language, and colliding property",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0036",
+   "name": "Expanding @index",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0037",
+   "name": "Expanding @reverse",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0038",
+   "name": "Expanding blank node labels",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "failed",
+   "detail": "result differs from expected document",
+   "expectedFailure": {
+    "reason": "Blank-node-prefix term handling: jsonld expands a term appended to a \"term:\" prefix to an IRI where the suite expects a blank node identifier (_:termAppendedToBlankNode).",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (t0038); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "expand#t0039",
+   "name": "Using terms in a reverse-maps",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0040",
+   "name": "language and index expansion on non-objects",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0041",
+   "name": "@language: null",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0042",
+   "name": "Reverse properties",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0043",
+   "name": "Using reverse properties inside a @reverse-container",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0044",
+   "name": "Index maps with language mappings",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0045",
+   "name": "Top-level value objects",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0046",
+   "name": "Free-floating nodes",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0047",
+   "name": "Free-floating values in sets and free-floating lists",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0048",
+   "name": "Terms are ignored in @id",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0049",
+   "name": "String values of reverse properties",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0050",
+   "name": "Term definitions with prefix separate from prefix definitions",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0051",
+   "name": "Expansion of keyword aliases in term definitions",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0052",
+   "name": "@vocab-relative IRIs in term definitions",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0053",
+   "name": "Expand absolute IRI with @type: @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0054",
+   "name": "Expand term with @type: @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0055",
+   "name": "Expand @vocab-relative term with @type: @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0056",
+   "name": "Use terms with @type: @vocab but not with @type: @id",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0057",
+   "name": "Expand relative IRI with @type: @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0058",
+   "name": "Expand compact IRI with @type: @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0059",
+   "name": "Reset @vocab by setting it to null",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0060",
+   "name": "Overwrite document base with @base and reset it again",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0061",
+   "name": "Coercing native types to arbitrary datatypes",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0062",
+   "name": "Various relative IRIs with with @base",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0063",
+   "name": "Reverse property and index container",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0064",
+   "name": "bnode values of reverse properties",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0065",
+   "name": "Drop unmapped keys in reverse map",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0066",
+   "name": "Reverse-map keys with @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0067",
+   "name": "prefix://suffix not a compact IRI",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0068",
+   "name": "_:suffix values are not a compact IRI",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0069",
+   "name": "Compact IRI as term with type mapping",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0070",
+   "name": "Compact IRI as term defined using equivalent compact IRI",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0071",
+   "name": "Redefine terms looking like compact IRIs",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "failed",
+   "detail": "unexpected error: invalid IRI mapping: Invalid JSON-LD syntax; term in form of IRI must expand to definition.",
+   "expectedFailure": {
+    "reason": "jsonld rejects redefinition of terms that look like compact IRIs (\"invalid IRI mapping\"); JSON-LD 1.1 expects success.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (t0071); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "expand#t0072",
+   "name": "Redefine term using @vocab, not itself",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0073",
+   "name": "@context not first property",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0074",
+   "name": "@id not first property",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0075",
+   "name": "@vocab as blank node identifier",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0076",
+   "name": "base option overrides document location",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0077",
+   "name": "expandContext option",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0078",
+   "name": "multiple reverse properties",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0079",
+   "name": "expand @graph container",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0080",
+   "name": "expand [@graph, @set] container",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0081",
+   "name": "Creates an @graph container if value is a graph",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0082",
+   "name": "expand [@graph, @index] container",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0083",
+   "name": "expand [@graph, @index, @set] container",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0084",
+   "name": "Do not expand [@graph, @index] container if value is a graph",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0085",
+   "name": "expand [@graph, @id] container",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0086",
+   "name": "expand [@graph, @id, @set] container",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0087",
+   "name": "Do not expand [@graph, @id] container if value is a graph",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0088",
+   "name": "Do not expand native values to IRIs",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0089",
+   "name": "empty @base applied to the base option",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0090",
+   "name": "relative @base overrides base option and document location",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0091",
+   "name": "relative and absolute @base overrides base option and document location",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0092",
+   "name": "Various relative IRIs as properties with with @vocab: ''",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0093",
+   "name": "expand @graph container (multiple objects)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0094",
+   "name": "expand [@graph, @set] container (multiple objects)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0095",
+   "name": "Creates an @graph container if value is a graph (multiple objects)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0096",
+   "name": "expand [@graph, @index] container (multiple indexed objects)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0097",
+   "name": "expand [@graph, @index, @set] container (multiple objects)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0098",
+   "name": "Do not expand [@graph, @index] container if value is a graph (multiple objects)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0099",
+   "name": "expand [@graph, @id] container (multiple objects)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0100",
+   "name": "expand [@graph, @id, @set] container (multiple objects)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0101",
+   "name": "Do not expand [@graph, @id] container if value is a graph (multiple objects)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0102",
+   "name": "Expand @graph container if value is a graph (multiple objects)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0103",
+   "name": "Expand @graph container if value is a graph (multiple graphs)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0104",
+   "name": "Creates an @graph container if value is a graph (mixed graph and object)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0105",
+   "name": "Do not expand [@graph, @index] container if value is a graph (mixed graph and object)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0106",
+   "name": "Do not expand [@graph, @id] container if value is a graph (mixed graph and object)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0107",
+   "name": "expand [@graph, @index] container (indexes with multiple objects)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0108",
+   "name": "expand [@graph, @id] container (multiple ids and objects)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0109",
+   "name": "IRI expansion of fragments including ':'",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0110",
+   "name": "Various relative IRIs as properties with with relative @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0111",
+   "name": "Various relative IRIs as properties with with relative @vocab itself relative to an existing vocabulary base",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0112",
+   "name": "Various relative IRIs as properties with with relative @vocab relative to another relative vocabulary base",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0113",
+   "name": "context with JavaScript Object property names",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0114",
+   "name": "Expansion allows multiple properties expanding to @type",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0115",
+   "name": "Verifies that relative IRIs as properties with @vocab: '' in 1.0 generate an error",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0116",
+   "name": "Verifies that relative IRIs as properties with relative @vocab in 1.0 generate an error",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0117",
+   "name": "A term starting with a colon can expand to a different IRI",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0118",
+   "name": "Expanding a value staring with a colon does not treat that value as an IRI",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0119",
+   "name": "Ignore some terms with @, allow others.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0120",
+   "name": "Ignore some values of @id with @, allow others.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0121",
+   "name": "Ignore some values of @reverse with @, allow others.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0122",
+   "name": "Ignore some IRIs when that start with @ when expanding.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed",
+   "informative": true
+  },
+  {
+   "id": "expand#t0123",
+   "name": "Value objects including invalid literal datatype IRIs are rejected",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0124",
+   "name": "compact IRI as @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0125",
+   "name": "term as @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0126",
+   "name": "A scoped context may include itself recursively (direct)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0127",
+   "name": "A scoped context may include itself recursively (indirect)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0128",
+   "name": "Two scoped context may include a shared context",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0129",
+   "name": "Base without trailing slash, without path",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0130",
+   "name": "Base without trailing slash, with path",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0131",
+   "name": "Reverse term with property based indexed container",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0132",
+   "name": "@base does not expand property keys",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0133",
+   "name": "String value with type mapping and default @language",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#t0133",
+   "name": "String value with type mapping and default @language",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc001",
+   "name": "adding new term",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc002",
+   "name": "overriding a term",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc003",
+   "name": "property and value with different terms mapping to the same expanded property",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc004",
+   "name": "deep @context affects nested nodes",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc005",
+   "name": "scoped context layers on intemediate contexts",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc006",
+   "name": "adding new term",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc007",
+   "name": "overriding a term",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc008",
+   "name": "alias of @type",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc009",
+   "name": "deep @type-scoped @context does NOT affect nested nodes",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc010",
+   "name": "scoped context layers on intemediate contexts",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc011",
+   "name": "orders @type terms when applying scoped contexts",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc012",
+   "name": "deep property-term scoped @context in @type-scoped @context affects nested nodes",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc013",
+   "name": "type maps use scoped context from type index and not scoped context from containing",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc014",
+   "name": "type-scoped context nullification",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc015",
+   "name": "type-scoped base",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc016",
+   "name": "type-scoped vocab",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc017",
+   "name": "multiple type-scoped contexts are properly reverted",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc018",
+   "name": "multiple type-scoped types resolved against previous context",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc019",
+   "name": "type-scoped context with multiple property scoped terms",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc020",
+   "name": "type-scoped value",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc021",
+   "name": "type-scoped value mix",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc022",
+   "name": "type-scoped property-scoped contexts including @type:@vocab",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc023",
+   "name": "composed type-scoped property-scoped contexts including @type:@vocab",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc024",
+   "name": "type-scoped + property-scoped + values evaluates against previous context",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc025",
+   "name": "type-scoped + graph container",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc026",
+   "name": "@propagate: true on type-scoped context",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc027",
+   "name": "@propagate: false on property-scoped context",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc028",
+   "name": "@propagate: false on embedded context",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc029",
+   "name": "@propagate is invalid in 1.0",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc030",
+   "name": "@propagate must be boolean valued",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc031",
+   "name": "@context resolutions respects relative URLs.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc032",
+   "name": "Unused embedded context with error.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc033",
+   "name": "Unused context with an embedded context error.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc034",
+   "name": "Remote scoped context.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc035",
+   "name": "Term scoping with embedded contexts.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc036",
+   "name": "Expansion with empty property-scoped context.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tc037",
+   "name": "property-scoped contexts which are alias of @nest",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "failed",
+   "detail": "result differs from expected document",
+   "expectedFailure": {
+    "reason": "Property-scoped context that aliases @nest: jsonld drops the nested @vocab (/nest) so the expanded property IRI differs.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (tc037); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "expand#tc038",
+   "name": "Bibframe example (poor-mans inferrence)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "failed",
+   "detail": "result differs from expected document",
+   "expectedFailure": {
+    "reason": "Bibframe example (scoped contexts): expanded output differs from the expected document.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (tc038); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "expand#tdi01",
+   "name": "Expand string using default and term directions",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tdi02",
+   "name": "Expand string using default and term directions and languages",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tdi03",
+   "name": "expand list values with @direction",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tdi04",
+   "name": "simple language map with term direction",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tdi05",
+   "name": "simple language mapwith overriding term direction",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tdi06",
+   "name": "simple language mapwith overriding null direction",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tdi07",
+   "name": "simple language map with mismatching term direction",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tdi08",
+   "name": "@direction must be one of ltr or rtl",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tdi09",
+   "name": "@direction is incompatible with @type",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tdi13",
+   "name": "Default @direction is inherited by a scoped context",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "failed",
+   "detail": "result differs from expected document",
+   "expectedFailure": {
+    "reason": "Default @direction is not inherited into a scoped context in the way the suite expects (JSON-LD 1.1 i18n feature).",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (tdi13); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "expand#tec01",
+   "name": "Invalid keyword in term definition",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tec02",
+   "name": "Term definition on @type with empty map",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tem01",
+   "name": "Invalid container mapping",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ten01",
+   "name": "@nest MUST NOT have a string value",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ten02",
+   "name": "@nest MUST NOT have a boolen value",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ten03",
+   "name": "@nest MUST NOT have a numeric value",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ten04",
+   "name": "@nest MUST NOT have a value object value",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ten05",
+   "name": "does not allow a keyword other than @nest for the value of @nest",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ten06",
+   "name": "does not allow @nest with @reverse",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tep02",
+   "name": "processingMode json-ld-1.0 conflicts with @version: 1.1",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tep03",
+   "name": "@version must be 1.1",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter01",
+   "name": "Keywords cannot be aliased to other keywords",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter02",
+   "name": "A context may not include itself recursively (direct)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter03",
+   "name": "A context may not include itself recursively (indirect)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter04",
+   "name": "Error dereferencing a remote context",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter05",
+   "name": "Invalid remote context",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter06",
+   "name": "Invalid local context",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter07",
+   "name": "Invalid base IRI",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter08",
+   "name": "Invalid vocab mapping",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter09",
+   "name": "Invalid default language",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter10",
+   "name": "Cyclic IRI mapping",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter11",
+   "name": "Invalid term definition",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter12",
+   "name": "Invalid type mapping (not a string)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter13",
+   "name": "Invalid type mapping (not absolute IRI)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter14",
+   "name": "Invalid reverse property (contains @id)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter15",
+   "name": "Invalid IRI mapping (@reverse not a string)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter17",
+   "name": "Invalid reverse property (invalid @container)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter18",
+   "name": "Invalid IRI mapping (@id not a string)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter19",
+   "name": "Invalid keyword alias (@context)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter20",
+   "name": "Invalid IRI mapping (no vocab mapping)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter21",
+   "name": "Invalid container mapping",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter22",
+   "name": "Invalid language mapping",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter23",
+   "name": "Invalid IRI mapping (relative IRI in @type)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter24",
+   "name": "List of lists (from array)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "failed",
+   "detail": "expected error list of lists but processing succeeded",
+   "expectedFailure": {
+    "reason": "jsonld does not raise the required \"list of lists\" error for a list nested in an array.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (ter24); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "expand#ter25",
+   "name": "Invalid reverse property map",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter26",
+   "name": "Colliding keywords",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter27",
+   "name": "Invalid @id value",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter28",
+   "name": "Invalid type value",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter29",
+   "name": "Invalid value object value",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter30",
+   "name": "Invalid language-tagged string",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter31",
+   "name": "Invalid @index value",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter32",
+   "name": "List of lists (from array)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "failed",
+   "detail": "expected error list of lists but processing succeeded",
+   "expectedFailure": {
+    "reason": "Same cause as expand#ter24.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (ter32); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "expand#ter33",
+   "name": "Invalid @reverse value",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter34",
+   "name": "Invalid reverse property value (in @reverse)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter35",
+   "name": "Invalid language map value",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter36",
+   "name": "Invalid reverse property value (through coercion)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter37",
+   "name": "Invalid value object (unexpected keyword)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter38",
+   "name": "Invalid value object (@type and @language)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter39",
+   "name": "Invalid language-tagged value",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter40",
+   "name": "Invalid typed value",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter41",
+   "name": "Invalid set or list object",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter42",
+   "name": "Keywords may not be redefined in 1.0",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter43",
+   "name": "Term definition with @id: @type",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter44",
+   "name": "Redefine terms looking like compact IRIs",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter48",
+   "name": "Invalid term as relative IRI",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter49",
+   "name": "A relative IRI cannot be used as a prefix",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter50",
+   "name": "Invalid reverse id",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter51",
+   "name": "Invalid value object value using a value alias",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter52",
+   "name": "Definition for the empty term",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter53",
+   "name": "Invalid prefix value",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter54",
+   "name": "Invalid value object, multiple values for @type.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "failed",
+   "detail": "expected error invalid typed value but processing succeeded",
+   "expectedFailure": {
+    "reason": "jsonld does not raise \"invalid typed value\" for a value object with multiple @type values.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (ter54); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "expand#ter55",
+   "name": "Invalid term definition, multiple values for @type.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ter56",
+   "name": "Invalid redefinition of @context keyword.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "failed",
+   "detail": "expected error keyword redefinition but processing succeeded",
+   "expectedFailure": {
+    "reason": "jsonld does not raise \"keyword redefinition\" when @context is redefined as a term.",
+    "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (ter56); library deviation recorded, not analysed against the specification text."
+   }
+  },
+  {
+   "id": "expand#tes01",
+   "name": "Using an array value for @context is illegal in JSON-LD 1.0",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tes02",
+   "name": "Mapping @container: [@list, @set] is invalid",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tin01",
+   "name": "Basic Included array",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tin02",
+   "name": "Basic Included object",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tin03",
+   "name": "Multiple properties mapping to @included are folded together",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tin04",
+   "name": "Included containing @included",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tin05",
+   "name": "Property value with @included",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tin06",
+   "name": "json.api example",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tin07",
+   "name": "Error if @included value is a string",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tin08",
+   "name": "Error if @included value is a value object",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tin09",
+   "name": "Error if @included value is a list object",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs01",
+   "name": "Expand JSON literal (boolean true)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs02",
+   "name": "Expand JSON literal (boolean false)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs03",
+   "name": "Expand JSON literal (double)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs04",
+   "name": "Expand JSON literal (double-zero)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs05",
+   "name": "Expand JSON literal (integer)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs06",
+   "name": "Expand JSON literal (object)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs07",
+   "name": "Expand JSON literal (array)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs08",
+   "name": "Expand JSON literal with array canonicalization",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs09",
+   "name": "Transform JSON literal with string canonicalization",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs10",
+   "name": "Expand JSON literal with structural canonicalization",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs11",
+   "name": "Expand JSON literal with unicode canonicalization",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs12",
+   "name": "Expand JSON literal with value canonicalization",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs13",
+   "name": "Expand JSON literal with wierd canonicalization",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs14",
+   "name": "Expand JSON literal without expanding contents",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs15",
+   "name": "Expand JSON literal aleady in expanded form",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs16",
+   "name": "Expand JSON literal aleady in expanded form with aliased keys",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs17",
+   "name": "Expand JSON literal (string)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs18",
+   "name": "Expand JSON literal (null)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs19",
+   "name": "Expand JSON literal with aliased @type",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs20",
+   "name": "Expand JSON literal with aliased @value",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs21",
+   "name": "Expand JSON literal with @context",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs22",
+   "name": "Expand JSON literal (null) aleady in expanded form.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tjs23",
+   "name": "Expand JSON literal (empty array).",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tl001",
+   "name": "Language map with null value",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tli01",
+   "name": "@list containing @list",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tli02",
+   "name": "@list containing empty @list",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tli03",
+   "name": "@list containing @list (with coercion)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tli04",
+   "name": "@list containing empty @list (with coercion)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tli05",
+   "name": "coerced @list containing an array",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tli06",
+   "name": "coerced @list containing an empty array",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tli07",
+   "name": "coerced @list containing deep arrays",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tli08",
+   "name": "coerced @list containing deep empty arrays",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tli09",
+   "name": "coerced @list containing multiple lists",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tli10",
+   "name": "coerced @list containing mixed list values",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm001",
+   "name": "Adds @id to object not having an @id",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm002",
+   "name": "Retains @id in object already having an @id",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm003",
+   "name": "Adds @type to object not having an @type",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm004",
+   "name": "Prepends @type in object already having an @type",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm005",
+   "name": "Adds expanded @id to object",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm006",
+   "name": "Adds vocabulary expanded @type to object",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm007",
+   "name": "Adds document expanded @type to object",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm008",
+   "name": "When type is in a type map",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm009",
+   "name": "language map with @none",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm010",
+   "name": "language map with alias of @none",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm011",
+   "name": "id map with @none",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm012",
+   "name": "type map with alias of @none",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm013",
+   "name": "graph index map with @none",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm014",
+   "name": "graph index map with alias @none",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm015",
+   "name": "graph id index map with aliased @none",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm016",
+   "name": "graph id index map with aliased @none",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm017",
+   "name": "string value of type map expands to node reference",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm018",
+   "name": "string value of type map expands to node reference with @type: @id",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm019",
+   "name": "string value of type map expands to node reference with @type: @vocab",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tm020",
+   "name": "string value of type map must not be a literal",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tn001",
+   "name": "Expands input using @nest",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tn002",
+   "name": "Expands input using aliased @nest",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tn003",
+   "name": "Appends nested values when property at base and nested",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tn004",
+   "name": "Appends nested values from all @nest aliases",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tn005",
+   "name": "Nested nested containers",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tn006",
+   "name": "Arrays of nested values",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tn007",
+   "name": "A nest of arrays",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tn008",
+   "name": "Multiple keys may mapping to @type when nesting",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tp001",
+   "name": "@version may be specified after first context",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tp002",
+   "name": "@version setting [1.0, 1.1, 1.0]",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tp003",
+   "name": "@version setting [1.1, 1.0]",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tp004",
+   "name": "@version setting [1.1, 1.0, 1.1]",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpi01",
+   "name": "error if @version is json-ld-1.0 for property-valued index",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpi02",
+   "name": "error if @container does not include @index for property-valued index",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpi03",
+   "name": "error if @index is a keyword for property-valued index",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpi04",
+   "name": "error if @index is not a string for property-valued index",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpi05",
+   "name": "error if attempting to add property to value object for property-valued index",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpi06",
+   "name": "property-valued index expands to property value, instead of @index (value)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpi07",
+   "name": "property-valued index appends to property value, instead of @index (value)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpi08",
+   "name": "property-valued index expands to property value, instead of @index (node)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpi09",
+   "name": "property-valued index appends to property value, instead of @index (node)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpi10",
+   "name": "property-valued index does not output property for @none",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpi11",
+   "name": "property-valued index adds property to graph object",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr01",
+   "name": "Protect a term",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr02",
+   "name": "Set a term to not be protected",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr03",
+   "name": "Protect all terms in context",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr04",
+   "name": "Do not protect term with @protected: false",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr05",
+   "name": "Clear active context with protected terms from an embedded context",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr06",
+   "name": "Clear active context of protected terms from a term.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr08",
+   "name": "Term with protected scoped context.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr09",
+   "name": "Attempt to redefine term in other protected context.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr10",
+   "name": "Simple protected and unprotected terms.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr11",
+   "name": "Fail to override protected term.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr12",
+   "name": "Scoped context fail to override protected term.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr13",
+   "name": "Override unprotected term.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr14",
+   "name": "Clear protection with null context.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr15",
+   "name": "Clear protection with array with null context",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr16",
+   "name": "Override protected terms after null.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr17",
+   "name": "Fail to override protected terms with type.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr18",
+   "name": "Fail to override protected terms with type+null+ctx.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr19",
+   "name": "Mix of protected and unprotected terms.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr20",
+   "name": "Fail with mix of protected and unprotected terms with type+null+ctx.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr21",
+   "name": "Fail with mix of protected and unprotected terms with type+null.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr22",
+   "name": "Check legal overriding of type-scoped protected term from nested node.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr23",
+   "name": "Allows redefinition of protected alias term with same definition.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr24",
+   "name": "Allows redefinition of protected prefix term with same definition.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr25",
+   "name": "Allows redefinition of terms with scoped contexts using same definitions.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr26",
+   "name": "Fails on redefinition of terms with scoped contexts using different definitions.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr27",
+   "name": "Allows redefinition of protected alias term with same definition modulo protected flag.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr28",
+   "name": "Fails if trying to redefine a protected null term.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr29",
+   "name": "Does not expand a Compact IRI using a non-prefix term.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr30",
+   "name": "Keywords may be protected.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr31",
+   "name": "Protected keyword aliases cannot be overridden.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr32",
+   "name": "Protected @type cannot be overridden.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr33",
+   "name": "Fails if trying to declare a keyword alias as prefix.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr34",
+   "name": "Ignores a non-keyword term starting with '@'",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr35",
+   "name": "Ignores a non-keyword term starting with '@' (with @vocab)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr36",
+   "name": "Ignores a term mapping to a value in the form of a keyword.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr37",
+   "name": "Ignores a term mapping to a value in the form of a keyword (with @vocab).",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr38",
+   "name": "Ignores a term mapping to a value in the form of a keyword (@reverse).",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr39",
+   "name": "Ignores a term mapping to a value in the form of a keyword (@reverse with @vocab).",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr40",
+   "name": "Protected terms and property-scoped contexts",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr41",
+   "name": "Allows protected redefinition of equivalent id terms",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr42",
+   "name": "Fail if protected flag not retained during redefinition",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tpr43",
+   "name": "Clear protection in @graph @container with null context.",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tso01",
+   "name": "@import is invalid in 1.0.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tso02",
+   "name": "@import must be a string",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tso03",
+   "name": "@import overflow",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tso05",
+   "name": "@propagate: true on type-scoped context with @import",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tso06",
+   "name": "@propagate: false on property-scoped context with @import",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tso07",
+   "name": "Protect all terms in sourced context",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tso08",
+   "name": "Override term defined in sourced context",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tso09",
+   "name": "Override @vocab defined in sourced context",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tso10",
+   "name": "Protect terms in sourced context",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tso11",
+   "name": "Override protected terms in sourced context",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tso12",
+   "name": "@import may not be used in an imported context.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#tso13",
+   "name": "@import can only reference a single context",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ttn01",
+   "name": "@type: @none is illegal in 1.0.",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "expand#ttn02",
+   "name": "@type: @none expands strings as value objects",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "passed"
+  }
+ ]
+}

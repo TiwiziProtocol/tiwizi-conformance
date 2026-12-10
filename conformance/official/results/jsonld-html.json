@@ -1,0 +1,378 @@
+{
+ "id": "jsonld-html",
+ "layer": "library",
+ "title": "JSON-LD 1.1 API: html tests",
+ "upstream": {
+  "repository": "https://github.com/w3c/json-ld-api",
+  "commit": "fd4f7eb41f679fb73a54923143c473c3a1d06093",
+  "tarballSha256": "899cef0444cc994b633c85422ebeba8eab4829024198a4cadeaef28adcf717e4"
+ },
+ "subject": {
+  "library": "jsonld"
+ },
+ "counts": {
+  "total": 50,
+  "passed": 0,
+  "failed": 0,
+  "notApplicable": 50,
+  "notExecuted": 0
+ },
+ "expectedFailures": 0,
+ "unexpectedFailures": 0,
+ "staleExpectedFailureEntries": [],
+ "notes": [
+  "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+ ],
+ "tests": [
+  {
+   "id": "html#te001",
+   "name": "Expands embedded JSON-LD script element",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tex01",
+   "name": "Expands embedded JSON-LD script element (xhtml)",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te002",
+   "name": "Expands first embedded JSON-LD script element",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te003",
+   "name": "Expands targeted JSON-LD script element",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te004",
+   "name": "Expands all embedded JSON-LD script elements with extractAllScripts option",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te005",
+   "name": "Expands multiple embedded JSON-LD script elements where one is an array",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te006",
+   "name": "Expands as empty with no embedded JSON-LD script elements",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te007",
+   "name": "Expands as empty with no embedded JSON-LD script elements and extractAllScripts",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te010",
+   "name": "Expands embedded JSON-LD script element with HTML character references",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te011",
+   "name": "Errors if no element found at target",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te012",
+   "name": "Errors if targeted element is not a script element",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te013",
+   "name": "Errors if targeted element does not have type application/ld+json",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te014",
+   "name": "Errors if uncommented script text contains comment",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te015",
+   "name": "Errors if end comment missing",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te016",
+   "name": "Errors if start comment missing",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te017",
+   "name": "Errors if uncommented script is not valid JSON",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te018",
+   "name": "Expands embedded JSON-LD script element relative to document base",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te019",
+   "name": "Expands embedded JSON-LD script element relative to base option",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te020",
+   "name": "Expands embedded JSON-LD script element relative to HTML base",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te021",
+   "name": "Expands embedded JSON-LD script element relative to relative HTML base",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#te022",
+   "name": "Expands targeted JSON-LD script element with fragment and HTML base",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tc001",
+   "name": "Compacts embedded JSON-LD script element",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tc002",
+   "name": "Compacts first embedded JSON-LD script element",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tc003",
+   "name": "Compacts targeted JSON-LD script element",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tc004",
+   "name": "Compacts all embedded JSON-LD script elements with extractAllScripts option",
+   "type": "jld:PositiveEvaluationTest,jld:CompactTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tf001",
+   "name": "Flattens embedded JSON-LD script element",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tf002",
+   "name": "Flattens first embedded JSON-LD script element",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tf003",
+   "name": "Flattens targeted JSON-LD script element",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tf004",
+   "name": "Flattens first script element by default",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tf005",
+   "name": "Flattens all script elements if extractAllScripts set to true",
+   "type": "jld:PositiveEvaluationTest,jld:FlattenTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr001",
+   "name": "Transforms embedded JSON-LD script element",
+   "type": "jld:PositiveEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr002",
+   "name": "Transforms first embedded JSON-LD script element",
+   "type": "jld:PositiveEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr003",
+   "name": "Transforms targeted JSON-LD script element",
+   "type": "jld:PositiveEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr004",
+   "name": "Expands all embedded JSON-LD script elements with extractAllScripts option",
+   "type": "jld:PositiveEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr005",
+   "name": "Expands multiple embedded JSON-LD script elements where one is an array",
+   "type": "jld:PositiveEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr006",
+   "name": "Expands as empty with no embedded JSON-LD script elements",
+   "type": "jld:PositiveEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr007",
+   "name": "Expands as empty with no embedded JSON-LD script elements and extractAllScripts",
+   "type": "jld:PositiveEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr010",
+   "name": "Expands embedded JSON-LD script element with HTML character references",
+   "type": "jld:PositiveEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr011",
+   "name": "Errors if no element found at target",
+   "type": "jld:NegativeEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr012",
+   "name": "Errors if targeted element is not a script element",
+   "type": "jld:NegativeEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr013",
+   "name": "Errors if targeted element does not have type application/ld+json",
+   "type": "jld:NegativeEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr014",
+   "name": "Errors if uncommented script text contains comment",
+   "type": "jld:NegativeEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr015",
+   "name": "Errors if end comment missing",
+   "type": "jld:NegativeEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr016",
+   "name": "Errors if start comment missing",
+   "type": "jld:NegativeEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr017",
+   "name": "Errors if uncommented script is not valid JSON",
+   "type": "jld:NegativeEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr018",
+   "name": "Expands embedded JSON-LD script element relative to document base",
+   "type": "jld:PositiveEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr019",
+   "name": "Expands embedded JSON-LD script element relative to base option",
+   "type": "jld:PositiveEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr020",
+   "name": "Expands embedded JSON-LD script element relative to HTML base",
+   "type": "jld:PositiveEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr021",
+   "name": "Expands embedded JSON-LD script element relative to relative HTML base",
+   "type": "jld:PositiveEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  },
+  {
+   "id": "html#tr022",
+   "name": "Expands targeted JSON-LD script element with fragment and HTML base",
+   "type": "jld:PositiveEvaluationTest,jld:ToRDFTest,jld:HtmlTest",
+   "outcome": "not-applicable",
+   "detail": "HTML-embedded JSON-LD (script-element extraction) is not processed by Tiwizi (profile accepts JSON documents only) and the jsonld library's Node build has no HTML extraction."
+  }
+ ]
+}

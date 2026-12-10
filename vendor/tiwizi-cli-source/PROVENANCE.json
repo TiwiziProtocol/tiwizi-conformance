@@ -1,0 +1,17 @@
+{
+  "source": {
+    "repository": "TiwiziProtocol/tiwizi-cli",
+    "commit": "3fd3c4b39f7da3990460b731836c7c27a67eecf9",
+    "tree": "b8276cd756986e4a613121285d7d70c317cdeeba",
+    "modified": false
+  },
+  "kind": "source-snapshot",
+  "build": "git archive --format=tar 3fd3c4b39f7da3990460b731836c7c27a67eecf9",
+  "artifacts": [
+    {
+      "file": "tiwizi-cli-3fd3c4b39f7d.tar",
+      "sha256": "229764cafa93ec76396e2e8fc306a78042c9da0c4c81c89a11afb419a65ba082",
+      "integrity": "sha512-pCvURnfCGlXGP1KJDbQRU7MkA9NVkXGPbyd5vwvMnhQMfsLT2nbOACQ1NW/8gNHvBl32FxYVSWNnt8KuzuEzQA=="
+    }
+  ]
+}

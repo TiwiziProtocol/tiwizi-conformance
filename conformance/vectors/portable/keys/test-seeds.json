@@ -1,0 +1,18 @@
+{
+  "warning": "TEST ONLY — synthetic. These seeds exist only so the vectors can be regenerated and so an implementer can issue their own vectors under the same keys. They protect nothing.",
+  "derivation": "seed = SHA-256(UTF-8('tiwizi-portable-vectors/v1/seed/' + label)); Ed25519 private key = seed",
+  "keys": [
+    {
+      "label": "authorized-issuer-key-1",
+      "verificationMethod": "https://issuer.example.org/issuer#z6MkhbTj2gkfPkW61dYVfnuMEjo9bkWjCWyA2ChqVwyJHWZs",
+      "seedHex": "0c71d30259680b251a5e9064cd5e3e0b259dd30718c3f387e3a0e3283a5c67fe",
+      "secretKeyMultibase": "zruztL1Ds4fAkNLSeZ7KMpiaiVtoL8q1AJnvEUAf7mueM8YF4QqFgFbs9X67VDxVU6Hy4u9MwXKRfoNZhfyitNqoszM"
+    },
+    {
+      "label": "unauthorized-key-1",
+      "verificationMethod": "https://issuer.example.org/issuer#z6MkfYrvTe3sVMuqqKYRSs6npoko9YKRCgz25aaoz9RpCq2h",
+      "seedHex": "c159d1eec3004ecce10f06407b59a76b8da2040a8afaabf8ab73c3984cb69858",
+      "secretKeyMultibase": "zrv4W7ErAPe1L7YZN5P9QRMoCzGSESsXDRRvn37FrbPZTfDLUsgy7qigRrn41FmRrE93xo9ruiop79PtPmUBcc32Cbb"
+    }
+  ]
+}

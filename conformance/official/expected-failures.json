@@ -1,0 +1,1182 @@
+{
+  "rdfc10": {
+    "#test021c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test021c)"
+    },
+    "#test022c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test022c)"
+    },
+    "#test023c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test023c)"
+    },
+    "#test024c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test024c)"
+    },
+    "#test025c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test025c)"
+    },
+    "#test026c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test026c)"
+    },
+    "#test027c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test027c)"
+    },
+    "#test028c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test028c)"
+    },
+    "#test029c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test029c)"
+    },
+    "#test044c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test044c)"
+    },
+    "#test045c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test045c)"
+    },
+    "#test046c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test046c)"
+    },
+    "#test064c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test064c)"
+    },
+    "#test065c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test065c)"
+    },
+    "#test066c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test066c)"
+    },
+    "#test067c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test067c)"
+    },
+    "#test068c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test068c)"
+    },
+    "#test069c": {
+      "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+      "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test069c)"
+    }
+  },
+  "jsonld-expand": {
+    "expand#t0026": {
+      "reason": "jsonld rejects a term definition with \"@id\": \"@type\" (\"invalid IRI mapping\"); JSON-LD 1.1 expects it to be accepted.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (t0026); library deviation recorded, not analysed against the specification text."
+    },
+    "expand#t0038": {
+      "reason": "Blank-node-prefix term handling: jsonld expands a term appended to a \"term:\" prefix to an IRI where the suite expects a blank node identifier (_:termAppendedToBlankNode).",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (t0038); library deviation recorded, not analysed against the specification text."
+    },
+    "expand#t0071": {
+      "reason": "jsonld rejects redefinition of terms that look like compact IRIs (\"invalid IRI mapping\"); JSON-LD 1.1 expects success.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (t0071); library deviation recorded, not analysed against the specification text."
+    },
+    "expand#tc037": {
+      "reason": "Property-scoped context that aliases @nest: jsonld drops the nested @vocab (/nest) so the expanded property IRI differs.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (tc037); library deviation recorded, not analysed against the specification text."
+    },
+    "expand#tc038": {
+      "reason": "Bibframe example (scoped contexts): expanded output differs from the expected document.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (tc038); library deviation recorded, not analysed against the specification text."
+    },
+    "expand#tdi13": {
+      "reason": "Default @direction is not inherited into a scoped context in the way the suite expects (JSON-LD 1.1 i18n feature).",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (tdi13); library deviation recorded, not analysed against the specification text."
+    },
+    "expand#ter24": {
+      "reason": "jsonld does not raise the required \"list of lists\" error for a list nested in an array.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (ter24); library deviation recorded, not analysed against the specification text."
+    },
+    "expand#ter32": {
+      "reason": "Same cause as expand#ter24.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (ter32); library deviation recorded, not analysed against the specification text."
+    },
+    "expand#ter54": {
+      "reason": "jsonld does not raise \"invalid typed value\" for a value object with multiple @type values.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (ter54); library deviation recorded, not analysed against the specification text."
+    },
+    "expand#ter56": {
+      "reason": "jsonld does not raise \"keyword redefinition\" when @context is redefined as a term.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/expand-manifest.jsonld (ter56); library deviation recorded, not analysed against the specification text."
+    }
+  },
+  "jsonld-compact": {
+    "compact#t0038": {
+      "reason": "Index map round-tripping: compacted output differs from the expected document.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/compact-manifest.jsonld (t0038); library deviation recorded, not analysed against the specification text."
+    },
+    "compact#t0112": {
+      "reason": "Compact property index using a compact IRI index: jsonld raises \"IRI confused with prefix\" where the suite expects a result.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/compact-manifest.jsonld (t0112); library deviation recorded, not analysed against the specification text."
+    },
+    "compact#t0113": {
+      "reason": "Compact property index using an absolute IRI index: result differs from expected.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/compact-manifest.jsonld (t0113); library deviation recorded, not analysed against the specification text."
+    },
+    "compact#te001": {
+      "reason": "Compaction to list of lists: jsonld reports error code \"invalid term definition\" instead of the expected \"compaction to list of lists\" (error-code mismatch).",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/compact-manifest.jsonld (te001); library deviation recorded, not analysed against the specification text."
+    }
+  },
+  "jsonld-flatten": {
+    "flatten#t0014": {
+      "reason": "@set of @value objects with keyword aliases: flattened output differs from expected.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/flatten-manifest.jsonld (t0014); library deviation recorded, not analysed against the specification text."
+    },
+    "flatten#t0026": {
+      "reason": "Same cause as expand#t0026 (term definition with \"@id\": \"@type\" rejected).",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/flatten-manifest.jsonld (t0026); library deviation recorded, not analysed against the specification text."
+    },
+    "flatten#t0038": {
+      "reason": "Same family as expand#t0038 (blank node label expansion differs).",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/flatten-manifest.jsonld (t0038); library deviation recorded, not analysed against the specification text."
+    }
+  },
+  "jsonld-fromRdf": {
+    "fromRdf#t0008": {
+      "reason": "List conversion: output differs from expected for the ill-formed/edge list structure.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/fromRdf-manifest.jsonld (t0008); library deviation recorded, not analysed against the specification text."
+    },
+    "fromRdf#t0027": {
+      "reason": "The jsonld N-Quads parser rejects the input file (it contains a comment line and blank lines); the processor cannot ingest the official N-Quads input.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/fromRdf-manifest.jsonld (t0027); library deviation recorded, not analysed against the specification text."
+    },
+    "fromRdf#t0028": {
+      "reason": "useNativeTypes with non-native values: converted output differs from expected.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/fromRdf-manifest.jsonld (t0028); library deviation recorded, not analysed against the specification text."
+    },
+    "fromRdf#tdi09": {
+      "reason": "rdfDirection \"compound-literal\" is not supported by jsonld (\"Unsupported rdfDirection value\"). Not marked optional by a requires entry in the manifest, so recorded as a failure.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/fromRdf-manifest.jsonld (tdi09); library deviation recorded, not analysed against the specification text."
+    },
+    "fromRdf#tdi10": {
+      "reason": "Same cause as fromRdf#tdi09.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/fromRdf-manifest.jsonld (tdi10); library deviation recorded, not analysed against the specification text."
+    },
+    "fromRdf#tdi11": {
+      "reason": "Same cause as fromRdf#tdi09.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/fromRdf-manifest.jsonld (tdi11); library deviation recorded, not analysed against the specification text."
+    },
+    "fromRdf#tdi12": {
+      "reason": "Same cause as fromRdf#tdi09.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/fromRdf-manifest.jsonld (tdi12); library deviation recorded, not analysed against the specification text."
+    }
+  },
+  "jsonld-toRdf": {
+    "toRdf#tc037": {
+      "reason": "Same cause as expand#tc037.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/toRdf-manifest.jsonld (tc037); library deviation recorded, not analysed against the specification text."
+    },
+    "toRdf#tc038": {
+      "reason": "Same cause as expand#tc038.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/toRdf-manifest.jsonld (tc038); library deviation recorded, not analysed against the specification text."
+    },
+    "toRdf#tdi13": {
+      "reason": "Same cause as expand#tdi13 (i18n-datatype with inherited @direction).",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/toRdf-manifest.jsonld (tdi13); library deviation recorded, not analysed against the specification text."
+    },
+    "toRdf#te014": {
+      "reason": "Same cause as flatten#t0014 (keyword aliases on @set of @value objects).",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/toRdf-manifest.jsonld (te014); library deviation recorded, not analysed against the specification text."
+    },
+    "toRdf#te026": {
+      "reason": "Same cause as expand#t0026 (term definition with \"@id\": \"@type\" rejected).",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/toRdf-manifest.jsonld (te026); library deviation recorded, not analysed against the specification text."
+    },
+    "toRdf#te071": {
+      "reason": "Same cause as expand#t0071.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/toRdf-manifest.jsonld (te071); library deviation recorded, not analysed against the specification text."
+    },
+    "toRdf#te111": {
+      "reason": "Relative @vocab resolved against an existing vocabulary base: RDF output not isomorphic to expected.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/toRdf-manifest.jsonld (te111); library deviation recorded, not analysed against the specification text."
+    },
+    "toRdf#te112": {
+      "reason": "Relative @vocab relative to another relative vocabulary base: RDF output not isomorphic to expected.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/toRdf-manifest.jsonld (te112); library deviation recorded, not analysed against the specification text."
+    },
+    "toRdf#ter24": {
+      "reason": "Same cause as expand#ter24.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/toRdf-manifest.jsonld (ter24); library deviation recorded, not analysed against the specification text."
+    },
+    "toRdf#ter32": {
+      "reason": "Same cause as expand#ter24.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/toRdf-manifest.jsonld (ter32); library deviation recorded, not analysed against the specification text."
+    },
+    "toRdf#ter54": {
+      "reason": "Same cause as expand#ter54.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/toRdf-manifest.jsonld (ter54); library deviation recorded, not analysed against the specification text."
+    },
+    "toRdf#ter56": {
+      "reason": "Same cause as expand#ter56.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/toRdf-manifest.jsonld (ter56); library deviation recorded, not analysed against the specification text."
+    },
+    "toRdf#tli12": {
+      "reason": "List with an invalid @base: RDF output not isomorphic to expected.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/toRdf-manifest.jsonld (tli12); library deviation recorded, not analysed against the specification text."
+    },
+    "toRdf#tli14": {
+      "reason": "List with null @base: jsonld throws a TypeError (Cannot read properties of null) instead of producing the expected dataset.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/toRdf-manifest.jsonld (tli14); library deviation recorded, not analysed against the specification text."
+    },
+    "toRdf#twf05": {
+      "reason": "jsonld emits a statement with an invalid language tag; the suite expects only well-formed statements (empty dataset). The emitted N-Quads are not parseable.",
+      "note": "https://github.com/w3c/json-ld-api/blob/fd4f7eb41f679fb73a54923143c473c3a1d06093/tests/toRdf-manifest.jsonld (twf05); library deviation recorded, not analysed against the specification text."
+    }
+  },
+  "json-schema-2020-12": {
+    "dynamicRef.json#c1.t0": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c3.t0": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c5.t0": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c7.t0": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c9.t0": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c9.t1": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c9.t2": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c13.t2": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c15.t2": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c17.t2": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c19.t0": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c19.t1": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c21.t0": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c23.t0": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c23.t1": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c24.t0": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c26.t1": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c27.t0": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c28.t0": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c29.t0": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c29.t1": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c30.t0": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c31.t1": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c31.t2": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "dynamicRef.json#c32.t1": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/dynamicRef.json"
+    },
+    "enum.json#c15.t0": {
+      "reason": "Ajv rejects an empty enum at compile time (schema meta-validation) where the suite expects a schema that rejects every value. Tiwizi schemas never use an empty enum.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/enum.json"
+    },
+    "enum.json#c15.t1": {
+      "reason": "Ajv rejects an empty enum at compile time (schema meta-validation) where the suite expects a schema that rejects every value. Tiwizi schemas never use an empty enum.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/enum.json"
+    },
+    "enum.json#c15.t2": {
+      "reason": "Ajv rejects an empty enum at compile time (schema meta-validation) where the suite expects a schema that rejects every value. Tiwizi schemas never use an empty enum.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/enum.json"
+    },
+    "enum.json#c15.t3": {
+      "reason": "Ajv rejects an empty enum at compile time (schema meta-validation) where the suite expects a schema that rejects every value. Tiwizi schemas never use an empty enum.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/enum.json"
+    },
+    "enum.json#c15.t4": {
+      "reason": "Ajv rejects an empty enum at compile time (schema meta-validation) where the suite expects a schema that rejects every value. Tiwizi schemas never use an empty enum.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/enum.json"
+    },
+    "enum.json#c15.t5": {
+      "reason": "Ajv rejects an empty enum at compile time (schema meta-validation) where the suite expects a schema that rejects every value. Tiwizi schemas never use an empty enum.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/enum.json"
+    },
+    "format-duration.json#c2.t31": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-duration.json"
+    },
+    "format-duration.json#c2.t33": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-duration.json"
+    },
+    "format-email.json#c2.t5": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-email.json"
+    },
+    "format-email.json#c2.t6": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-email.json"
+    },
+    "format-email.json#c2.t7": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-email.json"
+    },
+    "format-email.json#c2.t8": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-email.json"
+    },
+    "format-email.json#c2.t9": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-email.json"
+    },
+    "format-email.json#c2.t20": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-email.json"
+    },
+    "format-email.json#c2.t21": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-email.json"
+    },
+    "format-email.json#c2.t32": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-email.json"
+    },
+    "format-email.json#c2.t33": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-email.json"
+    },
+    "format-email.json#c2.t34": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-email.json"
+    },
+    "format-email.json#c2.t35": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-email.json"
+    },
+    "format-email.json#c2.t46": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-email.json"
+    },
+    "format-email.json#c2.t49": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-email.json"
+    },
+    "format-hostname.json#c2.t8": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t0": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t2": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t3": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t4": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t5": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t8": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t9": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t10": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t11": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t12": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t13": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t15": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t16": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t18": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t19": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t21": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t22": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t24": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t25": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t29": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t32": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t33": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-hostname.json#c4.t37": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-hostname.json"
+    },
+    "format-idn-email.json#c2.t1": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-email.json"
+    },
+    "format-idn-email.json#c2.t10": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-email.json"
+    },
+    "format-idn-email.json#c2.t12": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-email.json"
+    },
+    "format-idn-email.json#c2.t13": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-email.json"
+    },
+    "format-idn-email.json#c2.t14": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-email.json"
+    },
+    "format-idn-email.json#c2.t15": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-email.json"
+    },
+    "format-idn-email.json#c2.t16": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-email.json"
+    },
+    "format-idn-email.json#c2.t17": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-email.json"
+    },
+    "format-idn-hostname.json#c2.t1": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t2": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t4": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t5": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t7": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t8": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t9": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t10": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t11": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t12": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t13": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t14": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t17": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t18": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t19": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t20": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t21": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t22": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t24": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t25": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t27": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t28": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t30": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t31": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t33": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t34": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t38": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t41": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t42": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t51": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t52": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t53": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t54": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t59": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t63": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t64": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t65": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t66": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t67": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t68": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t69": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t70": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t71": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t72": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t73": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c2.t74": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c3.t0": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c3.t1": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c3.t2": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c3.t3": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c3.t8": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c3.t9": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c3.t10": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c3.t11": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c3.t12": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c3.t13": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c3.t14": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-idn-hostname.json#c3.t15": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-idn-hostname.json"
+    },
+    "format-iri-reference.json#c2.t3": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri-reference.json"
+    },
+    "format-iri-reference.json#c2.t6": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri-reference.json"
+    },
+    "format-iri-reference.json#c2.t7": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri-reference.json"
+    },
+    "format-iri-reference.json#c2.t11": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri-reference.json"
+    },
+    "format-iri-reference.json#c2.t12": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri-reference.json"
+    },
+    "format-iri-reference.json#c2.t13": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri-reference.json"
+    },
+    "format-iri-reference.json#c2.t14": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri-reference.json"
+    },
+    "format-iri-reference.json#c2.t15": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri-reference.json"
+    },
+    "format-iri-reference.json#c2.t16": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri-reference.json"
+    },
+    "format-iri-reference.json#c2.t17": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri-reference.json"
+    },
+    "format-iri.json#c2.t3": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri.json"
+    },
+    "format-iri.json#c2.t4": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri.json"
+    },
+    "format-iri.json#c2.t5": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri.json"
+    },
+    "format-iri.json#c2.t8": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri.json"
+    },
+    "format-iri.json#c2.t9": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri.json"
+    },
+    "format-iri.json#c2.t10": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri.json"
+    },
+    "format-iri.json#c2.t11": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri.json"
+    },
+    "format-iri.json#c2.t12": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri.json"
+    },
+    "format-iri.json#c2.t14": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri.json"
+    },
+    "format-iri.json#c2.t20": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri.json"
+    },
+    "format-iri.json#c2.t21": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri.json"
+    },
+    "format-iri.json#c2.t22": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri.json"
+    },
+    "format-iri.json#c2.t23": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri.json"
+    },
+    "format-iri.json#c2.t24": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri.json"
+    },
+    "format-iri.json#c2.t25": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-iri.json"
+    },
+    "format-time.json#c5.t25": {
+      "reason": "ajv-formats date-time/time checks are a regular expression: they accept numeric offsets without minutes/colon, hour 24 with offsets, minute 60, and reject 15-digit fractions. The Tiwizi profile additionally validates every timestamp in validateSemantics (strict RFC 3339 regex plus Date.parse; see conformance/rfc3339.test.mjs).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-time.json"
+    },
+    "format-time.json#c5.t26": {
+      "reason": "ajv-formats date-time/time checks are a regular expression: they accept numeric offsets without minutes/colon, hour 24 with offsets, minute 60, and reject 15-digit fractions. The Tiwizi profile additionally validates every timestamp in validateSemantics (strict RFC 3339 regex plus Date.parse; see conformance/rfc3339.test.mjs).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-time.json"
+    },
+    "format-time.json#c5.t28": {
+      "reason": "ajv-formats date-time/time checks are a regular expression: they accept numeric offsets without minutes/colon, hour 24 with offsets, minute 60, and reject 15-digit fractions. The Tiwizi profile additionally validates every timestamp in validateSemantics (strict RFC 3339 regex plus Date.parse; see conformance/rfc3339.test.mjs).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-time.json"
+    },
+    "format-time.json#c5.t29": {
+      "reason": "ajv-formats date-time/time checks are a regular expression: they accept numeric offsets without minutes/colon, hour 24 with offsets, minute 60, and reject 15-digit fractions. The Tiwizi profile additionally validates every timestamp in validateSemantics (strict RFC 3339 regex plus Date.parse; see conformance/rfc3339.test.mjs).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-time.json"
+    },
+    "format-time.json#c5.t30": {
+      "reason": "ajv-formats date-time/time checks are a regular expression: they accept numeric offsets without minutes/colon, hour 24 with offsets, minute 60, and reject 15-digit fractions. The Tiwizi profile additionally validates every timestamp in validateSemantics (strict RFC 3339 regex plus Date.parse; see conformance/rfc3339.test.mjs).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-time.json"
+    },
+    "format-uri-reference.json#c2.t17": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-uri-reference.json"
+    },
+    "format-uri-reference.json#c2.t18": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-uri-reference.json"
+    },
+    "format-uri-reference.json#c2.t19": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-uri-reference.json"
+    },
+    "format-uri-reference.json#c2.t20": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-uri-reference.json"
+    },
+    "format-uri-reference.json#c2.t21": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-uri-reference.json"
+    },
+    "format-uri-reference.json#c2.t22": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-uri-reference.json"
+    },
+    "format-uri-template.json#c2.t27": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-uri-template.json"
+    },
+    "format-uri-template.json#c2.t37": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-uri-template.json"
+    },
+    "format-uri-template.json#c2.t41": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-uri-template.json"
+    },
+    "format-uuid.json#c2.t16": {
+      "reason": "ajv-formats fullFormats does not implement, or only approximates, this format (e.g. idn-email, idn-hostname, iri, iri-reference are not implemented and are ignored; email/hostname/duration/uri-template/uuid use simplified patterns). Tiwizi uses only \"uri\" and \"date-time\" formats.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/format-uuid.json"
+    },
+    "id.json#c3.t0": {
+      "reason": "Ajv exceeds the call stack when compiling schemas with relative/absolute $id plus $defs cross references. Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/id.json"
+    },
+    "id.json#c3.t1": {
+      "reason": "Ajv exceeds the call stack when compiling schemas with relative/absolute $id plus $defs cross references. Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/id.json"
+    },
+    "id.json#c3.t2": {
+      "reason": "Ajv exceeds the call stack when compiling schemas with relative/absolute $id plus $defs cross references. Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/id.json"
+    },
+    "id.json#c4.t0": {
+      "reason": "Ajv exceeds the call stack when compiling schemas with relative/absolute $id plus $defs cross references. Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/id.json"
+    },
+    "id.json#c4.t1": {
+      "reason": "Ajv exceeds the call stack when compiling schemas with relative/absolute $id plus $defs cross references. Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/id.json"
+    },
+    "id.json#c4.t2": {
+      "reason": "Ajv exceeds the call stack when compiling schemas with relative/absolute $id plus $defs cross references. Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/id.json"
+    },
+    "id.json#c20.t0": {
+      "reason": "Ajv exceeds the call stack when compiling schemas with relative/absolute $id plus $defs cross references. Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/id.json"
+    },
+    "id.json#c20.t1": {
+      "reason": "Ajv exceeds the call stack when compiling schemas with relative/absolute $id plus $defs cross references. Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/id.json"
+    },
+    "optional/bignum.json#c3.t1": {
+      "reason": "Optional big-number support: Ajv uses IEEE-754 doubles, so numbers above 2^53 / high-precision decimals compare imprecisely. Optional per the suite; Tiwizi has no numeric keywords beyond small integers.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/bignum.json"
+    },
+    "optional/bignum.json#c5.t0": {
+      "reason": "Optional big-number support: Ajv uses IEEE-754 doubles, so numbers above 2^53 / high-precision decimals compare imprecisely. Optional per the suite; Tiwizi has no numeric keywords beyond small integers.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/bignum.json"
+    },
+    "optional/bignum.json#c6.t1": {
+      "reason": "Optional big-number support: Ajv uses IEEE-754 doubles, so numbers above 2^53 / high-precision decimals compare imprecisely. Optional per the suite; Tiwizi has no numeric keywords beyond small integers.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/bignum.json"
+    },
+    "optional/bignum.json#c8.t0": {
+      "reason": "Optional big-number support: Ajv uses IEEE-754 doubles, so numbers above 2^53 / high-precision decimals compare imprecisely. Optional per the suite; Tiwizi has no numeric keywords beyond small integers.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/bignum.json"
+    },
+    "optional/bignum.json#c9.t1": {
+      "reason": "Optional big-number support: Ajv uses IEEE-754 doubles, so numbers above 2^53 / high-precision decimals compare imprecisely. Optional per the suite; Tiwizi has no numeric keywords beyond small integers.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/bignum.json"
+    },
+    "optional/bignum.json#c9.t2": {
+      "reason": "Optional big-number support: Ajv uses IEEE-754 doubles, so numbers above 2^53 / high-precision decimals compare imprecisely. Optional per the suite; Tiwizi has no numeric keywords beyond small integers.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/bignum.json"
+    },
+    "optional/bignum.json#c10.t1": {
+      "reason": "Optional big-number support: Ajv uses IEEE-754 doubles, so numbers above 2^53 / high-precision decimals compare imprecisely. Optional per the suite; Tiwizi has no numeric keywords beyond small integers.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/bignum.json"
+    },
+    "optional/bignum.json#c10.t2": {
+      "reason": "Optional big-number support: Ajv uses IEEE-754 doubles, so numbers above 2^53 / high-precision decimals compare imprecisely. Optional per the suite; Tiwizi has no numeric keywords beyond small integers.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/bignum.json"
+    },
+    "optional/bignum.json#c11.t0": {
+      "reason": "Optional big-number support: Ajv uses IEEE-754 doubles, so numbers above 2^53 / high-precision decimals compare imprecisely. Optional per the suite; Tiwizi has no numeric keywords beyond small integers.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/bignum.json"
+    },
+    "optional/bignum.json#c12.t0": {
+      "reason": "Optional big-number support: Ajv uses IEEE-754 doubles, so numbers above 2^53 / high-precision decimals compare imprecisely. Optional per the suite; Tiwizi has no numeric keywords beyond small integers.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/bignum.json"
+    },
+    "optional/bignum.json#c12.t3": {
+      "reason": "Optional big-number support: Ajv uses IEEE-754 doubles, so numbers above 2^53 / high-precision decimals compare imprecisely. Optional per the suite; Tiwizi has no numeric keywords beyond small integers.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/bignum.json"
+    },
+    "optional/bignum.json#c12.t5": {
+      "reason": "Optional big-number support: Ajv uses IEEE-754 doubles, so numbers above 2^53 / high-precision decimals compare imprecisely. Optional per the suite; Tiwizi has no numeric keywords beyond small integers.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/bignum.json"
+    },
+    "optional/bignum.json#c13.t1": {
+      "reason": "Optional big-number support: Ajv uses IEEE-754 doubles, so numbers above 2^53 / high-precision decimals compare imprecisely. Optional per the suite; Tiwizi has no numeric keywords beyond small integers.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/bignum.json"
+    },
+    "optional/cross-draft.json#c2.t0": {
+      "reason": "Optional behaviour not provided by the Ajv2020 configuration (cross-draft $refs, unknown-keyword $id, format-assertion vocabulary meta-schema, ECMA-262 regex edge case).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/cross-draft.json"
+    },
+    "optional/cross-draft.json#c3.t0": {
+      "reason": "Optional behaviour not provided by the Ajv2020 configuration (cross-draft $refs, unknown-keyword $id, format-assertion vocabulary meta-schema, ECMA-262 regex edge case).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/cross-draft.json"
+    },
+    "optional/dynamicRef.json#c1.t0": {
+      "reason": "Ajv (Ajv2020) implements $dynamicRef/$dynamicAnchor only partially (stack overflow or wrong scope resolution). Not used by the Tiwizi profile schema (it uses no $ref, $dynamicRef or $anchor).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/dynamicRef.json"
+    },
+    "optional/float-overflow.json#c0.t0": {
+      "reason": "Optional big-number support: Ajv uses IEEE-754 doubles, so numbers above 2^53 / high-precision decimals compare imprecisely. Optional per the suite; Tiwizi has no numeric keywords beyond small integers.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/float-overflow.json"
+    },
+    "optional/format-assertion.json#c0.t0": {
+      "reason": "Optional behaviour not provided by the Ajv2020 configuration (cross-draft $refs, unknown-keyword $id, format-assertion vocabulary meta-schema, ECMA-262 regex edge case).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/format-assertion.json"
+    },
+    "optional/format-assertion.json#c0.t1": {
+      "reason": "Optional behaviour not provided by the Ajv2020 configuration (cross-draft $refs, unknown-keyword $id, format-assertion vocabulary meta-schema, ECMA-262 regex edge case).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/format-assertion.json"
+    },
+    "optional/format-assertion.json#c1.t0": {
+      "reason": "Optional behaviour not provided by the Ajv2020 configuration (cross-draft $refs, unknown-keyword $id, format-assertion vocabulary meta-schema, ECMA-262 regex edge case).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/format-assertion.json"
+    },
+    "optional/format-assertion.json#c1.t1": {
+      "reason": "Optional behaviour not provided by the Ajv2020 configuration (cross-draft $refs, unknown-keyword $id, format-assertion vocabulary meta-schema, ECMA-262 regex edge case).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/format-assertion.json"
+    },
+    "optional/format-regex.json#c0.t0": {
+      "reason": "Optional behaviour not provided by the Ajv2020 configuration (cross-draft $refs, unknown-keyword $id, format-assertion vocabulary meta-schema, ECMA-262 regex edge case).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/format-regex.json"
+    },
+    "optional/non-schemas.json#c3.t0": {
+      "reason": "Optional behaviour not provided by the Ajv2020 configuration (cross-draft $refs, unknown-keyword $id, format-assertion vocabulary meta-schema, ECMA-262 regex edge case).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/non-schemas.json"
+    },
+    "optional/non-schemas.json#c3.t1": {
+      "reason": "Optional behaviour not provided by the Ajv2020 configuration (cross-draft $refs, unknown-keyword $id, format-assertion vocabulary meta-schema, ECMA-262 regex edge case).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/non-schemas.json"
+    },
+    "optional/non-schemas.json#c3.t2": {
+      "reason": "Optional behaviour not provided by the Ajv2020 configuration (cross-draft $refs, unknown-keyword $id, format-assertion vocabulary meta-schema, ECMA-262 regex edge case).",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/optional/non-schemas.json"
+    },
+    "properties.json#c5.t2": {
+      "reason": "Ajv treats inherited Object.prototype names (toString, constructor, __proto__) as present/absent differently from the suite. the Tiwizi schema declares fixed property names (none is an Object.prototype name) and uses additionalProperties; recorded as a library deviation.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/properties.json"
+    },
+    "required.json#c6.t2": {
+      "reason": "Ajv treats inherited Object.prototype names (toString, constructor, __proto__) as present/absent differently from the suite. the Tiwizi schema declares fixed property names (none is an Object.prototype name) and uses additionalProperties; recorded as a library deviation.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/required.json"
+    },
+    "required.json#c6.t3": {
+      "reason": "Ajv treats inherited Object.prototype names (toString, constructor, __proto__) as present/absent differently from the suite. the Tiwizi schema declares fixed property names (none is an Object.prototype name) and uses additionalProperties; recorded as a library deviation.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/required.json"
+    },
+    "required.json#c6.t4": {
+      "reason": "Ajv treats inherited Object.prototype names (toString, constructor, __proto__) as present/absent differently from the suite. the Tiwizi schema declares fixed property names (none is an Object.prototype name) and uses additionalProperties; recorded as a library deviation.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/required.json"
+    },
+    "required.json#c6.t5": {
+      "reason": "Ajv treats inherited Object.prototype names (toString, constructor, __proto__) as present/absent differently from the suite. the Tiwizi schema declares fixed property names (none is an Object.prototype name) and uses additionalProperties; recorded as a library deviation.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/required.json"
+    },
+    "unevaluatedItems.json#c13.t1": {
+      "reason": "Ajv deviation in unevaluatedItems/unevaluatedProperties annotation handling (contains, if/then/else, nested items, $dynamicRef). Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/unevaluatedItems.json"
+    },
+    "unevaluatedItems.json#c13.t2": {
+      "reason": "Ajv deviation in unevaluatedItems/unevaluatedProperties annotation handling (contains, if/then/else, nested items, $dynamicRef). Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/unevaluatedItems.json"
+    },
+    "unevaluatedItems.json#c32.t0": {
+      "reason": "Ajv deviation in unevaluatedItems/unevaluatedProperties annotation handling (contains, if/then/else, nested items, $dynamicRef). Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/unevaluatedItems.json"
+    },
+    "unevaluatedItems.json#c32.t1": {
+      "reason": "Ajv deviation in unevaluatedItems/unevaluatedProperties annotation handling (contains, if/then/else, nested items, $dynamicRef). Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/unevaluatedItems.json"
+    },
+    "unevaluatedItems.json#c38.t2": {
+      "reason": "Ajv deviation in unevaluatedItems/unevaluatedProperties annotation handling (contains, if/then/else, nested items, $dynamicRef). Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/unevaluatedItems.json"
+    },
+    "unevaluatedItems.json#c39.t1": {
+      "reason": "Ajv deviation in unevaluatedItems/unevaluatedProperties annotation handling (contains, if/then/else, nested items, $dynamicRef). Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/unevaluatedItems.json"
+    },
+    "unevaluatedItems.json#c40.t4": {
+      "reason": "Ajv deviation in unevaluatedItems/unevaluatedProperties annotation handling (contains, if/then/else, nested items, $dynamicRef). Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/unevaluatedItems.json"
+    },
+    "unevaluatedItems.json#c40.t5": {
+      "reason": "Ajv deviation in unevaluatedItems/unevaluatedProperties annotation handling (contains, if/then/else, nested items, $dynamicRef). Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/unevaluatedItems.json"
+    },
+    "unevaluatedItems.json#c40.t6": {
+      "reason": "Ajv deviation in unevaluatedItems/unevaluatedProperties annotation handling (contains, if/then/else, nested items, $dynamicRef). Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/unevaluatedItems.json"
+    },
+    "unevaluatedItems.json#c40.t7": {
+      "reason": "Ajv deviation in unevaluatedItems/unevaluatedProperties annotation handling (contains, if/then/else, nested items, $dynamicRef). Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/unevaluatedItems.json"
+    },
+    "unevaluatedItems.json#c41.t3": {
+      "reason": "Ajv deviation in unevaluatedItems/unevaluatedProperties annotation handling (contains, if/then/else, nested items, $dynamicRef). Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/unevaluatedItems.json"
+    },
+    "unevaluatedItems.json#c44.t0": {
+      "reason": "Ajv deviation in unevaluatedItems/unevaluatedProperties annotation handling (contains, if/then/else, nested items, $dynamicRef). Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/unevaluatedItems.json"
+    },
+    "unevaluatedProperties.json#c15.t0": {
+      "reason": "Ajv deviation in unevaluatedItems/unevaluatedProperties annotation handling (contains, if/then/else, nested items, $dynamicRef). Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/unevaluatedProperties.json"
+    },
+    "unevaluatedProperties.json#c15.t3": {
+      "reason": "Ajv deviation in unevaluatedItems/unevaluatedProperties annotation handling (contains, if/then/else, nested items, $dynamicRef). Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/unevaluatedProperties.json"
+    },
+    "unevaluatedProperties.json#c22.t0": {
+      "reason": "Ajv deviation in unevaluatedItems/unevaluatedProperties annotation handling (contains, if/then/else, nested items, $dynamicRef). Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/unevaluatedProperties.json"
+    },
+    "unevaluatedProperties.json#c22.t1": {
+      "reason": "Ajv deviation in unevaluatedItems/unevaluatedProperties annotation handling (contains, if/then/else, nested items, $dynamicRef). Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/unevaluatedProperties.json"
+    },
+    "unevaluatedProperties.json#c41.t0": {
+      "reason": "Ajv deviation in unevaluatedItems/unevaluatedProperties annotation handling (contains, if/then/else, nested items, $dynamicRef). Not used by the Tiwizi profile schema.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/unevaluatedProperties.json"
+    },
+    "vocabulary.json#c2.t2": {
+      "reason": "Custom metaschema without the validation vocabulary: Ajv still applies validation keywords, the suite expects them ignored.",
+      "note": "https://github.com/json-schema-org/JSON-Schema-Test-Suite/blob/e2a68a15cd490750fd6b95e604e4054d7d978d1f/validation/tests/vocabulary.json"
+    }
+  },
+  "eddsa-rdfc-2022-spec-vectors": {
+    "B.1/verify-vc-layer": {
+      "reason": "@digitalbazaar/vc verifyCredential enforces 'Credential issuer must match the verification method controller'. The specification example credentials use an issuer unrelated to the did:key controller of the signing key, so the VC-layer check rejects them. The data-integrity proof itself verifies (see verify-proof) and signing reproduces the published proofValue byte for byte. Not a proof failure; a stricter application-layer policy in the library.",
+      "note": "https://www.w3.org/TR/2025/REC-vc-di-eddsa-20250515/#b.1"
+    },
+    "B.2/verify-vc-layer": {
+      "reason": "@digitalbazaar/vc verifyCredential enforces 'Credential issuer must match the verification method controller'. The specification example credentials use an issuer unrelated to the did:key controller of the signing key, so the VC-layer check rejects them. The data-integrity proof itself verifies (see verify-proof) and signing reproduces the published proofValue byte for byte. Not a proof failure; a stricter application-layer policy in the library.",
+      "note": "https://www.w3.org/TR/2025/REC-vc-di-eddsa-20250515/#b.2"
+    }
+  }
+}

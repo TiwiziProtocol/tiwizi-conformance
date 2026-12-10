@@ -1,0 +1,27 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2"
+  ],
+  "id": "https://issuer.example.org/status/1",
+  "type": [
+    "VerifiableCredential",
+    "BitstringStatusListCredential"
+  ],
+  "issuer": "https://issuer.example.org/issuer",
+  "validFrom": "2026-01-15T11:40:00Z",
+  "validUntil": "2099-12-31T23:59:59Z",
+  "credentialSubject": {
+    "id": "https://issuer.example.org/status/1#list",
+    "type": "BitstringStatusList",
+    "statusPurpose": "revocation",
+    "encodedList": "uH4sIAAAAAAACA-3BIQEAAAACIKf5f5UzLEADAAAAAAAAAAAAAAAAAAAAvA03F1_NAEAAAA"
+  },
+  "proof": {
+    "type": "DataIntegrityProof",
+    "created": "2026-01-02T10:00:00Z",
+    "verificationMethod": "https://issuer.example.org/issuer#z6MkfYrvTe3sVMuqqKYRSs6npoko9YKRCgz25aaoz9RpCq2h",
+    "cryptosuite": "eddsa-rdfc-2022",
+    "proofPurpose": "assertionMethod",
+    "proofValue": "z44V7qCkxhcndEbarn228eNZTr2Z86TYpXjRjtmb3kKBSy5FvT1bP8yT7hr4DaRVCam8eLBtoSk7tzaqa3tjhEyMR"
+  }
+}

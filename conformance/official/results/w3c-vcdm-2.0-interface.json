@@ -1,0 +1,114 @@
+{
+ "id": "w3c-vcdm-2.0-interface",
+ "layer": "protocol",
+ "title": "W3C VC Data Model 2.0 Test Suite (interface harness)",
+ "upstream": {
+  "repository": "https://github.com/w3c/vc-data-model-2.0-test-suite",
+  "commit": "62836458636bd1b8309214626ec8fc85de43f8bd",
+  "tarballSha256": "da3b0a126d7d5dd1f6cb45e92037bd385eaccb938ab4e1a02939269018412fbf"
+ },
+ "subject": {
+  "implementation": "Tiwizi Protocol (Reference Server / SDK)",
+  "interface": "none exposed (no VC-API endpoints)"
+ },
+ "counts": {
+  "total": 14,
+  "passed": 0,
+  "failed": 0,
+  "notApplicable": 0,
+  "notExecuted": 14
+ },
+ "expectedFailures": 0,
+ "unexpectedFailures": 0,
+ "staleExpectedFailureEntries": [],
+ "notes": [
+  "Not executed: the suite POSTs generic credentials to /credentials/issue, /credentials/verify and /presentations/verify endpoints (VC-API style) of an implementation registered in w3c/vc-test-suite-implementations. Tiwizi exposes no such endpoints (its Reference Server API is /v1/…), issues only VolunteerContributionCredential under a pinned profile schema, and has no presentation support; an adapter would need to be built and its profile restrictions reconciled with the suite's generic inputs, and many assertions would be not-applicable by design. No result is claimed.",
+  "The suite's pretest step installs w3c/vc-test-suite-implementations from the tip of main (not pinned); a future adapter run would have to pin it as well."
+ ],
+ "tests": [
+  {
+   "id": "tests/1.03-conformance.js",
+   "name": "upstream test file 1.03-conformance.js (unit: file; individual test cases are generated dynamically from endpoint registrations and were not enumerated)",
+   "outcome": "not-executed",
+   "detail": "Not executed: the suite POSTs generic credentials to /credentials/issue, /credentials/verify and /presentations/verify endpoints (VC-API style) of an implementation registered in w3c/vc-test-suite-implementations. Tiwizi exposes no such endpoints (its Reference Server API is /v1/…), issues only VolunteerContributionCredential under a pinned profile schema, and has no presentation support; an adapter would need to be built and its profile restrictions reconciled with the suite's generic inputs, and many assertions would be not-applicable by design. No result is claimed."
+  },
+  {
+   "id": "tests/4.03-contexts.js",
+   "name": "upstream test file 4.03-contexts.js (unit: file; individual test cases are generated dynamically from endpoint registrations and were not enumerated)",
+   "outcome": "not-executed",
+   "detail": "Not executed: the suite POSTs generic credentials to /credentials/issue, /credentials/verify and /presentations/verify endpoints (VC-API style) of an implementation registered in w3c/vc-test-suite-implementations. Tiwizi exposes no such endpoints (its Reference Server API is /v1/…), issues only VolunteerContributionCredential under a pinned profile schema, and has no presentation support; an adapter would need to be built and its profile restrictions reconciled with the suite's generic inputs, and many assertions would be not-applicable by design. No result is claimed."
+  },
+  {
+   "id": "tests/4.04-identifiers.js",
+   "name": "upstream test file 4.04-identifiers.js (unit: file; individual test cases are generated dynamically from endpoint registrations and were not enumerated)",
+   "outcome": "not-executed",
+   "detail": "Not executed: the suite POSTs generic credentials to /credentials/issue, /credentials/verify and /presentations/verify endpoints (VC-API style) of an implementation registered in w3c/vc-test-suite-implementations. Tiwizi exposes no such endpoints (its Reference Server API is /v1/…), issues only VolunteerContributionCredential under a pinned profile schema, and has no presentation support; an adapter would need to be built and its profile restrictions reconciled with the suite's generic inputs, and many assertions would be not-applicable by design. No result is claimed."
+  },
+  {
+   "id": "tests/4.05-types.js",
+   "name": "upstream test file 4.05-types.js (unit: file; individual test cases are generated dynamically from endpoint registrations and were not enumerated)",
+   "outcome": "not-executed",
+   "detail": "Not executed: the suite POSTs generic credentials to /credentials/issue, /credentials/verify and /presentations/verify endpoints (VC-API style) of an implementation registered in w3c/vc-test-suite-implementations. Tiwizi exposes no such endpoints (its Reference Server API is /v1/…), issues only VolunteerContributionCredential under a pinned profile schema, and has no presentation support; an adapter would need to be built and its profile restrictions reconciled with the suite's generic inputs, and many assertions would be not-applicable by design. No result is claimed."
+  },
+  {
+   "id": "tests/4.06-names-and-descriptions.js",
+   "name": "upstream test file 4.06-names-and-descriptions.js (unit: file; individual test cases are generated dynamically from endpoint registrations and were not enumerated)",
+   "outcome": "not-executed",
+   "detail": "Not executed: the suite POSTs generic credentials to /credentials/issue, /credentials/verify and /presentations/verify endpoints (VC-API style) of an implementation registered in w3c/vc-test-suite-implementations. Tiwizi exposes no such endpoints (its Reference Server API is /v1/…), issues only VolunteerContributionCredential under a pinned profile schema, and has no presentation support; an adapter would need to be built and its profile restrictions reconciled with the suite's generic inputs, and many assertions would be not-applicable by design. No result is claimed."
+  },
+  {
+   "id": "tests/4.07-issuer.js",
+   "name": "upstream test file 4.07-issuer.js (unit: file; individual test cases are generated dynamically from endpoint registrations and were not enumerated)",
+   "outcome": "not-executed",
+   "detail": "Not executed: the suite POSTs generic credentials to /credentials/issue, /credentials/verify and /presentations/verify endpoints (VC-API style) of an implementation registered in w3c/vc-test-suite-implementations. Tiwizi exposes no such endpoints (its Reference Server API is /v1/…), issues only VolunteerContributionCredential under a pinned profile schema, and has no presentation support; an adapter would need to be built and its profile restrictions reconciled with the suite's generic inputs, and many assertions would be not-applicable by design. No result is claimed."
+  },
+  {
+   "id": "tests/4.08-credential-subject.js",
+   "name": "upstream test file 4.08-credential-subject.js (unit: file; individual test cases are generated dynamically from endpoint registrations and were not enumerated)",
+   "outcome": "not-executed",
+   "detail": "Not executed: the suite POSTs generic credentials to /credentials/issue, /credentials/verify and /presentations/verify endpoints (VC-API style) of an implementation registered in w3c/vc-test-suite-implementations. Tiwizi exposes no such endpoints (its Reference Server API is /v1/…), issues only VolunteerContributionCredential under a pinned profile schema, and has no presentation support; an adapter would need to be built and its profile restrictions reconciled with the suite's generic inputs, and many assertions would be not-applicable by design. No result is claimed."
+  },
+  {
+   "id": "tests/4.09-validity-period.js",
+   "name": "upstream test file 4.09-validity-period.js (unit: file; individual test cases are generated dynamically from endpoint registrations and were not enumerated)",
+   "outcome": "not-executed",
+   "detail": "Not executed: the suite POSTs generic credentials to /credentials/issue, /credentials/verify and /presentations/verify endpoints (VC-API style) of an implementation registered in w3c/vc-test-suite-implementations. Tiwizi exposes no such endpoints (its Reference Server API is /v1/…), issues only VolunteerContributionCredential under a pinned profile schema, and has no presentation support; an adapter would need to be built and its profile restrictions reconciled with the suite's generic inputs, and many assertions would be not-applicable by design. No result is claimed."
+  },
+  {
+   "id": "tests/4.10-status.js",
+   "name": "upstream test file 4.10-status.js (unit: file; individual test cases are generated dynamically from endpoint registrations and were not enumerated)",
+   "outcome": "not-executed",
+   "detail": "Not executed: the suite POSTs generic credentials to /credentials/issue, /credentials/verify and /presentations/verify endpoints (VC-API style) of an implementation registered in w3c/vc-test-suite-implementations. Tiwizi exposes no such endpoints (its Reference Server API is /v1/…), issues only VolunteerContributionCredential under a pinned profile schema, and has no presentation support; an adapter would need to be built and its profile restrictions reconciled with the suite's generic inputs, and many assertions would be not-applicable by design. No result is claimed."
+  },
+  {
+   "id": "tests/4.11-data-schemas.js",
+   "name": "upstream test file 4.11-data-schemas.js (unit: file; individual test cases are generated dynamically from endpoint registrations and were not enumerated)",
+   "outcome": "not-executed",
+   "detail": "Not executed: the suite POSTs generic credentials to /credentials/issue, /credentials/verify and /presentations/verify endpoints (VC-API style) of an implementation registered in w3c/vc-test-suite-implementations. Tiwizi exposes no such endpoints (its Reference Server API is /v1/…), issues only VolunteerContributionCredential under a pinned profile schema, and has no presentation support; an adapter would need to be built and its profile restrictions reconciled with the suite's generic inputs, and many assertions would be not-applicable by design. No result is claimed."
+  },
+  {
+   "id": "tests/4.13-verifiable-presentations.js",
+   "name": "upstream test file 4.13-verifiable-presentations.js (unit: file; individual test cases are generated dynamically from endpoint registrations and were not enumerated)",
+   "outcome": "not-executed",
+   "detail": "Not executed: the suite POSTs generic credentials to /credentials/issue, /credentials/verify and /presentations/verify endpoints (VC-API style) of an implementation registered in w3c/vc-test-suite-implementations. Tiwizi exposes no such endpoints (its Reference Server API is /v1/…), issues only VolunteerContributionCredential under a pinned profile schema, and has no presentation support; an adapter would need to be built and its profile restrictions reconciled with the suite's generic inputs, and many assertions would be not-applicable by design. No result is claimed."
+  },
+  {
+   "id": "tests/4.13.2-envelopes.js",
+   "name": "upstream test file 4.13.2-envelopes.js (unit: file; individual test cases are generated dynamically from endpoint registrations and were not enumerated)",
+   "outcome": "not-executed",
+   "detail": "Not executed: the suite POSTs generic credentials to /credentials/issue, /credentials/verify and /presentations/verify endpoints (VC-API style) of an implementation registered in w3c/vc-test-suite-implementations. Tiwizi exposes no such endpoints (its Reference Server API is /v1/…), issues only VolunteerContributionCredential under a pinned profile schema, and has no presentation support; an adapter would need to be built and its profile restrictions reconciled with the suite's generic inputs, and many assertions would be not-applicable by design. No result is claimed."
+  },
+  {
+   "id": "tests/5-advanced-concepts.js",
+   "name": "upstream test file 5-advanced-concepts.js (unit: file; individual test cases are generated dynamically from endpoint registrations and were not enumerated)",
+   "outcome": "not-executed",
+   "detail": "Not executed: the suite POSTs generic credentials to /credentials/issue, /credentials/verify and /presentations/verify endpoints (VC-API style) of an implementation registered in w3c/vc-test-suite-implementations. Tiwizi exposes no such endpoints (its Reference Server API is /v1/…), issues only VolunteerContributionCredential under a pinned profile schema, and has no presentation support; an adapter would need to be built and its profile restrictions reconciled with the suite's generic inputs, and many assertions would be not-applicable by design. No result is claimed."
+  },
+  {
+   "id": "tests/7-algorithms.js",
+   "name": "upstream test file 7-algorithms.js (unit: file; individual test cases are generated dynamically from endpoint registrations and were not enumerated)",
+   "outcome": "not-executed",
+   "detail": "Not executed: the suite POSTs generic credentials to /credentials/issue, /credentials/verify and /presentations/verify endpoints (VC-API style) of an implementation registered in w3c/vc-test-suite-implementations. Tiwizi exposes no such endpoints (its Reference Server API is /v1/…), issues only VolunteerContributionCredential under a pinned profile schema, and has no presentation support; an adapter would need to be built and its profile restrictions reconciled with the suite's generic inputs, and many assertions would be not-applicable by design. No result is claimed."
+  }
+ ]
+}

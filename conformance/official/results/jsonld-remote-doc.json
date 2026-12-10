@@ -1,0 +1,154 @@
+{
+ "id": "jsonld-remote-doc",
+ "layer": "library",
+ "title": "JSON-LD 1.1 API: remote-doc tests",
+ "upstream": {
+  "repository": "https://github.com/w3c/json-ld-api",
+  "commit": "fd4f7eb41f679fb73a54923143c473c3a1d06093",
+  "tarballSha256": "899cef0444cc994b633c85422ebeba8eab4829024198a4cadeaef28adcf717e4"
+ },
+ "subject": {
+  "library": "jsonld"
+ },
+ "counts": {
+  "total": 18,
+  "passed": 0,
+  "failed": 0,
+  "notApplicable": 18,
+  "notExecuted": 0
+ },
+ "expectedFailures": 0,
+ "unexpectedFailures": 0,
+ "staleExpectedFailureEntries": [],
+ "notes": [
+  "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+ ],
+ "tests": [
+  {
+   "id": "remote-doc#t0001",
+   "name": "load JSON-LD document",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  },
+  {
+   "id": "remote-doc#t0002",
+   "name": "load JSON document",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  },
+  {
+   "id": "remote-doc#t0003",
+   "name": "load JSON document with extension-type",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  },
+  {
+   "id": "remote-doc#t0004",
+   "name": "loading an unknown type raises loading document failed",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  },
+  {
+   "id": "remote-doc#t0005",
+   "name": "Load JSON-LD through 301 redirect",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  },
+  {
+   "id": "remote-doc#t0006",
+   "name": "Load JSON-LD through 303 redirect",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  },
+  {
+   "id": "remote-doc#t0007",
+   "name": "Load JSON-LD through 307 redirect",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  },
+  {
+   "id": "remote-doc#t0008",
+   "name": "Non-existant file (404)",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  },
+  {
+   "id": "remote-doc#t0009",
+   "name": "load JSON-LD document with link",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  },
+  {
+   "id": "remote-doc#t0010",
+   "name": "load JSON document with link",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  },
+  {
+   "id": "remote-doc#t0011",
+   "name": "load JSON document with extension-type with link",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  },
+  {
+   "id": "remote-doc#t0012",
+   "name": "Multiple context link headers",
+   "type": "jld:NegativeEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  },
+  {
+   "id": "remote-doc#t0013",
+   "name": "load JSON document with link to HTML document",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  },
+  {
+   "id": "remote-doc#tla01",
+   "name": "Redirects if type is text/html",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  },
+  {
+   "id": "remote-doc#tla02",
+   "name": "Does not redirect if type is application/ld+json",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  },
+  {
+   "id": "remote-doc#tla03",
+   "name": "Does not redirect if link type is not application/ld+json",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  },
+  {
+   "id": "remote-doc#tla04",
+   "name": "Does not redirect if type is application/json",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  },
+  {
+   "id": "remote-doc#tla05",
+   "name": "Base is that of the alternate URL",
+   "type": "jld:PositiveEvaluationTest,jld:ExpandTest",
+   "outcome": "not-applicable",
+   "detail": "Remote document HTTP behaviour (Link headers, redirects, content types, status codes) is not applicable: Tiwizi resolves only locally pinned contexts through an offline document loader and never dereferences remote JSON-LD."
+  }
+ ]
+}

@@ -1,0 +1,682 @@
+{
+  "environment": {
+    "python": "3.9.6 PyLD==2.0.4 PyNaCl==1.6.2 cachetools==6.2.6 frozendict==2.5.1 lxml==6.2.1"
+  },
+  "sections": {
+    "portable-vectors": [
+      {
+        "id": "authentic-active",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "active"
+        },
+        "independent": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "active"
+        },
+        "agree": true
+      },
+      {
+        "id": "revoked",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "revoked"
+        },
+        "independent": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "revoked"
+        },
+        "agree": true
+      },
+      {
+        "id": "correction-original-revoked",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "revoked"
+        },
+        "independent": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "revoked"
+        },
+        "agree": true
+      },
+      {
+        "id": "correction-replacement-active",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "active"
+        },
+        "independent": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "active"
+        },
+        "agree": true
+      },
+      {
+        "id": "tampered-minutes",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "independent": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "agree": true
+      },
+      {
+        "id": "tampered-subject",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "independent": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "agree": true
+      },
+      {
+        "id": "tampered-status-index",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "independent": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "agree": true
+      },
+      {
+        "id": "tampered-valid-from",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "independent": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "agree": true
+      },
+      {
+        "id": "tampered-proof-value",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "independent": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "agree": true
+      },
+      {
+        "id": "tampered-proof-removed",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "independent": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "agree": true
+      },
+      {
+        "id": "tampered-undefined-property",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "independent": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "agree": true
+      },
+      {
+        "id": "tampered-undefined-top-level",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "independent": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "agree": true
+      },
+      {
+        "id": "tampered-undefined-in-subject",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "independent": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "agree": true
+      },
+      {
+        "id": "tampered-undefined-in-status",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "independent": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "agree": true
+      },
+      {
+        "id": "tampered-undefined-in-proof",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "independent": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "agree": true
+      },
+      {
+        "id": "tampered-defined-unsigned-property",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "independent": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "agree": true
+      },
+      {
+        "id": "unauthorized-signing-key",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": true,
+          "authorization": "invalid",
+          "status": "active"
+        },
+        "independent": {
+          "proofValid": true,
+          "authorization": "invalid",
+          "status": "active"
+        },
+        "agree": true
+      },
+      {
+        "id": "status-list-unauthorized-signer",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "unknown"
+        },
+        "independent": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "unknown"
+        },
+        "agree": true
+      },
+      {
+        "id": "status-list-tampered-bits",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "unknown"
+        },
+        "independent": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "unknown"
+        },
+        "agree": true
+      },
+      {
+        "id": "status-list-stale",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "unknown"
+        },
+        "independent": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "unknown"
+        },
+        "agree": true
+      }
+    ],
+    "independent-safe-mode": [
+      {
+        "id": "tampered-undefined-property",
+        "ok": true,
+        "independent": {
+          "proofValid": false,
+          "issuerAuthorization": "not_checked",
+          "status": "unknown",
+          "issues": [
+            "PROOF_ERROR:UndefinedPropertyError"
+          ]
+        }
+      },
+      {
+        "id": "tampered-undefined-top-level",
+        "ok": true,
+        "independent": {
+          "proofValid": false,
+          "issuerAuthorization": "not_checked",
+          "status": "unknown",
+          "issues": [
+            "PROOF_ERROR:UndefinedPropertyError"
+          ]
+        }
+      },
+      {
+        "id": "tampered-undefined-in-subject",
+        "ok": true,
+        "independent": {
+          "proofValid": false,
+          "issuerAuthorization": "not_checked",
+          "status": "unknown",
+          "issues": [
+            "PROOF_ERROR:UndefinedPropertyError"
+          ]
+        }
+      },
+      {
+        "id": "tampered-undefined-in-status",
+        "ok": true,
+        "independent": {
+          "proofValid": false,
+          "issuerAuthorization": "not_checked",
+          "status": "unknown",
+          "issues": [
+            "PROOF_ERROR:UndefinedPropertyError"
+          ]
+        }
+      },
+      {
+        "id": "tampered-undefined-in-proof",
+        "ok": true,
+        "independent": {
+          "proofValid": false,
+          "issuerAuthorization": "not_checked",
+          "status": "unknown",
+          "issues": [
+            "PROOF_ERROR:UndefinedPropertyError"
+          ]
+        }
+      }
+    ],
+    "independent-safe-mode-negative-control": [
+      {
+        "id": "tampered-undefined-property",
+        "ok": true,
+        "withoutSafeMode": {
+          "proofValid": true,
+          "issuerAuthorization": "valid",
+          "status": "active",
+          "issues": []
+        }
+      },
+      {
+        "id": "tampered-undefined-top-level",
+        "ok": true,
+        "withoutSafeMode": {
+          "proofValid": true,
+          "issuerAuthorization": "valid",
+          "status": "active",
+          "issues": []
+        }
+      },
+      {
+        "id": "tampered-undefined-in-subject",
+        "ok": true,
+        "withoutSafeMode": {
+          "proofValid": true,
+          "issuerAuthorization": "valid",
+          "status": "active",
+          "issues": []
+        }
+      },
+      {
+        "id": "tampered-undefined-in-status",
+        "ok": true,
+        "withoutSafeMode": {
+          "proofValid": true,
+          "issuerAuthorization": "valid",
+          "status": "active",
+          "issues": []
+        }
+      },
+      {
+        "id": "tampered-undefined-in-proof",
+        "ok": true,
+        "withoutSafeMode": {
+          "proofValid": true,
+          "issuerAuthorization": "valid",
+          "status": "active",
+          "issues": []
+        }
+      },
+      {
+        "id": "tampered-defined-unsigned-property",
+        "ok": true,
+        "withoutSafeMode": {
+          "proofValid": false,
+          "issuerAuthorization": "not_checked",
+          "status": "unknown",
+          "issues": [
+            "PROOF_INVALID"
+          ]
+        }
+      }
+    ],
+    "portable-sequences": [
+      {
+        "id": "rollback-hides-revocation",
+        "ok": true,
+        "tiwizi": [
+          {
+            "proofValid": true,
+            "authorization": "valid",
+            "status": "revoked"
+          },
+          {
+            "proofValid": true,
+            "authorization": "valid",
+            "status": "unknown"
+          }
+        ],
+        "independent": [
+          {
+            "proofValid": true,
+            "authorization": "valid",
+            "status": "revoked"
+          },
+          {
+            "proofValid": true,
+            "authorization": "valid",
+            "status": "unknown"
+          }
+        ]
+      },
+      {
+        "id": "rollback-older-list-for-unrevoked",
+        "ok": true,
+        "tiwizi": [
+          {
+            "proofValid": true,
+            "authorization": "valid",
+            "status": "active"
+          },
+          {
+            "proofValid": true,
+            "authorization": "valid",
+            "status": "unknown"
+          }
+        ],
+        "independent": [
+          {
+            "proofValid": true,
+            "authorization": "valid",
+            "status": "active"
+          },
+          {
+            "proofValid": true,
+            "authorization": "valid",
+            "status": "unknown"
+          }
+        ]
+      },
+      {
+        "id": "equivocation-same-time-different-content",
+        "ok": true,
+        "tiwizi": [
+          {
+            "proofValid": true,
+            "authorization": "valid",
+            "status": "active"
+          },
+          {
+            "proofValid": true,
+            "authorization": "valid",
+            "status": "unknown"
+          }
+        ],
+        "independent": [
+          {
+            "proofValid": true,
+            "authorization": "valid",
+            "status": "active"
+          },
+          {
+            "proofValid": true,
+            "authorization": "valid",
+            "status": "unknown"
+          }
+        ]
+      },
+      {
+        "id": "forward-progress-accepted",
+        "ok": true,
+        "tiwizi": [
+          {
+            "proofValid": true,
+            "authorization": "valid",
+            "status": "active"
+          },
+          {
+            "proofValid": true,
+            "authorization": "valid",
+            "status": "revoked"
+          }
+        ],
+        "independent": [
+          {
+            "proofValid": true,
+            "authorization": "valid",
+            "status": "active"
+          },
+          {
+            "proofValid": true,
+            "authorization": "valid",
+            "status": "revoked"
+          }
+        ]
+      }
+    ],
+    "tiwizi-issued-verified-by-independent": [
+      {
+        "id": "publication-completed",
+        "ok": true,
+        "state": "published"
+      },
+      {
+        "id": "authentic-active",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "active"
+        },
+        "independent": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "active"
+        },
+        "expected": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "active"
+        }
+      },
+      {
+        "id": "revoked-detected",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "revoked"
+        },
+        "independent": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "revoked"
+        },
+        "expected": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "revoked"
+        }
+      },
+      {
+        "id": "tampered-rejected",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "independent": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "expected": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        }
+      }
+    ],
+    "independent-issued-verified-by-tiwizi": [
+      {
+        "id": "authentic-active",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "active"
+        },
+        "independent": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "active"
+        },
+        "expected": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "active"
+        },
+        "issuer": "https://py-issuer.example.org/issuer"
+      },
+      {
+        "id": "revoked-detected",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "revoked"
+        },
+        "independent": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "revoked"
+        },
+        "expected": {
+          "proofValid": true,
+          "authorization": "valid",
+          "status": "revoked"
+        },
+        "issuer": "https://py-issuer.example.org/issuer"
+      },
+      {
+        "id": "tampered-rejected",
+        "ok": true,
+        "tiwizi": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "independent": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "expected": {
+          "proofValid": false,
+          "authorization": "n/a",
+          "status": "unknown"
+        },
+        "issuer": "https://py-issuer.example.org/issuer"
+      }
+    ]
+  },
+  "summary": {
+    "total": 42,
+    "passed": 42,
+    "failed": 0,
+    "agreeing": 20,
+    "knownDiscrepancies": []
+  }
+}

@@ -1,0 +1,1011 @@
+{
+  "note": "Test-only adapter run (Tiwizi SDK behind loopback VC-API endpoints) against pinned upstream suites. NOT a W3C conformance claim and NOT independent verification. PASS_NON_DIAGNOSTIC means the test passed only because the profile refuses input outside it; it is not evidence that the property under test is implemented. FAIL_PROFILE_RESTRICTION is a deliberate profile restriction, not a defect.",
+  "registry": {
+    "commit": "e39022e808515d3095180032bb3fcf2e1bd754e2",
+    "tarballSha256": "e1101d7a7fac264be6a53cc2e9cc178cd77e147044585a1fbe904ca2a4d2e2c2"
+  },
+  "suites": [
+    {
+      "id": "w3c-vcdm-2.0",
+      "executed": true,
+      "pin": {
+        "commit": "62836458636bd1b8309214626ec8fc85de43f8bd",
+        "tarballSha256": "da3b0a126d7d5dd1f6cb45e92037bd385eaccb938ab4e1a02939269018412fbf"
+      },
+      "totals": {
+        "tests": 59,
+        "hookFailures": 0
+      },
+      "counts": {
+        "FAIL_PROFILE_RESTRICTION": 46,
+        "PASS_NON_DIAGNOSTIC": 13
+      },
+      "setupRequests": {
+        "total": 1,
+        "accepted": 0
+      },
+      "hookFailures": [],
+      "tests": [
+        {
+          "title": "Basic Conformance Tiwizi test adapter A conforming document MUST be secured by at least one securing mechanism as described in Section 4.12 Securing Mechanisms.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "test depends on a setup request outside the profile that was refused",
+          "requests": [],
+          "error": "Expected Tiwizi test adapter to have issued a VC.: expected undefined to exist"
+        },
+        {
+          "title": "Basic Conformance Tiwizi test adapter A conforming issuer implementation MUST include all required properties in the conforming documents it produces.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "test depends on a setup request outside the profile that was refused",
+          "requests": [],
+          "error": "Expected Tiwizi test adapter to have issued a VC.: expected undefined to exist"
+        },
+        {
+          "title": "Basic Conformance Tiwizi test adapter A conforming issuer implementation MUST secure the conforming documents it produces using a securing mechanismdescribed in Section 4.12 Securing Mechanisms.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "test depends on a setup request outside the profile that was refused",
+          "requests": [],
+          "error": "Expected Tiwizi test adapter to have issued a VC.: expected undefined to exist"
+        },
+        {
+          "title": "Basic Conformance Tiwizi test adapter A conforming verifier implementation MUST perform verification on a conforming document as described inSection 4.12 Securing Mechanisms.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "verify:NOT_VERIFIED"
+          ],
+          "error": "Got unwanted rejection: Failed to verify credential."
+        },
+        {
+          "title": "Basic Conformance Tiwizi test adapter A conforming verifier implementation MUST produce errors when non-conforming documents are detected.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "verify:NOT_VERIFIED",
+            "presentation:PROFILE_RESTRICTION"
+          ]
+        },
+        {
+          "title": "Contexts Tiwizi test adapter Verifiable credentials MUST include a @context property.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "[object Object]"
+        },
+        {
+          "title": "Contexts Tiwizi test adapter Verifiable presentations MUST include a @context property.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "presentation:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: verifier Tiwizi test adapter rejected VP with valid @context."
+        },
+        {
+          "title": "Contexts Tiwizi test adapter Verifiable credentials: The value of the @context property MUST be an ordered set where the first item is a URL with the value https://www.w3.org/ns/credentials/v2.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "[object Object]"
+        },
+        {
+          "title": "Contexts Tiwizi test adapter Verifiable presentations: The value of the @context property MUST be an ordered set where the first item is a URL with the value https://www.w3.org/ns/credentials/v2.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "presentation:PROFILE_RESTRICTION",
+            "presentation:PROFILE_RESTRICTION",
+            "presentation:PROFILE_RESTRICTION"
+          ]
+        },
+        {
+          "title": "Contexts Tiwizi test adapter Verifiable Credential `@context`: \"Subsequent items in the ordered set MUST be composed of any combination of URLs and/or objects where each is processable as a JSON-LD Context.\"",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to support multiple `@context` URLs."
+        },
+        {
+          "title": "Contexts Tiwizi test adapter Verifiable Presentation `@context`: \"Subsequent items in the ordered set MUST be composed of any combination of URLs and/or objects where each is processable as a JSON-LD Context.\"",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "presentation:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to support multiple `@context` URLs in a VP."
+        },
+        {
+          "title": "Identifiers Tiwizi test adapter If present, the value of the id property MUST be a single URL, which MAY be dereferenceable.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with a DID credentialSubject identifier."
+        },
+        {
+          "title": "Types Tiwizi test adapter Verifiable credentials MUST contain a type property with an associated value.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ]
+        },
+        {
+          "title": "Types Tiwizi test adapter Verifiable presentations MUST contain a type property with an associated value.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "presentation:PROFILE_RESTRICTION"
+          ]
+        },
+        {
+          "title": "Types Tiwizi test adapter The value of the type property MUST be one or more terms and/or absolute URL strings.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with an additional type as a URL."
+        },
+        {
+          "title": "Types Tiwizi test adapter If more than one (type) value is provided, the order does not matter.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with different type array ordering (VC type last)."
+        },
+        {
+          "title": "Types Tiwizi test adapter Verifiable Credential objects MUST have a type specified.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with additional type."
+        },
+        {
+          "title": "Types Tiwizi test adapter Verifiable Presentation objects MUST have a type specified.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "presentation:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept VP with `@context` mapped type."
+        },
+        {
+          "title": "Types Tiwizi test adapter `credentialStatus` objects MUST have a type specified.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with `credentialStatus` with a `type`."
+        },
+        {
+          "title": "Types Tiwizi test adapter `termsOfUse` objects MUST have a type specified.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with `termsOfUse` with a `type`."
+        },
+        {
+          "title": "Types Tiwizi test adapter `evidence` objects MUST have a type specified.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with `evidence` with a `type`."
+        },
+        {
+          "title": "Types Tiwizi test adapter `refreshService` objects MUST have a type specified.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with `refreshService` with a `type`."
+        },
+        {
+          "title": "Types Tiwizi test adapter `credentialSchema` objects MUST have a type specified.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with `credentialSchema` with a `type`."
+        },
+        {
+          "title": "Names and Descriptions Tiwizi test adapter If present, the value of the name property MUST be a string or a language value object as described in 11.1 Language and Base Direction.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with a `name` as a string."
+        },
+        {
+          "title": "Names and Descriptions Tiwizi test adapter If present, the value of the description property MUST be a string or a language value object as described in 11.1 Language and Base Direction.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with `description` as a string."
+        },
+        {
+          "title": "Names and Descriptions Tiwizi test adapter If present (on `issuer`), the value of the name property MUST be a string or a language value object as described in 11.1 Language and Base Direction.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with `issuer.name` as a string."
+        },
+        {
+          "title": "Names and Descriptions Tiwizi test adapter If present (on `issuer`), the value of the description property MUST be a string or a language value object as described in 11.1 Language and Base Direction.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with `issuer.description` as a string."
+        },
+        {
+          "title": "Issuer Tiwizi test adapter A verifiable credential MUST have an issuer property.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "[object Object]"
+        },
+        {
+          "title": "Issuer Tiwizi test adapter The value of the issuer property MUST be either a URL or an object containing an id property whose value is a URL; in either case, the issuer selects this URL to identify itself in a globally unambiguous way.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection."
+        },
+        {
+          "title": "Credential Subject Tiwizi test adapter A verifiable credential MUST contain a credentialSubject property.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ]
+        },
+        {
+          "title": "Credential Subject Tiwizi test adapter The value of the credentialSubject property is a set of objects where each object MUST be the subject of one or more claims, which MUST be serialized inside the credentialSubject property.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION",
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with multiple `credentialSubject`s."
+        },
+        {
+          "title": "Validity Period Tiwizi test adapter If present, the value of the validFrom property MUST be an [XMLSCHEMA11-2] dateTimeStamp string value representing the date and time the credential becomes valid, which could be a date and time in the future or in the past.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with a valid `validFrom` date-time."
+        },
+        {
+          "title": "Validity Period Tiwizi test adapter If present, the value of the validUntil property MUST be an [XMLSCHEMA11-2] dateTimeStamp string value representing the date and time the credential ceases to be valid, which could be a date and time in the past or in the future.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with a valid `validUntil` date-time."
+        },
+        {
+          "title": "Validity Period Tiwizi test adapter If a validUntil value also exists, the validFrom value MUST express a datetime that is temporally the same or earlier than the datetime expressed by the validUntil value.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with a `validUntil` after its `validFrom`."
+        },
+        {
+          "title": "Validity Period Tiwizi test adapter If a validFrom value also exists, the validUntil value MUST express a datetime that is temporally the same or later than the datetime expressed by the validFrom value.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with a `validUntil` after its `validFrom`."
+        },
+        {
+          "title": "Status Tiwizi test adapter The type property is REQUIRED.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ]
+        },
+        {
+          "title": "Status Tiwizi test adapter The related normative guidance in Section 4.5 Types MUST be followed.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with `credentialStatus` with a `type`."
+        },
+        {
+          "title": "Status Tiwizi test adapter If present (credentialStatus.id), the normative guidance in Section 4.4 Identifiers MUST be followed.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with `credentialStatus` without an `id`."
+        },
+        {
+          "title": "Status Tiwizi test adapter (If a credentialStatus property is present), The type property is REQUIRED. It is used to express the type of status information expressed by the object. The related normative guidance in Section 4.5 Types MUST be followed.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION",
+            "issue:PROFILE_RESTRICTION",
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with a valid `credentialStatus`."
+        },
+        {
+          "title": "Data Schemas Tiwizi test adapter The value of the credentialSchema property MUST be one or more data schemas that provide verifiers with enough information to determine whether the provided data conforms to the provided schema(s).",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC containing a valid `credentialSchema`."
+        },
+        {
+          "title": "Data Schemas Tiwizi test adapter Each credentialSchema MUST specify its type (for example, JsonSchema), and an id property that MUST be a URL identifying the schema file.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "issue:PROFILE_RESTRICTION",
+            "issue:PROFILE_RESTRICTION",
+            "issue:PROFILE_RESTRICTION"
+          ]
+        },
+        {
+          "title": "Data Schemas Tiwizi test adapter If multiple schemas are present, validity is determined according to the processing rules outlined by each associated type property",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC containing multiple valid `credentialSchema`."
+        },
+        {
+          "title": "Verifiable Presentations Tiwizi test adapter If [the `id` field is] present, the normative guidance in Section 4.4 Identifiers MUST be followed.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "presentation:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Expected verifier Tiwizi test adapter to verify a VP with a valid id."
+        },
+        {
+          "title": "Verifiable Presentations Tiwizi test adapter The type property MUST be present.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "presentation:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Expected verifier Tiwizi test adapter to verify a VP with initial type VerifiablePresentation."
+        },
+        {
+          "title": "Verifiable Presentations Tiwizi test adapter One value of this property MUST be VerifiablePresentation, but additional types MAY be included.The related normative guidance in Section 4.5 Types MUST be followed.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "presentation:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Expected verifier Tiwizi test adapter to verify a VP with initial type VerifiablePresentation."
+        },
+        {
+          "title": "Verifiable Presentations Tiwizi test adapter The verifiableCredential property MAY be present. The value MUST beone or more verifiable credential and/or enveloped verifiable credential objects (the values MUST NOT be non-object values such as numbers, strings, or URLs).",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "presentation:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to verify a valid VP."
+        },
+        {
+          "title": "Verifiable Presentations Tiwizi test adapter If present (holder), the value MUST be either a URL or an object containing an id property.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "presentation:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to verify a valid VP with holder."
+        },
+        {
+          "title": "Advanced Concepts Tiwizi test adapter When processing the active context defined by the base JSON-LD Context document defined in this specification, compliant JSON-LD-based processors produce an error when a JSON-LD context redefines any term.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "issue:PROFILE_RESTRICTION",
+            "issue:PROFILE_RESTRICTION"
+          ]
+        },
+        {
+          "title": "Advanced Concepts Tiwizi test adapter The value of the relatedResource property MUST be one or more objects of the following form:",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection: Failed to accept a VC with valid relatedResource objects."
+        },
+        {
+          "title": "Advanced Concepts Tiwizi test adapter The identifier for the resource is REQUIRED and conforms to the format defined in Section 4.4 Identifiers.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ]
+        },
+        {
+          "title": "Advanced Concepts Tiwizi test adapter The value MUST be unique among the list of related resource objects.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ]
+        },
+        {
+          "title": "Advanced Concepts Tiwizi test adapter Each object associated with relatedResource MUST contain at least a digestSRI or a digestMultibase value.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ]
+        },
+        {
+          "title": "Advanced Concepts Tiwizi test adapter If the digest provided by the issuer does not match the digest computed for the retrieved resource, the conforming verifier implementation MUST produce an error.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "issue:PROFILE_RESTRICTION",
+            "issue:PROFILE_RESTRICTION"
+          ]
+        },
+        {
+          "title": "Advanced Concepts Tiwizi test adapter The value of the refreshService property MUST be one or more refresh services that provides enough information to the recipient's software such that the recipient can refresh the verifiable credential.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection."
+        },
+        {
+          "title": "Advanced Concepts Tiwizi test adapter Each refreshService value MUST specify its type.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ]
+        },
+        {
+          "title": "Advanced Concepts Tiwizi test adapter The value of the termsOfUse property MUST specify one or more terms of use policies under which the creator issued the credential or presentation.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection."
+        },
+        {
+          "title": "Advanced Concepts Tiwizi test adapter Each termsOfUse value MUST specify its type, for example, IssuerPolicy, and MAY specify its instance id.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION",
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection."
+        },
+        {
+          "title": "Advanced Concepts Tiwizi test adapter If present, the value associated with the evidence property is a single object or a set of one or more objects.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "Got unwanted rejection."
+        },
+        {
+          "title": "Algorithms Tiwizi test adapter This section contains an algorithm that conforming verifier implementations MUST run when verifying a verifiable credential or a verifiable presentation.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "issue:PROFILE_RESTRICTION"
+          ],
+          "error": "[object Object]"
+        }
+      ]
+    },
+    {
+      "id": "w3c-di-eddsa",
+      "executed": true,
+      "pin": {
+        "commit": "1e86cc4ca16d77eb76cd15e3905a624bc16c0879",
+        "tarballSha256": "2c89794ffe0e1c2458c8423f4794230f5433f0057359c630a0717d5110ff44fd"
+      },
+      "totals": {
+        "tests": 44,
+        "hookFailures": 1
+      },
+      "counts": {
+        "NOT_RUN_HOOK_FAILURE": 16,
+        "PASS_NON_DIAGNOSTIC": 11,
+        "PASS_NO_INTERACTION": 2,
+        "FAIL_PROFILE_RESTRICTION": 15
+      },
+      "setupRequests": {
+        "total": 8,
+        "accepted": 0
+      },
+      "hookFailures": [
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 issuers) Tiwizi test adapter \"before all\" hook for \"When expressing a data integrity proof on an object, a proof property MUST be used.\"",
+          "error": "Request failed with status code 400 Bad Request: POST http://127.0.0.1:PORT/credentials/issue"
+        }
+      ],
+      "tests": [
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 issuers) Tiwizi test adapter When expressing a data integrity proof on an object, a proof property MUST be used.",
+          "state": "not-run",
+          "class": "NOT_RUN_HOOK_FAILURE",
+          "why": "not run: the suite's before-all hook failed because its setup request was outside the profile and was refused (profile restriction)",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 issuers) Tiwizi test adapter If present (proof), its value MUST be either a single object, or an unordered set of objects.",
+          "state": "not-run",
+          "class": "NOT_RUN_HOOK_FAILURE",
+          "why": "not run: the suite's before-all hook failed because its setup request was outside the profile and was refused (profile restriction)",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 issuers) Tiwizi test adapter (\"proof.id\") An optional identifier for the proof, which MUST be a URL.",
+          "state": "not-run",
+          "class": "NOT_RUN_HOOK_FAILURE",
+          "why": "not run: the suite's before-all hook failed because its setup request was outside the profile and was refused (profile restriction)",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 issuers) Tiwizi test adapter The specific type of proof MUST be specified as a string that maps to a URL.",
+          "state": "not-run",
+          "class": "NOT_RUN_HOOK_FAILURE",
+          "why": "not run: the suite's before-all hook failed because its setup request was outside the profile and was refused (profile restriction)",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 issuers) Tiwizi test adapter The type property MUST contain the string DataIntegrityProof.",
+          "state": "not-run",
+          "class": "NOT_RUN_HOOK_FAILURE",
+          "why": "not run: the suite's before-all hook failed because its setup request was outside the profile and was refused (profile restriction)",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 issuers) Tiwizi test adapter The proofValue property MUST be used, as specified in 2.1 Proofs.",
+          "state": "not-run",
+          "class": "NOT_RUN_HOOK_FAILURE",
+          "why": "not run: the suite's before-all hook failed because its setup request was outside the profile and was refused (profile restriction)",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 issuers) Tiwizi test adapter If the proof type is DataIntegrityProof, cryptosuite MUST be specified; otherwise, cryptosuite MAY be specified.",
+          "state": "not-run",
+          "class": "NOT_RUN_HOOK_FAILURE",
+          "why": "not run: the suite's before-all hook failed because its setup request was outside the profile and was refused (profile restriction)",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 issuers) Tiwizi test adapter If specified (proof.cryptosuite), its value MUST be a string.",
+          "state": "not-run",
+          "class": "NOT_RUN_HOOK_FAILURE",
+          "why": "not run: the suite's before-all hook failed because its setup request was outside the profile and was refused (profile restriction)",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 issuers) Tiwizi test adapter A verification method is the means and information needed to verify the proof. If included, the value MUST be a string that maps to a [URL].",
+          "state": "not-run",
+          "class": "NOT_RUN_HOOK_FAILURE",
+          "why": "not run: the suite's before-all hook failed because its setup request was outside the profile and was refused (profile restriction)",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 issuers) Tiwizi test adapter The reason the proof was created (\"proof.proofPurpose\") MUST be specified as a string that maps to a URL.",
+          "state": "not-run",
+          "class": "NOT_RUN_HOOK_FAILURE",
+          "why": "not run: the suite's before-all hook failed because its setup request was outside the profile and was refused (profile restriction)",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 issuers) Tiwizi test adapter (\"proof.proofValue\") A string value that expresses base-encoded binary data necessary to verify the digital proof using the verificationMethod specified. The value MUST use a header and encoding as described in Section 2.4 Multibase of the Controller Documents 1.0 specification to express the binary data.",
+          "state": "not-run",
+          "class": "NOT_RUN_HOOK_FAILURE",
+          "why": "not run: the suite's before-all hook failed because its setup request was outside the profile and was refused (profile restriction)",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 issuers) Tiwizi test adapter Cryptographic suite designers MUST use mandatory proof value properties defined in Section 2.1 Proofs, and MAY define other properties specific to their cryptographic suite.",
+          "state": "not-run",
+          "class": "NOT_RUN_HOOK_FAILURE",
+          "why": "not run: the suite's before-all hook failed because its setup request was outside the profile and was refused (profile restriction)",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 issuers) Tiwizi test adapter Implementations that use JSON-LD processing, such as RDF Dataset Canonicalization [RDF-CANON], MUST throw an error, which SHOULD be DATA_LOSS_DETECTION_ERROR, when data is dropped by a JSON-LD processor, such as when an undefined term is detected in an input document.",
+          "state": "not-run",
+          "class": "NOT_RUN_HOOK_FAILURE",
+          "why": "not run: the suite's before-all hook failed because its setup request was outside the profile and was refused (profile restriction)",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 issuers) Tiwizi test adapter If the algorithm produces an error, the error MUST be propagated and SHOULD convey the error type.",
+          "state": "not-run",
+          "class": "NOT_RUN_HOOK_FAILURE",
+          "why": "not run: the suite's before-all hook failed because its setup request was outside the profile and was refused (profile restriction)",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 issuers) Tiwizi test adapter The value of the cryptosuite property MUST be a string that identifies the cryptographic suite.",
+          "state": "not-run",
+          "class": "NOT_RUN_HOOK_FAILURE",
+          "why": "not run: the suite's before-all hook failed because its setup request was outside the profile and was refused (profile restriction)",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 issuers) Tiwizi test adapter The value of the cryptosuite property MUST be a string that identifies the cryptographic suite. If the processing environment supports subtypes of string, the type of the cryptosuite value MUST be the https://w3id.org/security#cryptosuiteString subtype of string.",
+          "state": "not-run",
+          "class": "NOT_RUN_HOOK_FAILURE",
+          "why": "not run: the suite's before-all hook failed because its setup request was outside the profile and was refused (profile restriction)",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 verifiers) Tiwizi test adapter When deserializing to RDF, implementations MUST ensure that the base URL is set to null.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "verify:NOT_VERIFIED",
+            "verify:NOT_VERIFIED",
+            "verify:NOT_VERIFIED"
+          ]
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 verifiers) Tiwizi test adapter Conforming processors MUST produce errors when non-conforming documents are consumed.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "verify:NOT_VERIFIED"
+          ]
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 verifiers) Tiwizi test adapter If either securedDocument is not a map or securedDocument.proof is not a map, an error MUST be raised and SHOULD convey an error type of PARSING_ERROR.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "verify:NOT_VERIFIED",
+            "verify:NOT_VERIFIED"
+          ]
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 verifiers) Tiwizi test adapter If one or more of proof.type, proof.verificationMethod, and proof.proofPurpose does not exist, an error MUST be raised and SHOULD convey an error type of PROOF_VERIFICATION_ERROR",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "verify:NOT_VERIFIED",
+            "verify:NOT_VERIFIED",
+            "verify:NOT_VERIFIED",
+            "verify:NOT_VERIFIED"
+          ]
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 verifiers) Tiwizi test adapter The type property MUST contain the string DataIntegrityProof.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "verify:NOT_VERIFIED"
+          ]
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 verifiers) Tiwizi test adapter If expectedProofPurpose was given, and it does not match proof.proofPurpose, an error MUST be raised and SHOULD convey an error type of PROOF_VERIFICATION_ERROR.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "verify:NOT_VERIFIED"
+          ]
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 verifiers) Tiwizi test adapter The proofValue property MUST be used, as specified in 2.1 Proofs.",
+          "state": "passed",
+          "class": "PASS_NO_INTERACTION",
+          "why": "no adapter request was made",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 verifiers) Tiwizi test adapter (\"proof.proofValue\") A string value that contains the base-encoded binary data necessary to verify the digital proof using the verificationMethod specified. The contents of the value MUST be expressed with a header and encoding as described in Section 2.4 Multibase of the Controller Documents 1.0 specification.",
+          "state": "passed",
+          "class": "PASS_NO_INTERACTION",
+          "why": "no adapter request was made",
+          "requests": []
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 verifiers) Tiwizi test adapter Implementations that use JSON-LD processing, such as RDF Dataset Canonicalization [RDF-CANON], MUST throw an error, which SHOULD be DATA_LOSS_DETECTION_ERROR, when data is dropped by a JSON-LD processor, such as when an undefined term is detected in an input document.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "verify:NOT_VERIFIED",
+            "verify:NOT_VERIFIED",
+            "verify:NOT_VERIFIED"
+          ]
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 verifiers) Tiwizi test adapter The value of the cryptosuite property MUST be a string that identifies the cryptographic suite. If the processing environment supports subtypes of string, the type of the cryptosuite value MUST be the https://w3id.org/security#cryptosuiteString subtype of string.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "verify:NOT_VERIFIED"
+          ]
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 verifiers) Tiwizi test adapter An OPTIONAL string value (proof.previousProof) or unordered list of string values. Each value identifies another data integrity proof that MUST verify before the current proof is processed.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "verify:NOT_VERIFIED"
+          ],
+          "error": "Should verify VC with a string \"proof.previousProof\".: expected HTTPError: Request failed with status cod… { …(6) } to not exist"
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 verifiers) Tiwizi test adapter If an unordered list (proof), all referenced proofs in the array MUST verify.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "verify:NOT_VERIFIED"
+          ],
+          "error": "Should verify VC with multiple proofs.: expected HTTPError: Request failed with status cod… { …(6) } to not exist"
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 verifiers) Tiwizi test adapter If a proof with id equal to previousProof does not exist in allProofs, an error MUST be raised and SHOULD convey an error type of PROOF_VERIFICATION_ERROR.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "verify:NOT_VERIFIED"
+          ]
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 verifiers) Tiwizi test adapter If any element of previousProof list has an id attribute that does not match the id attribute of any element of allProofs, an error MUST be raised and SHOULD convey an error type of PROOF_VERIFICATION_ERROR.",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "verify:NOT_VERIFIED"
+          ]
+        },
+        {
+          "title": "Data Integrity (eddsa-rdfc-2022 verifiers) Tiwizi test adapter Each value identifies another data integrity proof, all of which MUST also verify for the current proof to be considered verified",
+          "state": "passed",
+          "class": "PASS_NON_DIAGNOSTIC",
+          "why": "passed because the profile refuses this input class; the specific property under test was not exercised",
+          "requests": [
+            "verify:NOT_VERIFIED"
+          ]
+        },
+        {
+          "title": "eddsa-rdfc-2022 (interop) Tiwizi test adapter should verify Tiwizi test adapter",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "every request was outside the profile and was refused as such",
+          "requests": [
+            "verify:NOT_VERIFIED"
+          ],
+          "error": "Expected verifier to not error.: expected HTTPError: Request failed with status cod… { …(6) } to not exist"
+        },
+        {
+          "title": "eddsa-rdfc-2022 - Data Model - Proof Representations Tiwizi test adapter The type property MUST be DataIntegrityProof.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "test depends on a setup request outside the profile that was refused",
+          "requests": [],
+          "error": "Expected eddsa-jcs-2022 or eddsa-rdfc-2022 cryptosuite.: expected +0 to be at least 1"
+        },
+        {
+          "title": "eddsa-rdfc-2022 - Data Model - Proof Representations Tiwizi test adapter The cryptosuite property of the proof MUST be eddsa-rdfc-2022 or eddsa-jcs-2022.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "test depends on a setup request outside the profile that was refused",
+          "requests": [],
+          "error": "Expected eddsa-jcs-2022 or eddsa-rdfc-2022 cryptosuite.: expected +0 to be at least 1"
+        },
+        {
+          "title": "eddsa-rdfc-2022 - Data Model - Proof Representations Tiwizi test adapter The proofValue property of the proof MUST be a detached EdDSA signature produced according to [RFC8032], encoded using the base-58-btc header and alphabet as described in the Multibase section of Controller Documents 1.0.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "test depends on a setup request outside the profile that was refused",
+          "requests": [],
+          "error": "Expected eddsa-jcs-2022 or eddsa-rdfc-2022 cryptosuite.: expected +0 to be at least 1"
+        },
+        {
+          "title": "eddsa-rdfc-2022 - Data Model - Verification Methods Tiwizi test adapter The publicKeyMultibase value of the verification method MUST start with the base-58-btc prefix (z), as defined in the Multibase section of Controller Documents 1.0.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "test depends on a setup request outside the profile that was refused",
+          "requests": [],
+          "error": "Expected at least one \"verificationMethodDocument\".: expected [] to not deeply equal []"
+        },
+        {
+          "title": "eddsa-rdfc-2022 - Data Model - Verification Methods Tiwizi test adapter Any other encoding MUST NOT be allowed.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "test depends on a setup request outside the profile that was refused",
+          "requests": [],
+          "error": "Expected at least one \"verificationMethodDocument\".: expected [] to not deeply equal []"
+        },
+        {
+          "title": "eddsa-rdfc-2022 - Algorithms - Transformation Tiwizi test adapter The transformation options MUST contain a type identifier for the cryptographic suite (type) and a cryptosuite identifier  (cryptosuite).",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "test depends on a setup request outside the profile that was refused",
+          "requests": [],
+          "error": "Expected at least one eddsa-rdfc-2022 cryptosuite.: expected +0 to be at least 1"
+        },
+        {
+          "title": "eddsa-rdfc-2022 - Algorithms - Transformation Tiwizi test adapter Whenever this algorithm encodes strings, it MUST use UTF-8 encoding.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "test depends on a setup request outside the profile that was refused",
+          "requests": [],
+          "error": "Expected at least one eddsa-rdfc-2022 cryptosuite.: expected +0 to be at least 1"
+        },
+        {
+          "title": "eddsa-rdfc-2022 - Algorithms - Transformation Tiwizi test adapter If options.type is not set to the string DataIntegrityProof and options.cryptosuite is not set to the string eddsa-rdfc-2022, an error MUST be raised that SHOULD convey an error type of PROOF_TRANSFORMATION_ERROR.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "test depends on a setup request outside the profile that was refused",
+          "requests": [],
+          "error": "Expected at least one eddsa-rdfc-2022 cryptosuite.: expected +0 to be at least 1"
+        },
+        {
+          "title": "eddsa-rdfc-2022 - Algorithms - Proof Configuration Tiwizi test adapter The proof options MUST contain a type identifier for the cryptographic suite (type) and MUST contain a cryptosuite identifier (cryptosuite).",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "test depends on a setup request outside the profile that was refused",
+          "requests": [],
+          "error": "Expected at least one eddsa-rdfc-2022 cryptosuite.: expected +0 to be at least 1"
+        },
+        {
+          "title": "eddsa-rdfc-2022 - Algorithms - Proof Configuration Tiwizi test adapter If proofConfig.type is not set to DataIntegrityProof and/or proofConfig.cryptosuite is not set to eddsa-rdfc-2022, an error MUST be raised and SHOULD convey an error type of PROOF_GENERATION_ERROR.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "test depends on a setup request outside the profile that was refused",
+          "requests": [],
+          "error": "Expected at least one eddsa-rdfc-2022 cryptosuite.: expected +0 to be at least 1"
+        },
+        {
+          "title": "eddsa-rdfc-2022 - Algorithms - Proof Configuration Tiwizi test adapter If proofConfig.created is present and set to a value that is not a valid [XMLSCHEMA11-2] datetime, an error MUST be raised and SHOULD convey an error type of PROOF_GENERATION_ERROR.",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "test depends on a setup request outside the profile that was refused",
+          "requests": [],
+          "error": "Expected at least one eddsa-rdfc-2022 cryptosuite.: expected +0 to be at least 1"
+        },
+        {
+          "title": "eddsa-rdfc-2022 - Algorithms - Proof Serialization Tiwizi test adapter The proof options MUST contain a type identifier for the cryptographic suite (type) and MAY contain a cryptosuite identifier (cryptosuite).",
+          "state": "failed",
+          "class": "FAIL_PROFILE_RESTRICTION",
+          "why": "test depends on a setup request outside the profile that was refused",
+          "requests": [],
+          "error": "Expected at least one eddsa-rdfc-2022 cryptosuite.: expected +0 to be at least 1"
+        }
+      ]
+    },
+    {
+      "id": "w3c-bitstring-status-list",
+      "executed": false,
+      "reason": "Not executed: the pinned tree contains no licence file, so the suite is treated as unlicensed. It is not downloaded, copied or run by this adapter; no code or data from it is redistributed.",
+      "pin": {
+        "commit": "960ab9a3ad275bb5e56dd3f300939f83cba759b7"
+      }
+    }
+  ]
+}

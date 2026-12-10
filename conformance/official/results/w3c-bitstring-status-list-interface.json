@@ -1,0 +1,48 @@
+{
+ "id": "w3c-bitstring-status-list-interface",
+ "layer": "protocol",
+ "title": "W3C VC Bitstring Status List Interoperability Test Suite (interface harness)",
+ "upstream": {
+  "repository": "https://github.com/w3c/vc-bitstring-status-list-test-suite",
+  "commit": "960ab9a3ad275bb5e56dd3f300939f83cba759b7",
+  "tarballSha256": "f31a375fcc959a751bb74c9950d699a16d501643c40ce1cb83ed11cd8601be22"
+ },
+ "subject": {
+  "implementation": "Tiwizi Protocol (Reference Server / SDK)",
+  "interface": "none exposed (no VC-API endpoints)"
+ },
+ "counts": {
+  "total": 3,
+  "passed": 0,
+  "failed": 0,
+  "notApplicable": 0,
+  "notExecuted": 3
+ },
+ "expectedFailures": 0,
+ "unexpectedFailures": 0,
+ "staleExpectedFailureEntries": [],
+ "notes": [
+  "Not executed: the suite drives issuers/verifiers over HTTP endpoints registered in w3c/vc-test-suite-implementations and exercises BitstringStatusListCredential generation with arbitrary parameters. Tiwizi's status list is produced by its Issuer library (not an interface the suite can reach) and verified by its own verifier; no VC-API adapter exists. No result is claimed.",
+  "The suite's pretest step installs w3c/vc-test-suite-implementations from the tip of main (not pinned); a future adapter run would have to pin it as well."
+ ],
+ "tests": [
+  {
+   "id": "tests/10-data_model.js",
+   "name": "upstream test file 10-data_model.js (unit: file; individual test cases are generated dynamically from endpoint registrations and were not enumerated)",
+   "outcome": "not-executed",
+   "detail": "Not executed: the suite drives issuers/verifiers over HTTP endpoints registered in w3c/vc-test-suite-implementations and exercises BitstringStatusListCredential generation with arbitrary parameters. Tiwizi's status list is produced by its Issuer library (not an interface the suite can reach) and verified by its own verifier; no VC-API adapter exists. No result is claimed."
+  },
+  {
+   "id": "tests/20-algorithms.js",
+   "name": "upstream test file 20-algorithms.js (unit: file; individual test cases are generated dynamically from endpoint registrations and were not enumerated)",
+   "outcome": "not-executed",
+   "detail": "Not executed: the suite drives issuers/verifiers over HTTP endpoints registered in w3c/vc-test-suite-implementations and exercises BitstringStatusListCredential generation with arbitrary parameters. Tiwizi's status list is produced by its Issuer library (not an interface the suite can reach) and verified by its own verifier; no VC-API adapter exists. No result is claimed."
+  },
+  {
+   "id": "tests/30-interop.js",
+   "name": "upstream test file 30-interop.js (unit: file; individual test cases are generated dynamically from endpoint registrations and were not enumerated)",
+   "outcome": "not-executed",
+   "detail": "Not executed: the suite drives issuers/verifiers over HTTP endpoints registered in w3c/vc-test-suite-implementations and exercises BitstringStatusListCredential generation with arbitrary parameters. Tiwizi's status list is produced by its Issuer library (not an interface the suite can reach) and verified by its own verifier; no VC-API adapter exists. No result is claimed."
+  }
+ ]
+}

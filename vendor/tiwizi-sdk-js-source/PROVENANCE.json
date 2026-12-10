@@ -1,0 +1,17 @@
+{
+  "source": {
+    "repository": "TiwiziProtocol/tiwizi-sdk-js",
+    "commit": "1a6c2b1220af9f15d7661599fcbd036008816c86",
+    "tree": "c1675186e8c8dc71bbcb91ffd42471bdcc6dddfc",
+    "modified": false
+  },
+  "kind": "source-snapshot",
+  "build": "git archive --format=tar 1a6c2b1220af9f15d7661599fcbd036008816c86",
+  "artifacts": [
+    {
+      "file": "tiwizi-sdk-js-1a6c2b1220af.tar",
+      "sha256": "f40f5df135155989102585c3e44b5e65537e1f94b8823152543a4c84a5784334",
+      "integrity": "sha512-56gb/T7wRSAMSy67f7mrZnCTVJRDSSPF8IUCFPisVYDo/ZUd5IaTjhVlCZlaUXlvQLIPZISTj0fTK0kCrYW6Hg=="
+    }
+  ]
+}

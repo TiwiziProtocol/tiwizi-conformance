@@ -1,0 +1,637 @@
+{
+ "id": "rdfc10",
+ "layer": "library",
+ "title": "RDF Dataset Canonicalization (RDFC-1.0) test suite",
+ "upstream": {
+  "repository": "https://github.com/w3c/rdf-canon",
+  "commit": "5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633",
+  "tarballSha256": "feb83fc5d1327badbbd8e79582bfa44565d0fb4e41c33f460868de090657b595"
+ },
+ "subject": {
+  "library": "rdf-canonize",
+  "version": "5.0.0",
+  "resolvedFrom": "jsonld-signatures 11.6.0",
+  "options": "stack default (maxWorkFactor 1, as loaded by jsonld-signatures/eddsa-rdfc-2022); SHA384 where the manifest requests it"
+ },
+ "counts": {
+  "total": 86,
+  "passed": 68,
+  "failed": 18,
+  "notApplicable": 0,
+  "notExecuted": 0
+ },
+ "expectedFailures": 18,
+ "unexpectedFailures": 0,
+ "staleExpectedFailureEntries": [],
+ "notes": [
+  "Eval tests compare canonical N-Quads byte-for-byte; map tests compare the issued blank-node identifier map; the negative test requires rejection of the poison graph."
+ ],
+ "tests": [
+  {
+   "id": "#test001c",
+   "name": "simple id",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test002c",
+   "name": "duplicate property iri values",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test003c",
+   "name": "bnode",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test003m",
+   "name": "bnode (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test004c",
+   "name": "bnode plus embed w/subject",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test004m",
+   "name": "bnode plus embed w/subject (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test005c",
+   "name": "bnode embed",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test005m",
+   "name": "bnode embed (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test006c",
+   "name": "multiple rdf types",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test008c",
+   "name": "single subject complex",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test009c",
+   "name": "multiple subjects - complex",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test010c",
+   "name": "type",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test011c",
+   "name": "type-coerced type",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test013c",
+   "name": "type-coerced type, cycle",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test014c",
+   "name": "check types",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test016c",
+   "name": "blank node - dual link - embed",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test016m",
+   "name": "blank node - dual link - embed (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test017c",
+   "name": "blank node - dual link - non-embed",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test017m",
+   "name": "blank node - dual link - non-embed (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test018c",
+   "name": "blank node - self link",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test018m",
+   "name": "blank node - self link (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test019c",
+   "name": "blank node - disjoint self links",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test020c",
+   "name": "blank node - diamond",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test020m",
+   "name": "blank node - diamond (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test021c",
+   "name": "blank node - circle of 2",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (2).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test021c)"
+   }
+  },
+  {
+   "id": "#test022c",
+   "name": "blank node - double circle of 2",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (2).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test022c)"
+   }
+  },
+  {
+   "id": "#test023c",
+   "name": "blank node - circle of 3",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (3).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test023c)"
+   }
+  },
+  {
+   "id": "#test024c",
+   "name": "blank node - double circle of 3 (0-1-2)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (3).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test024c)"
+   }
+  },
+  {
+   "id": "#test025c",
+   "name": "blank node - double circle of 3 (0-2-1)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (3).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test025c)"
+   }
+  },
+  {
+   "id": "#test026c",
+   "name": "blank node - double circle of 3 (1-0-2)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (3).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test026c)"
+   }
+  },
+  {
+   "id": "#test027c",
+   "name": "blank node - double circle of 3 (1-2-0)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (3).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test027c)"
+   }
+  },
+  {
+   "id": "#test028c",
+   "name": "blank node - double circle of 3 (2-1-0)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (3).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test028c)"
+   }
+  },
+  {
+   "id": "#test029c",
+   "name": "blank node - double circle of 3 (2-0-1)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (3).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test029c)"
+   }
+  },
+  {
+   "id": "#test030c",
+   "name": "blank node - point at circle of 3",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test030m",
+   "name": "blank node - point at circle of 3 (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test033c",
+   "name": "disjoint identical subgraphs (1)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test034c",
+   "name": "disjoint identical subgraphs (2)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test035c",
+   "name": "reordered w/strings (1)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test036c",
+   "name": "reordered w/strings (2)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test038c",
+   "name": "reordered 4 bnodes, reordered 2 properties (1)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test039c",
+   "name": "reordered 4 bnodes, reordered 2 properties (2)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test040c",
+   "name": "reordered 6 bnodes (1)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test043c",
+   "name": "literal with language",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test044c",
+   "name": "poison – evil (1)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (12).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test044c)"
+   }
+  },
+  {
+   "id": "#test045c",
+   "name": "poison – evil (2)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (12).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test045c)"
+   }
+  },
+  {
+   "id": "#test046c",
+   "name": "poison – evil (3)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (12).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test046c)"
+   }
+  },
+  {
+   "id": "#test047c",
+   "name": "deep diff (1)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test047m",
+   "name": "deep diff (1) (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test048c",
+   "name": "deep diff (2)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test048m",
+   "name": "deep diff (2) (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test053c",
+   "name": "@list",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test053m",
+   "name": "@list (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test054c",
+   "name": "t-graph",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test055c",
+   "name": "simple reorder (1)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test055m",
+   "name": "simple reorder (1) (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test056c",
+   "name": "simple reorder (2)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test056m",
+   "name": "simple reorder (2) (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test057c",
+   "name": "unnamed graph",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test057m",
+   "name": "unnamed graph (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test058c",
+   "name": "unnamed graph with blank node objects",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test059c",
+   "name": "n-quads parsing",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test060c",
+   "name": "n-quads escaping",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test060m",
+   "name": "n-quads escaping (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test061c",
+   "name": "same literal value with multiple languages",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test062c",
+   "name": "same literal value with multiple datatypes",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test063c",
+   "name": "blank node - diamond (with _:b)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test063m",
+   "name": "blank node - diamond (with _:b) (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test064c",
+   "name": "blank node - double circle of 3 (0-1-2, reversed)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (3).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test064c)"
+   }
+  },
+  {
+   "id": "#test065c",
+   "name": "blank node - double circle of 3 (0-2-1, reversed)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (3).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test065c)"
+   }
+  },
+  {
+   "id": "#test066c",
+   "name": "blank node - double circle of 3 (1-0-2, reversed)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (3).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test066c)"
+   }
+  },
+  {
+   "id": "#test067c",
+   "name": "blank node - double circle of 3 (1-2-0, reversed)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (3).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test067c)"
+   }
+  },
+  {
+   "id": "#test068c",
+   "name": "blank node - double circle of 3 (2-1-0, reversed)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (3).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test068c)"
+   }
+  },
+  {
+   "id": "#test069c",
+   "name": "blank node - double circle of 3 (2-0-1, reversed)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "failed",
+   "detail": "exception: Maximum deep iterations exceeded (3).",
+   "expectedFailure": {
+    "reason": "Work-factor limit, not an algorithm error: the signing stack uses rdf-canonize defaults (maxWorkFactor=1), which abort canonicalization of graphs whose blank nodes need deep comparison (symmetric/cyclic blank-node structures). The same test passes with maxWorkFactor=3 (see rdfc10-maxwork3). Safe-by-default behaviour; such graphs are rejected rather than mis-canonicalized.",
+    "note": "https://github.com/w3c/rdf-canon/blob/5ffaaa13c0e19a2a2f9e60d0ecd9efaf3edab633/tests/manifest.jsonld (#test069c)"
+   }
+  },
+  {
+   "id": "#test070c",
+   "name": "dataset - isomorphic default and iri named",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test070m",
+   "name": "dataset - isomorphic default and iri named (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test071c",
+   "name": "dataset - isomorphic default and node named",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test071m",
+   "name": "dataset - isomorphic default and node named (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test072c",
+   "name": "dataset - shared blank nodes",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test072m",
+   "name": "dataset - shared blank nodes (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test073c",
+   "name": "dataset - referencing graph name",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test073m",
+   "name": "dataset - referencing graph name (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test074c",
+   "name": "poison - Clique Graph (negative test)",
+   "type": "rdfc:RDFC10NegativeEvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test075c",
+   "name": "blank node - diamond (uses SHA-384)",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test075m",
+   "name": "blank node - diamond (uses SHA-384) (map test)",
+   "type": "rdfc:RDFC10MapTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test076c",
+   "name": "duplicate ground triple in input",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  },
+  {
+   "id": "#test077c",
+   "name": "duplicate triple with blank node in input",
+   "type": "rdfc:RDFC10EvalTest",
+   "outcome": "passed"
+  }
+ ]
+}

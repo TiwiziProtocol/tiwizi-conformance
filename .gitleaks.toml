@@ -1,0 +1,16 @@
+# Extends the built-in rules; adds narrow, documented exceptions.
+title = "Tiwizi gitleaks configuration"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "(1) Synthetic, TEST-ONLY Ed25519 seeds for the portable interoperability vectors. Derived from public labels (SHA-256 of a fixed string), published on purpose so implementers can reproduce the vectors, and protecting nothing. See conformance/vectors/portable/README.md. (2) Example keys and hashes published in Appendix B of the W3C Data Integrity EdDSA Cryptosuites Recommendation, extracted verbatim as test vectors; public specification examples, not secrets. See conformance/official/INVENTORY.md. (3) spec/SPEC_PIN.json records the SHA-256 digest of each pinned tiwizi-spec file. The generic-api-key rule reads such a line (a key ending in schema.json) as a credential. Exempt: only lines of exactly that shape, a quoted v0.1/ specification path followed by 64 lowercase hex characters."
+paths = [
+  '''^conformance/vectors/portable/keys/test-seeds\.json$''',
+  '''^conformance/official/vectors/vc-di-eddsa-rec-20250515-appendix-b\.json$''',
+]
+regexTarget = "line"
+regexes = [
+  '''^\s*"v0\.1/[A-Za-z0-9._/-]+": "[0-9a-f]{64}",?$''',
+]

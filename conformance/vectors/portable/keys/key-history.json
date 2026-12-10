@@ -1,0 +1,26 @@
+{
+  "issuer": "https://issuer.example.org/issuer",
+  "tenantId": "portable-tenant",
+  "note": "Public key-history snapshot for the 'current' authorization profile. The unauthorized key is deliberately absent.",
+  "checkpoint": {
+    "seq": 2,
+    "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "keys": [
+    {
+      "key": {
+        "@context": "https://w3id.org/security/multikey/v1",
+        "id": "https://issuer.example.org/issuer#z6MkhbTj2gkfPkW61dYVfnuMEjo9bkWjCWyA2ChqVwyJHWZs",
+        "type": "Multikey",
+        "controller": "https://issuer.example.org/issuer",
+        "publicKeyMultibase": "z6MkhbTj2gkfPkW61dYVfnuMEjo9bkWjCWyA2ChqVwyJHWZs"
+      },
+      "state": "active",
+      "authorizedFrom": "2026-01-01T00:00:00Z",
+      "authorizedUntil": null,
+      "compromisedFrom": null,
+      "compromiseUnknown": false,
+      "revokedFrom": null
+    }
+  ]
+}
